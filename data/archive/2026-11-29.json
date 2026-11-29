@@ -1,0 +1,659 @@
+{
+ "schema": 1,
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T04:30:00-08:00",
+ "overall": {
+  "level": "strained",
+  "headline": "Nothing needs action today; rough surf and a rainy, gusty Sunday on the coast.",
+  "bluf": "NWS has a new Beach Hazards Statement for Pacifica from 4 AM today to 8 PM Monday, with breaking waves of 15 to 20 feet and sneaker waves, and a rain band with gusts of 30 to 40 mph crosses the Bay Area from about 10 AM. No FEMA alerts cover Pacifica and no outages were found. Abroad, Pakistan is sending troops to Saudi Arabia as Houthi attacks continue, Spain votes today, and Israel's unity talks go on."
+ },
+ "status": {
+  "local": {
+   "level": "steady",
+   "note": "Dangerous surf to Mon 8 PM; rain, gusts today."
+  },
+  "regional": {
+   "level": "steady",
+   "note": "M5.0 quake near LA Saturday; no state alerts."
+  },
+  "world": {
+   "level": "serious",
+   "note": "Houthi attacks on Saudi, Ukraine, Myanmar, Gaza."
+  }
+ },
+ "changes": [
+  "New: NWS issued a Beach Hazards Statement Saturday night, running 4 AM Sunday to 8 PM Monday, for 15 to 20 ft breakers and sneaker waves. Yesterday's Coastal Flood Advisory has ended (NWS).",
+  "Firmer: rain arrives about 10 AM to noon, with scattered thunderstorms possible and gusts of 30 to 40 mph; NWS does not expect a Wind Advisory (NWS).",
+  "New: a magnitude 5.0 earthquake hit the Los Angeles area Saturday, followed by 40+ aftershocks; a small M4.2 aftershock came near 8 PM Saturday Pacific. No tsunami danger (BBC, NWS tsunami center).",
+  "New: Pakistan says it will send troops to Saudi Arabia as Houthi attacks continue; Houthi media report a Saudi strike on Ras Isa port (NPR, Al Jazeera).",
+  "New: Netanyahu and Eisenkot met Sunday; Netanyahu offered Eisenkot the first turn as prime minister in a rotation (NPR).",
+  "New: Myanmar airstrikes killed more than 70 over two days, opposition groups say; two died in Bangladesh clashes (BBC, AP via SFGate).",
+  "Downgraded: the Kuwait drone deaths have had no new reporting since Thursday; the Hwy 1 Beach Blvd flood watch ended with the advisory."
+ ],
+ "coming_up": [
+  {
+   "when": "Sun 4 AM – Mon 8 PM",
+   "date": "2026-11-29",
+   "level": "pacifica",
+   "title": "Beach Hazards Statement: 15–20 ft breakers, sneaker waves",
+   "detail": "Surge may push water farther up the beach and cut off escape routes. Stay off jetties, piers and rocks.",
+   "sources": [
+    {
+     "name": "NWS alerts, Pacifica",
+     "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+    },
+    {
+     "name": "NWS San Francisco forecast discussion",
+     "url": "https://forecast.weather.gov/product.php?site=MTR&issuedby=MTR&product=AFD"
+    }
+   ]
+  },
+  {
+   "when": "Sun, rain from about 10 AM",
+   "date": "2026-11-29",
+   "level": "pacifica",
+   "title": "Rain, gusts to 31 mph, thunderstorm chance",
+   "detail": "A quarter to half inch in Pacifica; stronger cells possible 3–10 PM. High tide near 2:30 PM in San Francisco runs about 1 ft above normal.",
+   "sources": [
+    {
+     "name": "NWS San Francisco forecast discussion",
+     "url": "https://forecast.weather.gov/product.php?site=MTR&issuedby=MTR&product=AFD"
+    }
+   ]
+  },
+  {
+   "when": "Sun; results tonight",
+   "date": "2026-11-29",
+   "level": "west",
+   "title": "Spain general election",
+   "detail": "Polls suggest the PP leads but may need far-right Vox for a majority.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez"
+    }
+   ]
+  },
+  {
+   "when": "Mon",
+   "date": "2026-11-30",
+   "level": "asia",
+   "title": "Duterte's ICC trial opens in The Hague",
+   "detail": "First Asian leader to face trial at the court, on crimes-against-humanity charges over the drug war.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs"
+    }
+   ]
+  },
+  {
+   "when": "Mon–Fri",
+   "date": "2026-11-30",
+   "level": "pacifica",
+   "title": "Caltrans one-way traffic on Hwy 1 near Montara and Pescadero",
+   "detail": "Drainage work near Montara Mon–Fri; slide repair near Pescadero Tue–Thu. Expect delays south of Pacifica.",
+   "sources": [
+    {
+     "name": "Caltrans QuickMap",
+     "url": "https://quickmap.dot.ca.gov/"
+    }
+   ]
+  },
+  {
+   "when": "By Sun Dec 6",
+   "date": "2026-12-06",
+   "level": "west",
+   "title": "Deadline for Israeli coalition talks",
+   "detail": "Eisenkot's deadline to form a government, extendable by 14 days.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now"
+    }
+   ]
+  }
+ ],
+ "home_front": [
+  {
+   "id": "alerts",
+   "status": "watch",
+   "summary": "Beach Hazards Statement to Monday 8 PM; rain and gusts today; no FEMA alerts.",
+   "items": [
+    {
+     "id": "alerts-beach-hazards",
+     "tag": "WATCH",
+     "severity": "hazard",
+     "title": "Beach Hazards Statement until Monday 8 PM: 15–20 ft breakers",
+     "detail": "NWS warns of sneaker waves, strong rip currents and breaking waves of 15 to 20 feet on the San Francisco Peninsula coast. Surge may push water farther up the beach and block escape routes. No FEMA emergency alerts cover Pacifica.",
+     "action": "Stay off beaches, jetties, rocks and bluff edges through Monday evening and keep children and pets back; never turn your back on the ocean. If water reaches a road, do not drive through it.",
+     "when": "Sun 4 AM – Mon 8 PM",
+     "where": "Pacifica beaches, pier, Rockaway, Sharp Park",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "lat": 37.6,
+     "lon": -122.5,
+     "area": 2,
+     "sources": [
+      {
+       "name": "NWS alerts, Pacifica",
+       "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+      },
+      {
+       "name": "NWS San Francisco forecast discussion",
+       "url": "https://forecast.weather.gov/product.php?site=MTR&issuedby=MTR&product=AFD"
+      },
+      {
+       "name": "FEMA IPAWS",
+       "url": "https://www.fema.gov/openfema-data-page/ipaws-archived-alerts-v1"
+      }
+     ]
+    },
+    {
+     "id": "alerts-rain-gusts",
+     "tag": "WATCH",
+     "severity": "hazard",
+     "title": "Rain, gusts to 31 mph and a thunderstorm chance today",
+     "detail": "Rain starts about 7 AM, main band about 10 AM to noon, with possible stronger cells 3 to 10 PM. NWS expects only minor nuisance flooding and no Wind Advisory. Pacifica gets a quarter to half inch.",
+     "action": "Charge phones and keep a flashlight handy; allow extra time for drives and check the PG&E outage map if lights go out.",
+     "when": "Sun 7 AM – Mon",
+     "where": "Pacifica and the Peninsula",
+     "trend": "rising",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "lat": 37.61,
+     "lon": -122.49,
+     "area": 2,
+     "sources": [
+      {
+       "name": "NWS San Francisco forecast discussion",
+       "url": "https://forecast.weather.gov/product.php?site=MTR&issuedby=MTR&product=AFD"
+      },
+      {
+       "name": "NWS alerts, Pacifica",
+       "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "utilities",
+   "status": "clear",
+   "summary": "No Pacifica outage or hosting incident found.",
+   "items": []
+  },
+  {
+   "id": "roads",
+   "status": "watch",
+   "summary": "Wet roads today; Hwy 1 one-way work near Montara from Monday.",
+   "items": [
+    {
+     "id": "roads-hwy1-work",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Hwy 1 one-way traffic near Montara and Pescadero, Mon–Fri",
+     "detail": "Caltrans lists drainage work near Montara Mon to Fri and slide repair near Pescadero Tue to Thu, with one-way traffic control. I found no Caltrans closure for Hwy 1 within Pacifica this morning; heavy rain could change that.",
+     "when": "Mon Nov 30 – Fri Dec 4",
+     "where": "Hwy 1, Montara and Pescadero",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "infrastructure",
+     "lat": 37.54,
+     "lon": -122.51,
+     "area": 2,
+     "sources": [
+      {
+       "name": "Caltrans QuickMap",
+       "url": "https://quickmap.dot.ca.gov/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "status": "clear",
+   "summary": "Air quality moderate (AQI 64); no local advisories.",
+   "items": []
+  },
+  {
+   "id": "supplies",
+   "status": "clear",
+   "summary": "No verified local supply disruptions.",
+   "items": []
+  }
+ ],
+ "readiness": {
+  "default": {
+   "task": "Charge phones and power banks and check flashlight batteries.",
+   "why": "Rain and 30 to 40 mph gusts today make a brief outage more likely."
+  },
+  "3d": {
+   "task": "Check you have three days of drinking water, about 1 gallon per person per day.",
+   "why": "Storms can briefly disrupt services."
+  }
+ },
+ "ladder": [
+  {
+   "level": "pacifica",
+   "summary": "Dangerous surf; pier still closed.",
+   "items": [
+    {
+     "id": "pac-pier",
+     "tag": "INFO",
+     "severity": "hazard",
+     "title": "Pacifica Pier stays closed; surf adds to the danger",
+     "detail": "No new reports since Nov 25, when KQED said the end of the pier fell into the sea; the pier remains closed under a local emergency. This weekend's large surf makes the area more dangerous.",
+     "where": "Pacifica Pier",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "infrastructure",
+     "lat": 37.6,
+     "lon": -122.5,
+     "area": 1,
+     "sources": [
+      {
+       "name": "KQED",
+       "url": "https://ww2.kqed.org/news/2026/11/25/part-of-pacifica-pier-collapses-as-king-tides-and-strong-waves-batter-bay-area/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": "california",
+   "summary": "M5.0 quake near LA; storm reaches the Bay Area.",
+   "items": [
+    {
+     "id": "ca-la-quake",
+     "tag": "INFO",
+     "severity": "hazard",
+     "title": "Magnitude 5.0 earthquake shakes Los Angeles area; 40+ aftershocks",
+     "detail": "BBC reports the quake Saturday, with bottles shattering in shops and a Delta flight aborting its LAX landing. A small M4.2 aftershock followed near 8 PM Pacific, and the tsunami center says there is no tsunami danger. No injuries or Bay Area effects found in these reports.",
+     "where": "Los Angeles area",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "environment",
+     "lat": 33.85,
+     "lon": -118.45,
+     "area": 3,
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo"
+      },
+      {
+       "name": "NWS National Tsunami Warning Center",
+       "url": "https://www.tsunami.gov/events/PAAQ/2026/11/29/tp8wuz/1/WEAK53/PAAQCAP.xml"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": "usa",
+   "summary": "Markets calmer; no new major US security story.",
+   "items": [
+    {
+     "id": "us-markets",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Markets steady: S&P 500 up 1.6%, VIX down to 23.8",
+     "detail": "The fear gauge fell 11% and is below the 25 stress mark. Gold jumped 3.75% in a day and the 10-year yield is 4.94%; Brent oil fell 4%, which may ease fuel prices.",
+     "trend": "easing",
+     "confidence": "confirmed",
+     "topic": "economy",
+     "sources": [
+      {
+       "name": "Yahoo Finance, VIX",
+       "url": "https://finance.yahoo.com/quote/%5EVIX/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": "west",
+   "summary": "Spain votes; Israel talks; Ukraine strikes; Andes floods.",
+   "items": [
+    {
+     "id": "west-spain",
+     "tag": "INFO",
+     "severity": "watch",
+     "title": "Spain votes today; far right may enter government",
+     "detail": "Polls opened this morning in an election seen as a referendum on Prime Minister Sánchez; the conservative PP may need Vox. Results are expected tonight Madrid time.",
+     "where": "Spain",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "political",
+     "lat": 40.4,
+     "lon": -3.7,
+     "area": 3,
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do"
+      }
+     ]
+    },
+    {
+     "id": "west-israel-talks",
+     "tag": "INFO",
+     "severity": "watch",
+     "title": "Netanyahu and Eisenkot meet; rotation offered",
+     "detail": "Netanyahu said Saturday night he would let Eisenkot serve as prime minister first under a rotation deal. They met Sunday; no agreement reported yet, and the Dec 6 deadline stands.",
+     "where": "Israel",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "political",
+     "lat": 31.77,
+     "lon": 35.21,
+     "area": 3,
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo"
+      }
+     ]
+    },
+    {
+     "id": "west-ukraine",
+     "tag": "INFO",
+     "severity": "critical",
+     "title": "Russian strikes kill at least 3 in Ukraine; Russia claims 1,000+ drones downed",
+     "detail": "Strikes hit Odesa, Zaporizhzhia and Kremenchuk overnight. Russia says it downed over 1,000 Ukrainian drones for a second night (unverified) and claims a village in Dnipropetrovsk. US-mediated talks continue.",
+     "where": "Ukraine",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "conflict",
+     "lat": 48.0,
+     "lon": 35.0,
+     "area": 4,
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village"
+      },
+      {
+       "name": "AP via SFGate",
+       "url": "https://www.sfgate.com/news/world/article/russian-attacks-kill-at-least-3-in-ukraine-as-22554850.php"
+      }
+     ]
+    },
+    {
+     "id": "west-andes-floods",
+     "tag": "INFO",
+     "severity": "hazard",
+     "title": "El Niño floods in Peru and Ecuador; at least 34 dead in Ecuador",
+     "detail": "Rivers overflowed Saturday, prompting rescues and evacuations after weeks of rain; forecasters warn of more.",
+     "where": "Northern Peru, coastal Ecuador",
+     "trend": "rising",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "lat": -3.0,
+     "lon": -79.5,
+     "area": 4,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": "asia",
+   "summary": "Myanmar airstrikes; Bangladesh clashes; Taiwan vote.",
+   "items": [
+    {
+     "id": "asia-myanmar",
+     "tag": "INFO",
+     "severity": "elevated",
+     "title": "Myanmar military airstrikes kill dozens, opposition says more than 70",
+     "detail": "Strikes over two days hit a wedding venue and a school, per BBC; the 70+ toll comes from opposition groups and media reports.",
+     "where": "Myanmar",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "conflict",
+     "lat": 21.0,
+     "lon": 96.0,
+     "area": 3,
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo"
+      },
+      {
+       "name": "AP via SFGate",
+       "url": "https://www.sfgate.com/news/world/article/myanmar-opposition-groups-report-more-than-70-22554812.php"
+      }
+     ]
+    },
+    {
+     "id": "asia-bangladesh",
+     "tag": "INFO",
+     "severity": "watch",
+     "title": "Two dead in Bangladesh clashes after Hasina says she will end exile",
+     "detail": "Supporters of the ruling party and of former PM Sheikh Hasina clashed in Shariatpur district; many were hurt.",
+     "where": "Shariatpur, Bangladesh",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "political",
+     "lat": 23.2,
+     "lon": 90.35,
+     "area": 2,
+     "sources": [
+      {
+       "name": "AP via SFGate",
+       "url": "https://www.sfgate.com/news/world/article/2-dead-scores-hurt-in-bangladesh-after-22554884.php"
+      }
+     ]
+    },
+    {
+     "id": "asia-afghan-blast",
+     "tag": "INFO",
+     "severity": "elevated",
+     "title": "Afghan school blast: 10 students dead, over 100 hurt",
+     "detail": "No newer toll since Saturday. Officials blame carelessness at a nearby mining-explosives depot.",
+     "where": "Eastern Afghanistan",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "public-safety",
+     "lat": 34.4,
+     "lon": 70.4,
+     "area": 2,
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o"
+      }
+     ]
+    },
+    {
+     "id": "asia-taiwan",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Taiwan's ruling DPP wins its best local result in a decade",
+     "detail": "The DPP nearly doubled the constituencies it controls, though the opposition held Taipei's mayoralty. Beijing is expected to be angered.",
+     "where": "Taiwan",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "political",
+     "lat": 25.03,
+     "lon": 121.56,
+     "area": 3,
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": "world",
+   "summary": "Pakistan to Saudi Arabia; Gaza; Kuwait; Ebola.",
+   "items": [
+    {
+     "id": "w-pak-saudi",
+     "tag": "WATCH",
+     "severity": "elevated",
+     "title": "Pakistan to send troops to Saudi Arabia as Houthi attacks continue",
+     "detail": "Pakistan's military announced the deployment Sunday. Houthi media report a Saudi strike on Yemen's Ras Isa port; the Saudi-led coalition says it hit Houthi missile-production targets. Gulf shipping and oil prices are worth watching.",
+     "action": "If Gulf or Red Sea travel is planned, check State Department advisories; if oil jumps sharply, top up the car's fuel.",
+     "where": "Saudi Arabia, Yemen",
+     "trend": "rising",
+     "confidence": "confirmed",
+     "topic": "conflict",
+     "lat": 20.0,
+     "lon": 44.0,
+     "area": 4,
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis"
+      }
+     ]
+    },
+    {
+     "id": "w-kuwait",
+     "tag": "INFO",
+     "severity": "watch",
+     "title": "Kuwait drone deaths: no new reports since Thursday",
+     "detail": "Italy and Kuwait blamed Iranian-made drones for two Italian deaths; Iran denies it and offers a joint inquiry. I found nothing newer.",
+     "where": "Kuwait",
+     "trend": "steady",
+     "confidence": "likely",
+     "topic": "conflict",
+     "lat": 29.37,
+     "lon": 47.98,
+     "area": 4,
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/11/27/italians-killed-in-kuwait-why-is-iran-denying-responsibility"
+      }
+     ]
+    },
+    {
+     "id": "w-gaza",
+     "tag": "INFO",
+     "severity": "elevated",
+     "title": "Gaza: MSF says Israeli strike killed two clinic staff",
+     "detail": "Israel says it targeted Hamas members; the WHO condemned the strike. Separately, Israeli forces shot a Palestinian dead in the West Bank Sunday (AP).",
+     "where": "Gaza",
+     "trend": "steady",
+     "confidence": "likely",
+     "topic": "conflict",
+     "lat": 31.5,
+     "lon": 34.45,
+     "area": 3,
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o"
+      },
+      {
+       "name": "AP via SFGate",
+       "url": "https://www.sfgate.com/news/article/israel-shoots-and-kills-palestinian-man-in-the-22554844.php"
+      }
+     ]
+    },
+    {
+     "id": "w-ebola",
+     "tag": "INFO",
+     "severity": "hazard",
+     "title": "Ebola in eastern Congo: Congo's deadliest outbreak",
+     "detail": "Al Jazeera's Saturday feature says conflict and gaps in the response drove the outbreak. No US case is reported in these sources.",
+     "where": "Eastern Congo",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "health",
+     "lat": 1.5,
+     "lon": 29.0,
+     "area": 4,
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/features/longform/2026/11/28/the-perfect-storm-behind-congos-deadliest-ebola-outbreak"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources_used": [
+  {
+   "name": "NWS alerts, Pacifica",
+   "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+  },
+  {
+   "name": "NWS San Francisco forecast discussion",
+   "url": "https://forecast.weather.gov/product.php?site=MTR&issuedby=MTR&product=AFD"
+  },
+  {
+   "name": "Caltrans QuickMap",
+   "url": "https://quickmap.dot.ca.gov/"
+  },
+  {
+   "name": "FEMA IPAWS",
+   "url": "https://www.fema.gov/openfema-data-page/ipaws-archived-alerts-v1"
+  },
+  {
+   "name": "NWS tsunami center",
+   "url": "https://www.tsunami.gov/"
+  },
+  {
+   "name": "DreamHost status",
+   "url": "https://www.dreamhoststatus.com/"
+  },
+  {
+   "name": "KQED",
+   "url": "https://ww2.kqed.org/news/2026/11/25/part-of-pacifica-pier-collapses-as-king-tides-and-strong-waves-batter-bay-area/"
+  },
+  {
+   "name": "NPR",
+   "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks"
+  },
+  {
+   "name": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo"
+  },
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis"
+  },
+  {
+   "name": "AP via SFGate",
+   "url": "https://www.sfgate.com/news/world/article/russian-attacks-kill-at-least-3-in-ukraine-as-22554850.php"
+  },
+  {
+   "name": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region"
+  }
+ ]
+}
