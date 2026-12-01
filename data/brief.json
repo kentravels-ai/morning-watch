@@ -1,67 +1,41 @@
 {
  "schema": 1,
- "date": "2026-11-30",
- "generated_at": "2026-11-30T04:40:00-08:00",
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T04:50:00-08:00",
  "overall": {
   "level": "serious",
-  "headline": "Nothing needs action today; surf warning ends tonight, Pacifica erosion cleanup continues, Gulf shipping tension stays high.",
-  "bluf": "The Beach Hazards Statement for Pacifica runs until 8 PM tonight; the weekend rain was light and no FEMA alerts or Pacifica outages were found. Fourteen mobile homes on the Pacifica bluff are red-tagged and the city holds an assistance session Tuesday 2 to 7 PM at City Hall. Abroad, Iran says three more tankers hit mines in Hormuz while US-Iran talks stall, and Houthis sent Saudi Arabia a ceasefire offer via Oman."
+  "headline": "Nothing needs action today; surf statement now runs to Wednesday night, rain returns Thursday, and Southern California braces for a major storm.",
+  "bluf": "The Beach Hazards Statement for Pacifica was extended to 9 PM Wednesday, and rain returns Wednesday night into Thursday (about half to three-quarters of an inch). No FEMA alerts, outages or Hwy 1 closures in Pacifica were found. Abroad, Kim Jong Un is in Beijing for a state visit, Russia hit Kyiv in daytime strikes, and Estonia has shut its Russian border crossings."
  },
  "status": {
   "local": {
    "level": "strained",
-   "note": "Surf alert to 8 PM; 14 homes red-tagged; pier closed."
+   "note": "Surf alert to Wed 9 PM; 14 homes red-tagged; help center today."
   },
   "regional": {
-   "level": "steady",
-   "note": "LA aftershocks; SoCal flood watches Tue; no state alerts."
+   "level": "strained",
+   "note": "Major storm and evacuations in Los Angeles area today."
   },
   "world": {
    "level": "serious",
-   "note": "Hormuz mines, Houthi-Saudi war, Ukraine, Gaza."
+   "note": "Hormuz attacks resume, Ukraine strikes, West Bank church arsons."
   }
  },
  "changes": [
-  "New: the Pacifica bluff erosion story is now reported in full: 14 homes at Viewpointe at Seaside are red-tagged and unlikely to be reoccupied, Beach Blvd is mostly closed, and the city holds an assistance center Tuesday 2 to 7 PM (ABC7, SF Chronicle).",
-  "Easing: rain Sunday was light; today's NWS forecast is a chance of showers under a tenth of an inch. The Beach Hazards Statement still ends tonight at 8 PM (NWS).",
-  "New: a magnitude 7.4 quake struck the western Aleutians Sunday evening Pacific. A tsunami warning was downgraded and cancelled with no waves and no threat to California (BBC, NWS tsunami center).",
-  "New: Iran's Guard says three more tankers hit mines in Hormuz; Iran says US talks made no progress (NPR, Al Jazeera). Houthis say they sent a ceasefire offer to Saudi Arabia via Oman.",
-  "New: Congo's cobalt export ban took effect today; North Korea's Kim Jong Un will make a state visit to China; Duterte pleaded not guilty at the ICC; Spain's Sánchez resigned as Socialist leader after a loss to the conservatives.",
-  "Dropped for lack of new reporting: Myanmar airstrikes, Afghan school blast, Ebola in Congo, Kuwait drone deaths, Andes floods, Taiwan election, markets (no new session since Friday)."
+  "Changed: NWS extended the Beach Hazards Statement for the Peninsula coast to 9 PM Wednesday, a day longer than yesterday's 8 PM Monday end (NWS).",
+  "New: Pacifica's assistance center for erosion victims is open today 2 to 7 PM at City Hall; the 14 Viewpointe at Seaside homes remain red-tagged (city memo, ABC7).",
+  "New: a powerful storm hits the Los Angeles area today, with evacuation orders for about 215 properties near burn scars (CalMatters, BBC). It does not reach the Bay Area.",
+  "New: Kim Jong Un met Xi Jinping in Beijing; Russia struck Kyiv in daytime, killing at least 4 to 5; Estonia closed its Russian border crossings for at least six months.",
+  "New: Canada says it detected suspected AI-assisted intrusion in government networks and some public sites may go offline; Israeli settlers set fire to churches in the West Bank; the UN says Israel may have committed war crimes in Lebanon.",
+  "Dropped for lack of new reporting: Spain coalition, Duterte trial detail, Somalia strikes, Congo cobalt ban, Houthi-Saudi offer, Alaska quake aftermath."
  ],
  "coming_up": [
   {
-   "when": "Today until 8 PM",
-   "date": "2026-11-30",
-   "level": "pacifica",
-   "title": "Beach Hazards Statement ends 8 PM",
-   "detail": "Sneaker waves and strong rip currents; stay off jetties, rocks and the beach until it expires.",
-   "sources": [
-    {
-     "name": "NWS alerts, Pacifica",
-     "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
-    }
-   ]
-  },
-  {
-   "when": "Mon–Fri",
-   "date": "2026-11-30",
-   "level": "pacifica",
-   "title": "Caltrans one-way traffic on Hwy 1 near Montara, Pescadero and Half Moon Bay",
-   "detail": "Drainage work near Montara, slide repair near Pescadero, paving near Half Moon Bay. Expect delays south of Pacifica.",
-   "sources": [
-    {
-     "name": "Caltrans QuickMap",
-     "url": "https://quickmap.dot.ca.gov/"
-    }
-   ]
-  },
-  {
-   "when": "Tue 2–7 PM",
+   "when": "Today 2–7 PM",
    "date": "2026-12-01",
    "level": "pacifica",
-   "title": "Pacifica assistance center at City Hall",
-   "detail": "Red Cross and agencies help residents hit by the erosion and flooding. Police non-emergency line: 650-738-7314.",
+   "title": "Pacifica erosion assistance center, City Hall",
+   "detail": "Red Cross and agencies help residents affected by erosion; the city's Resource Center can also help with housing and storage.",
    "sources": [
     {
      "name": "ABC7 San Francisco",
@@ -70,12 +44,29 @@
    ]
   },
   {
-   "when": "Tue–Wed",
+   "when": "Today through Wed 9 PM",
+   "date": "2026-12-01",
+   "level": "pacifica",
+   "title": "Beach Hazards Statement, Peninsula coast",
+   "detail": "Sneaker waves and rip currents; stay off jetties, rocks and piers.",
+   "sources": [
+    {
+     "name": "NWS alerts, Pacifica",
+     "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+    }
+   ]
+  },
+  {
+   "when": "Today–Tue night",
    "date": "2026-12-01",
    "level": "california",
-   "title": "Flood Watches for Southern California",
-   "detail": "NWS offices in San Diego, Hanford and Las Vegas have Flood Watches for parts of the south and the Mojave region Tuesday into Wednesday. Not the Bay Area.",
+   "title": "Major storm and flood risk, Los Angeles area",
+   "detail": "Up to about 10 inches in mountains and foothills; Flood Watches in San Diego, Inland Empire and Orange counties. Not the Bay Area.",
    "sources": [
+    {
+     "name": "CalMatters",
+     "url": "https://calmatters.org/environment/2026/11/los-angeles-storm-burn-scars-debris/"
+    },
     {
      "name": "NWS alerts, California",
      "url": "https://alerts.weather.gov/search?area=CA"
@@ -83,15 +74,41 @@
    ]
   },
   {
+   "when": "Wed night – Thu",
+   "date": "2026-12-03",
+   "level": "pacifica",
+   "title": "Rain returns to Pacifica",
+   "detail": "NWS forecast: rain likely after 4 AM Thursday (70% Wed night, 100% Thursday), with about half to three-quarters of an inch on Thursday.",
+   "sources": [
+    {
+     "name": "NWS San Francisco Bay Area",
+     "url": "https://forecast.weather.gov/MapClick.php?lat=37.6138&lon=-122.4869"
+    }
+   ]
+  },
+  {
+   "when": "Mon–Fri",
+   "date": "2026-12-01",
+   "level": "pacifica",
+   "title": "Caltrans one-way traffic on Hwy 1 near Montara and Pescadero",
+   "detail": "Drainage work near Montara and slide repair near Pescadero daily this week; expect delays south of Pacifica.",
+   "sources": [
+    {
+     "name": "Caltrans QuickMap",
+     "url": "https://quickmap.dot.ca.gov/"
+    }
+   ]
+  },
+  {
    "when": "By Sun Dec 6",
    "date": "2026-12-06",
    "level": "west",
-   "title": "Deadline for Israeli coalition talks",
-   "detail": "Netanyahu and Eisenkot ended Sunday's talks without a deal and no more are planned, BBC reports.",
+   "title": "Israeli coalition-building deadline",
+   "detail": "Trump spoke with Eisenkot, who is tasked with forming a government; the deadline can be extended.",
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo"
+     "name": "SFGate/AP",
+     "url": "https://www.sfgate.com/news/article/trump-speaks-with-israeli-opposition-leader-gadi-22558088.php"
     }
    ]
   }
@@ -100,98 +117,93 @@
   {
    "id": "alerts",
    "status": "watch",
-   "summary": "Beach Hazards Statement until 8 PM tonight; no FEMA alerts.",
+   "summary": "Beach Hazards Statement to Wed 9 PM; no FEMA alerts.",
    "items": [
     {
      "id": "alerts-beach-hazards",
      "tag": "WATCH",
      "severity": "hazard",
-     "title": "Beach Hazards Statement until tonight 8 PM",
-     "detail": "NWS warns of sneaker waves, strong rip currents and hazardous surf on the San Francisco Peninsula coast. No FEMA emergency alerts cover Pacifica today.",
-     "action": "Stay off jetties, rocks and the beach edge; never turn your back on the ocean. If it is extended, keep children and pets away from the water.",
-     "when": "Until Mon 8 PM",
-     "where": "Pacifica beaches, pier, Sharp Park",
-     "trend": "easing",
+     "title": "Beach Hazards Statement extended to Wednesday 9 PM",
+     "detail": "NWS says sneaker waves and strong rip currents continue on the San Francisco Peninsula coast, including Pacifica. No FEMA IPAWS emergency alerts cover Pacifica today.",
+     "trend": "steady",
      "confidence": "confirmed",
      "topic": "environment",
-     "lat": 37.6,
-     "lon": -122.5,
-     "area": 2,
      "sources": [
       {
        "name": "NWS alerts, Pacifica",
        "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
       },
       {
-       "name": "FEMA IPAWS",
+       "name": "FEMA IPAWS archive",
        "url": "https://www.fema.gov/openfema-data-page/ipaws-archived-alerts-v1"
       }
-     ]
+     ],
+     "action": "If it worsens: stay off the beach, jetties and pier; keep children and pets away from the waterline.",
+     "when": "Until Wed 9 PM",
+     "where": "Pacifica coast",
+     "lat": 37.61,
+     "lon": -122.5,
+     "area": 2
     }
    ]
   },
   {
    "id": "utilities",
    "status": "clear",
-   "summary": "No Pacifica outage found; no hosting incident in the last 36 hours.",
+   "summary": "No Pacifica outage or PSPS found; no hosting incident in the last 36 hours.",
    "items": []
   },
   {
    "id": "roads",
    "status": "watch",
-   "summary": "Beach Blvd mostly closed; Hwy 1 work south of Pacifica.",
+   "summary": "Beach Blvd mostly closed; Hwy 1 one-way work south of Pacifica.",
    "items": [
     {
      "id": "roads-beach-blvd",
      "tag": "INFO",
      "severity": "hazard",
-     "title": "Beach Boulevard mostly closed; seawall repairs continue",
-     "detail": "The city says crews are clearing sand and debris and have filled one seawall void and mostly repaired a second; a third has grown. Use other streets around the Sharp Park beachfront.",
-     "where": "Beach Blvd, Pacifica",
+     "title": "Beach Boulevard still mostly closed after erosion damage",
+     "detail": "The city's erosion response continues around the Sharp Park beachfront; the mayor says Viewpointe residents are unlikely to return. Use other streets near the beach.",
      "trend": "steady",
      "confidence": "likely",
-     "topic": "infrastructure",
-     "lat": 37.63,
-     "lon": -122.495,
-     "area": 1,
+     "topic": "public-safety",
      "sources": [
       {
        "name": "ABC7 San Francisco",
        "url": "https://abc7news.com/story/bay-area-el-nio-pacifica-residents-forced-evacuate-relentless-surf-erosion-threaten-coastal-homes/20100936/"
-      },
-      {
-       "name": "San Francisco Chronicle",
-       "url": "https://www.sfchronicle.com/bayarea/article/pacifica-flooding-tides-el-nino-22552557.php"
       }
-     ]
+     ],
+     "where": "Beach Blvd, Sharp Park",
+     "lat": 37.625,
+     "lon": -122.494,
+     "area": 1
     },
     {
      "id": "roads-hwy1-work",
      "tag": "INFO",
      "severity": "low",
-     "title": "Hwy 1 one-way traffic Montara, Pescadero; paving Half Moon Bay",
-     "detail": "Caltrans lists drainage work near Montara Mon–Fri, slide repair near Pescadero Mon–Fri and lane paving near Half Moon Bay. I found no Caltrans closure of Hwy 1 within Pacifica this morning.",
-     "when": "Mon Nov 30 – Fri Dec 4",
-     "where": "Hwy 1 south of Pacifica",
+     "title": "Hwy 1 one-way traffic near Montara and Pescadero this week",
+     "detail": "Caltrans lists drainage work near Montara and slide repair near Pescadero daily Dec 1 to 4. No Caltrans closure within Pacifica appears in the feed.",
      "trend": "steady",
      "confidence": "confirmed",
      "topic": "infrastructure",
-     "lat": 37.54,
-     "lon": -122.51,
-     "area": 2,
      "sources": [
       {
        "name": "Caltrans QuickMap",
        "url": "https://quickmap.dot.ca.gov/"
       }
-     ]
+     ],
+     "where": "Hwy 1, Montara to Pescadero",
+     "lat": 37.54,
+     "lon": -122.51,
+     "area": 2
     }
    ]
   },
   {
    "id": "health",
    "status": "clear",
-   "summary": "Air quality good (AQI 32); no local advisories.",
+   "summary": "Air quality moderate (AQI about 50); no local advisories.",
    "items": []
   },
   {
@@ -203,389 +215,377 @@
  ],
  "readiness": {
   "default": {
-   "task": "Put copies or photos of ID, insurance and medication lists in your go-bag.",
-   "why": "Pacifica residents had 30 minutes to leave red-tagged homes; papers are the hard part to gather in a rush."
+   "task": "Check flashlight and phone-charger batteries before Thursday's rain.",
+   "why": "Rain is forecast for Wednesday night into Thursday, and wet weather often brings short outages."
   },
   "3d": {
-   "task": "Check you have three days of drinking water, about 1 gallon per person per day.",
-   "why": "Coastal storms can briefly disrupt services."
+   "task": "Confirm three days of drinking water, about 1 gallon per person per day.",
+   "why": "Storm-related outages can briefly affect service."
   }
  },
  "ladder": [
   {
    "level": "pacifica",
-   "summary": "14 bluff homes red-tagged; pier closed; help session Tuesday.",
+   "summary": "14 bluff homes red-tagged; help center open today.",
    "items": [
     {
      "id": "pac-erosion",
      "tag": "WATCH",
      "severity": "hazard",
-     "title": "14 homes red-tagged at Viewpointe at Seaside as the bluff erodes",
-     "detail": "Waves and king tides undercut the bluff; a city inspector said every home on the ocean-side path may need to leave, and the mayor's office says residents are unlikely to return. The pier end collapsed Nov 25 and stays closed; more king tides are expected near Christmas and in January.",
-     "action": "If you live near the bluff, keep a go-bag ready, stay away from the edge and call 650-738-7314 to report new cracks or debris.",
-     "where": "Viewpointe at Seaside, Pacifica",
-     "trend": "new",
+     "title": "14 Viewpointe at Seaside homes remain red-tagged; help center today",
+     "detail": "The city opens a Local Assistance Center at City Hall today 2 to 7 PM. The mayor said residents are unlikely to return as crews work to stabilize the bluff.",
+     "trend": "steady",
      "confidence": "confirmed",
-     "topic": "environment",
-     "lat": 37.6,
-     "lon": -122.5,
-     "area": 1,
+     "topic": "public-safety",
      "sources": [
       {
        "name": "ABC7 San Francisco",
        "url": "https://abc7news.com/story/bay-area-el-nio-pacifica-residents-forced-evacuate-relentless-surf-erosion-threaten-coastal-homes/20100936/"
       },
       {
-       "name": "San Francisco Chronicle",
-       "url": "https://www.sfchronicle.com/bayarea/article/pacifica-flooding-tides-el-nino-22552557.php"
-      },
-      {
-       "name": "KQED",
-       "url": "https://ww2.kqed.org/news/2026/11/25/part-of-pacifica-pier-collapses-as-king-tides-and-strong-waves-batter-bay-area/"
+       "name": "NBC Bay Area",
+       "url": "https://www.nbcbayarea.com/news/local/residents-red-tagged-pacifica-homes/4183647/"
       }
-     ]
+     ],
+     "action": "If you live on an eroding bluff and see new cracks or shifting, call the city (non-emergency 650-738-7314) or 911 if urgent.",
+     "when": "Ongoing",
+     "where": "Viewpointe at Seaside, Pacifica",
+     "lat": 37.63,
+     "lon": -122.495,
+     "area": 1
     }
    ]
   },
   {
    "level": "california",
-   "summary": "LA aftershocks; SoCal flood watches.",
+   "summary": "Major Southern California storm today; Bay Area dry until Wed night.",
    "items": [
     {
-     "id": "ca-la-aftershocks",
-     "tag": "INFO",
-     "severity": "hazard",
-     "title": "More than 100 aftershocks after the LA quake",
-     "detail": "BBC says experts expect them to last a week or two and weaken. No new injuries or Bay Area effects were found.",
-     "where": "Los Angeles area",
-     "trend": "easing",
-     "confidence": "likely",
-     "topic": "environment",
-     "lat": 33.85,
-     "lon": -118.45,
-     "area": 3,
-     "sources": [
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o"
-      }
-     ]
-    },
-    {
-     "id": "ca-socal-flood",
+     "id": "ca-la-storm",
      "tag": "WATCH",
      "severity": "hazard",
-     "title": "Flood Watches for Southern California Tue–Wed",
-     "detail": "NWS offices have issued Flood Watches for the Inland Empire, Orange and San Diego counties, Kern and the Mojave from Tuesday, plus a High Wind Watch near Los Angeles. Not the Bay Area, but I-5 and Hwy 14 travel could be affected.",
-     "action": "If you or family travel to Southern California, check Caltrans QuickMap before driving.",
-     "when": "Tue Dec 1 – Wed Dec 2",
-     "where": "Southern California",
+     "title": "Powerful storm, flash floods and debris-flow risk in Los Angeles area",
+     "detail": "LA ordered evacuations for about 215 properties near burn scars; NWS warns conditions could escalate quickly through Tuesday evening. Flood Watches also cover San Diego, Inland Empire and Orange counties.",
      "trend": "new",
      "confidence": "confirmed",
      "topic": "environment",
-     "lat": 34.0,
-     "lon": -117.5,
-     "area": 3,
      "sources": [
+      {
+       "name": "CalMatters",
+       "url": "https://calmatters.org/environment/2026/11/los-angeles-storm-burn-scars-debris/"
+      },
       {
        "name": "NWS alerts, California",
        "url": "https://alerts.weather.gov/search?area=CA"
       }
-     ]
+     ],
+     "action": "If you have travel or family in Southern California, check evacuation zones and avoid driving through flooded roads; I-5 and Hwy 101 delays are possible.",
+     "when": "Today – Tue night",
+     "where": "Los Angeles area",
+     "lat": 34.05,
+     "lon": -118.25,
+     "area": 3
     }
    ]
   },
   {
    "level": "usa",
-   "summary": "Alaska M7.4 quake caused no tsunami.",
+   "summary": "Canada-style AI intrusion news; FAA outage hearing.",
    "items": [
     {
-     "id": "us-alaska-quake",
+     "id": "us-faa",
      "tag": "INFO",
-     "severity": "hazard",
-     "title": "M7.4 quake in the western Aleutians; tsunami warning cancelled",
-     "detail": "Struck Sunday evening Pacific near the Rat Islands; the warning was downgraded and cancelled with no waves, and the tsunami center said no threat to California. No damage reports found; the area is sparsely populated.",
-     "where": "Rat Islands, Alaska",
+     "severity": "low",
+     "title": "FAA chief faces Congress over the nationwide ground stop",
+     "detail": "A contractor says incompatible routers caused the four-hour ground stop more than two weeks ago; the administrator has not yet given a detailed explanation.",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "infrastructure",
+     "sources": [
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/politics/article/faa-leader-set-to-face-congress-amid-questions-22557969.php"
+      }
+     ],
+     "where": "United States",
+     "lat": 38.9,
+     "lon": -77.04,
+     "area": 4
+    },
+    {
+     "id": "us-nvidia",
+     "tag": "INFO",
+     "severity": "watch",
+     "title": "Nvidia chief questioned in Congress over alleged China spy link",
+     "detail": "Lawmakers probe national security risks; the White House also warned US firms about China business risks.",
      "trend": "new",
      "confidence": "confirmed",
-     "topic": "environment",
-     "lat": 51.77,
-     "lon": 177.15,
-     "area": 3,
+     "topic": "political",
      "sources": [
       {
        "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o"
+       "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo"
       },
       {
-       "name": "NWS National Tsunami Warning Center",
-       "url": "https://www.tsunami.gov/events/PAAQ/2026/11/30/tpaz4b/1/WEAK53/PAAQCAP.xml"
-      },
-      {
-       "name": "USGS",
-       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5"
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/business/article/nvidia-s-jensen-huang-to-appear-for-questioning-22557962.php"
       }
-     ]
+     ],
+     "where": "Washington",
+     "lat": 38.89,
+     "lon": -77.01,
+     "area": 2
     }
    ]
   },
   {
    "level": "west",
-   "summary": "Spain's right wins; Israel talks stall; Ukraine energy strikes.",
+   "summary": "Canada cyber intrusion; Estonia shuts Russia border; Israel talks.",
    "items": [
     {
-     "id": "west-spain",
-     "tag": "INFO",
-     "severity": "watch",
-     "title": "Spain: conservatives win, far right to play kingmaker; Sánchez quits party post",
-     "detail": "The PP will need Vox to govern, which would give the far right a role in power for the first time in 51 years. Sánchez resigned as Socialist leader after the loss.",
-     "where": "Spain",
+     "id": "west-canada-cyber",
+     "tag": "WATCH",
+     "severity": "elevated",
+     "title": "Canada detects suspected AI-assisted intrusion in government networks",
+     "detail": "Ottawa says unauthorized activity was found over several weeks and some public websites and services may go offline. Details of scope and attacker are not yet public.",
      "trend": "new",
      "confidence": "confirmed",
-     "topic": "political",
-     "lat": 40.4,
-     "lon": -3.7,
-     "area": 3,
+     "topic": "cyber",
      "sources": [
       {
        "name": "NPR",
-       "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives"
+       "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack"
       },
       {
-       "name": "AP via SFGate",
-       "url": "https://www.sfgate.com/news/world/article/spain-s-s-nchez-beat-the-odds-for-years-until-an-22555943.php"
+       "name": "Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack"
       }
-     ]
+     ],
+     "action": "If you use Canadian government services, expect outages and use official phone lines.",
+     "where": "Canada",
+     "lat": 45.42,
+     "lon": -75.7,
+     "area": 4
+    },
+    {
+     "id": "west-estonia",
+     "tag": "WATCH",
+     "severity": "watch",
+     "title": "Estonia closes all Russian border crossings for at least six months",
+     "detail": "Closure began Monday at Narva and extends Tuesday to other crossings, after Tallinn blamed Russian military intelligence for a foiled arson at a drone factory.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "political",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia"
+      }
+     ],
+     "action": "If you plan travel to the Baltics, expect no land crossing into Russia.",
+     "where": "Estonia–Russia border",
+     "lat": 59.38,
+     "lon": 28.2,
+     "area": 3
     },
     {
      "id": "west-israel-talks",
      "tag": "INFO",
      "severity": "watch",
-     "title": "Netanyahu and Eisenkot end talks with no deal",
-     "detail": "BBC says they discussed differences but no more meetings are planned; the coalition deadline is Dec 6 and can be extended by 14 days.",
-     "where": "Israel",
+     "title": "Trump speaks with Eisenkot as coalition deadline nears",
+     "detail": "The call, the first known between them, focused on Iran. The deadline for forming a government is Dec 6 and can be extended.",
      "trend": "steady",
      "confidence": "confirmed",
      "topic": "political",
+     "sources": [
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/article/trump-speaks-with-israeli-opposition-leader-gadi-22558088.php"
+      }
+     ],
+     "where": "Israel",
      "lat": 31.77,
      "lon": 35.21,
-     "area": 3,
-     "sources": [
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo"
-      },
-      {
-       "name": "NPR",
-       "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government"
-      }
-     ]
-    },
-    {
-     "id": "west-ukraine",
-     "tag": "INFO",
-     "severity": "critical",
-     "title": "Ukraine: overnight strikes on energy sites; Russia claims 1,000+ drones downed",
-     "detail": "Zelenskyy says substations in five regions were hit; at least 3 to 4 people died across Ukraine and Russia Saturday night, per AP. Russian drone claims are unverified. Latest reporting is from Sunday; I found nothing dated today.",
-     "where": "Ukraine",
-     "trend": "steady",
-     "confidence": "confirmed",
-     "topic": "conflict",
-     "lat": 48.0,
-     "lon": 35.0,
-     "area": 4,
-     "sources": [
-      {
-       "name": "AP via KSAT",
-       "url": "https://ksat.com/news/world/2026/11/29/russian-attacks-kill-at-least-3-in-ukraine-as-moscow-says-it-downed-over-1000-drones-again"
-      },
-      {
-       "name": "Anadolu",
-       "url": "https://www.aa.com.tr/en/russia-ukraine-war/zelenskyy-says-russian-overnight-attacks-kill-2-injure-5-in-ukraine/4141936"
-      }
-     ]
+     "area": 3
     }
    ]
   },
   {
    "level": "asia",
-   "summary": "Kim to visit China; Duterte trial opens.",
+   "summary": "Kim meets Xi in Beijing.",
    "items": [
     {
-     "id": "asia-kim-china",
+     "id": "asia-kim-xi",
      "tag": "INFO",
      "severity": "watch",
-     "title": "Kim Jong Un to make a state visit to China",
-     "detail": "Xinhua and KCNA announced it Monday without a date; the first such state visit since 1982, per reports. Seoul and Tokyo media expect it in early December, which is unconfirmed.",
-     "where": "Beijing, China",
-     "trend": "new",
+     "title": "Kim Jong Un meets Xi Jinping on first state visit to China",
+     "detail": "The leaders held talks Tuesday; analysts see a chance for North Korea to reopen diplomacy with the US through China.",
+     "trend": "rising",
      "confidence": "confirmed",
      "topic": "political",
-     "lat": 39.9,
-     "lon": 116.4,
-     "area": 4,
      "sources": [
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo"
+       "name": "Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china"
       },
-      {
-       "name": "CNBC",
-       "url": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html"
-      }
-     ]
-    },
-    {
-     "id": "asia-duterte",
-     "tag": "INFO",
-     "severity": "low",
-     "title": "Duterte pleads not guilty as ICC trial opens",
-     "detail": "He faces three charges of crimes against humanity over the drug war; the first Asian former leader tried at the court.",
-     "where": "The Hague",
-     "trend": "new",
-     "confidence": "confirmed",
-     "topic": "political",
-     "lat": 52.07,
-     "lon": 4.3,
-     "area": 3,
-     "sources": [
       {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial"
-      },
-      {
-       "name": "AP via SFGate",
-       "url": "https://www.sfgate.com/news/world/article/ex-philippine-president-duterte-s-trial-opens-at-22555760.php"
+       "url": "https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now"
       }
-     ]
+     ],
+     "where": "Beijing",
+     "lat": 39.9,
+     "lon": 116.4,
+     "area": 4
+    },
+    {
+     "id": "asia-us-china-warning",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "US issues rare warning on risks of doing business in China",
+     "detail": "BBC reports the advisory to US companies, tied to the Nvidia case.",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "economy",
+     "sources": [
+      {
+       "name": "BBC Asia",
+       "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo"
+      }
+     ],
+     "where": "China",
+     "lat": 35,
+     "lon": 105,
+     "area": 4
     }
    ]
   },
   {
    "level": "world",
-   "summary": "Hormuz mines; Houthi-Saudi war; cobalt ban.",
+   "summary": "Kyiv struck; West Bank church arsons; UN Lebanon report; Hormuz.",
    "items": [
+    {
+     "id": "w-ukraine-kyiv",
+     "tag": "WATCH",
+     "severity": "critical",
+     "title": "Russian daytime strikes on Kyiv kill at least 4 to 5",
+     "detail": "Bridges in the capital were closed for hours after Zelenskyy warned of a large attack; more than 20 were wounded across Ukraine.",
+     "trend": "rising",
+     "confidence": "confirmed",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv"
+      },
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/article/russia-fires-drones-at-ukraine-as-zelenskyy-warns-22558089.php"
+      }
+     ],
+     "action": "No household step; if you have family in Ukraine, check in by phone.",
+     "where": "Kyiv",
+     "lat": 50.45,
+     "lon": 30.52,
+     "area": 4
+    },
     {
      "id": "w-hormuz",
      "tag": "WATCH",
      "severity": "elevated",
-     "title": "Iran says three more tankers hit mines in Hormuz; US talks stall",
-     "detail": "Iran's Guard made the claim; CENTCOM rejects Tehran's claim to have closed the strait and keeps its blockade of Iranian ports. Iran's foreign minister says talks made no progress. The mine claims are Iranian statements, not independently confirmed.",
-     "action": "If oil or pump prices jump, top up the car's fuel; if travelling to the Gulf, check State Department advisories.",
-     "where": "Strait of Hormuz",
-     "trend": "rising",
+     "title": "Attacks resume in Strait of Hormuz; oil volatile",
+     "detail": "AP reports oil up over 1% as attacks resumed in the strait. The market feed shows Brent down 6% on the day but about 14% lower than a month ago, so no stress signal for fuel prices yet.",
+     "trend": "steady",
      "confidence": "likely",
      "topic": "conflict",
-     "lat": 26.6,
-     "lon": 56.3,
-     "area": 4,
+     "sources": [
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/article/asian-shares-trade-mixed-after-technology-stocks-22557981.php"
+      }
+     ],
+     "action": "If California gasoline jumps sharply, top off the tank before a trip.",
+     "where": "Strait of Hormuz",
+     "lat": 26.57,
+     "lon": 56.25,
+     "area": 4
+    },
+    {
+     "id": "w-westbank",
+     "tag": "WATCH",
+     "severity": "elevated",
+     "title": "Israeli settlers set fire to churches in West Bank",
+     "detail": "Attacks hit Taybeh and Aboud on Tuesday; the US ambassador to Israel condemned them.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages"
+      },
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/article/2-catholic-churches-attacked-in-the-west-bank-as-22558059.php"
+      }
+     ],
+     "action": "No household step; watch for wider unrest.",
+     "where": "Taybeh, West Bank",
+     "lat": 31.95,
+     "lon": 35.3,
+     "area": 3
+    },
+    {
+     "id": "w-lebanon-un",
+     "tag": "INFO",
+     "severity": "elevated",
+     "title": "UN says Israel may have committed war crimes in Lebanon",
+     "detail": "The UN human rights office cites reasonable grounds to believe war crimes and crimes against humanity occurred since March.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "political",
      "sources": [
       {
        "name": "NPR",
-       "url": "https://www.npr.org/2026/11/30/nx-s1-6057210/iran-says-its-mines-struck-three-more-ships-in-the-strait-of-hormuz"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz"
+       "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon"
       }
-     ]
+     ],
+     "where": "Lebanon",
+     "lat": 33.85,
+     "lon": 35.86,
+     "area": 3
     },
     {
-     "id": "w-houthi-saudi",
-     "tag": "WATCH",
+     "id": "w-drc",
+     "tag": "INFO",
      "severity": "elevated",
-     "title": "Houthis send Saudi ceasefire offer via Oman as Pakistan deploys troops",
-     "detail": "The Houthi leader's offer covers a full ceasefire with ports and airports open; Riyadh has not replied. BBC says the Houthis also claim attacks on Saudi gas sites and Jeddah port, which are unconfirmed. Pakistan is sending troops to Saudi Arabia.",
-     "action": "If Red Sea or Gulf shipping is hit, expect delays in some imports; no household step needed yet.",
-     "where": "Saudi Arabia, Yemen",
-     "trend": "steady",
+     "title": "Thousands flee to Burundi as Kabila-led rebels advance in DR Congo",
+     "detail": "BBC calls it the most significant advance since Kabila was named leader of the rebel alliance.",
+     "trend": "new",
      "confidence": "likely",
      "topic": "conflict",
-     "lat": 20.0,
-     "lon": 44.0,
-     "area": 4,
      "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis"
-      },
       {
        "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o"
+       "url": "https://www.bbc.co.uk/news/articles/cwm2j720yjeko"
       }
-     ]
-    },
-    {
-     "id": "w-cobalt",
-     "tag": "INFO",
-     "severity": "low",
-     "title": "Congo halts all cobalt exports from today",
-     "detail": "The world's top producer, about three-quarters of supply, says the ban has no end date; cobalt is used in rechargeable batteries. Effects on device or EV prices would take months, if any.",
-     "where": "Democratic Republic of Congo",
-     "trend": "new",
-     "confidence": "confirmed",
-     "topic": "supply",
-     "lat": -2.9,
-     "lon": 23.7,
-     "area": 4,
-     "sources": [
-      {
-       "name": "AP via SFGate",
-       "url": "https://www.sfgate.com/news/world/article/world-s-biggest-producer-congo-suspends-export-of-22556069.php"
-      }
-     ]
-    },
-    {
-     "id": "w-somalia",
-     "tag": "INFO",
-     "severity": "watch",
-     "title": "Guardian: covert UAE-US strikes in Somalia reportedly killed civilians",
-     "detail": "An investigation says undeclared UAE strikes against Islamic State were launched from a shared airbase; the Guardian cites its own reporting, and the governments have not confirmed.",
-     "where": "Somalia",
-     "trend": "new",
-     "confidence": "likely",
-     "topic": "conflict",
-     "lat": 6.0,
-     "lon": 47.0,
-     "area": 3,
-     "sources": [
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state"
-      }
-     ]
-    },
-    {
-     "id": "w-gaza",
-     "tag": "INFO",
-     "severity": "elevated",
-     "title": "Hamas urges a 'genuine ceasefire' and repeats pledge to disarm",
-     "detail": "AP's Mideast roundup says Hamas wants a Palestinian committee to run daily life in Gaza.",
-     "where": "Gaza",
-     "trend": "steady",
-     "confidence": "likely",
-     "topic": "conflict",
-     "lat": 31.5,
-     "lon": 34.45,
-     "area": 3,
-     "sources": [
-      {
-       "name": "AP via SFGate",
-       "url": "https://www.sfgate.com/business/article/hamas-urges-real-ceasefire-in-gaza-and-repeats-22556062.php"
-      }
-     ]
+     ],
+     "where": "Eastern DR Congo",
+     "lat": -3.0,
+     "lon": 29.0,
+     "area": 3
     }
    ]
   }
  ],
  "sources_used": [
   {
-   "name": "NWS alerts, Pacifica",
-   "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+   "name": "NWS San Francisco",
+   "url": "https://www.weather.gov/mtr"
   },
   {
-   "name": "NWS San Francisco forecast discussion",
-   "url": "https://forecast.weather.gov/product.php?site=MTR&issuedby=MTR&product=AFD"
+   "name": "USGS",
+   "url": "https://earthquake.usgs.gov/"
   },
   {
    "name": "Caltrans QuickMap",
@@ -596,40 +596,24 @@
    "url": "https://www.fema.gov/openfema-data-page/ipaws-archived-alerts-v1"
   },
   {
-   "name": "NWS tsunami center",
-   "url": "https://www.tsunami.gov/"
+   "name": "BBC",
+   "url": "https://www.bbc.co.uk/news"
+  },
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/"
+  },
+  {
+   "name": "NPR",
+   "url": "https://www.npr.org/"
+  },
+  {
+   "name": "CalMatters",
+   "url": "https://calmatters.org/"
   },
   {
    "name": "DreamHost status",
    "url": "https://www.dreamhoststatus.com/"
-  },
-  {
-   "name": "ABC7 San Francisco",
-   "url": "https://abc7news.com/story/bay-area-el-nio-pacifica-residents-forced-evacuate-relentless-surf-erosion-threaten-coastal-homes/20100936/"
-  },
-  {
-   "name": "San Francisco Chronicle",
-   "url": "https://www.sfchronicle.com/bayarea/article/pacifica-flooding-tides-el-nino-22552557.php"
-  },
-  {
-   "name": "KQED",
-   "url": "https://ww2.kqed.org/news/2026/11/25/part-of-pacifica-pier-collapses-as-king-tides-and-strong-waves-batter-bay-area/"
-  },
-  {
-   "name": "PG&E Outage Center",
-   "url": "https://pgealerts.alerts.pge.com/"
-  },
-  {
-   "name": "NPR",
-   "url": "https://www.npr.org/2026/11/30/nx-s1-6057210/iran-says-its-mines-struck-three-more-ships-in-the-strait-of-hormuz"
-  },
-  {
-   "name": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo"
-  },
-  {
-   "name": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis"
   }
  ]
 }
