@@ -1,0 +1,537 @@
+{
+ "schema": 1,
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T04:40:00-08:00",
+ "overall": {
+  "level": "serious",
+  "headline": "Nothing needs action today; rain arrives this morning, a new surf alert starts tonight, and Russia's Kyiv strikes keep escalating.",
+  "bluf": "Rain is falling in Pacifica today (about a tenth to a quarter inch, gusts to 28 mph), and a new Beach Hazards Statement for the Peninsula coast runs from midnight tonight to 1 AM Saturday. No FEMA alerts, outages or Hwy 1 closures in Pacifica turned up. Abroad, Russian strikes have killed at least 33 civilians in Ukraine over three days, and NATO allies are worried about spillover."
+ },
+ "status": {
+  "local": {
+   "level": "steady",
+   "note": "Rain today; surf alert from midnight."
+  },
+  "regional": {
+   "level": "steady",
+   "note": "SoCal flood warning ended; record El Niño building."
+  },
+  "world": {
+   "level": "serious",
+   "note": "Kyiv strikes escalate; Houthi missile hits Riyadh."
+  }
+ },
+ "changes": [
+  "New: NWS issued a Beach Hazards Statement for the San Francisco Peninsula coast from 12 AM Friday to 1 AM Saturday (NWS).",
+  "Changed: today's Pacifica rain forecast is lighter than yesterday's, a tenth to a quarter inch rather than up to three-quarters (NWS).",
+  "Ended: yesterday's Beach Hazards Statement expired; the San Diego/Inyo flood warnings have ended, with a short Inyo and San Bernardino warning ending at 5 AM today.",
+  "New: the UN weather agency says this is the strongest El Niño on record, peaking in December and January and lasting through March.",
+  "New: Russian strikes killed 4 at a Kyiv shopping mall; Ukrainian authorities count at least 33 civilians killed in three days.",
+  "New: debris from an intercepted Houthi missile wounded 4 in a Riyadh office tower; the UAE left the Sudan Quad diplomatic group.",
+  "New: the NSA's call for faster quantum-resistant encryption was backed by OpenAI, Anthropic, Microsoft and Google.",
+  "Dropped for lack of new reporting: Hwy 1 Montara work detail, West Bank church attacks, Gaza, Mauritania, Arctic and UK sanction items, Nvidia closed-door session (now a public hearing today)."
+ ],
+ "coming_up": [
+  {
+   "when": "Today, rain until about 5 PM",
+   "date": "2026-12-03",
+   "level": "pacifica",
+   "title": "Rain and gusty wind in Pacifica",
+   "detail": "NWS: a tenth to a quarter inch, west-northwest wind 10 to 22 mph with gusts to 28 mph; a 40% chance of showers into early Friday.",
+   "sources": [
+    {
+     "name": "NWS San Francisco Bay Area",
+     "url": "https://forecast.weather.gov/MapClick.php?lat=37.6138&lon=-122.4869"
+    }
+   ]
+  },
+  {
+   "when": "Fri 12 AM – Sat 1 AM",
+   "date": "2026-12-04",
+   "level": "pacifica",
+   "title": "Beach Hazards Statement, Peninsula coast",
+   "detail": "Sneaker waves and rip currents; stay off jetties, rocks and the pier.",
+   "sources": [
+    {
+     "name": "NWS alerts, Pacifica",
+     "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+    }
+   ]
+  },
+  {
+   "when": "Fri–Tue",
+   "date": "2026-12-04",
+   "level": "pacifica",
+   "title": "Caltrans one-way traffic on Hwy 1 near Montara and Pescadero",
+   "detail": "Drainage and slide-repair work on scattered days through Dec 9; expect delays south of Pacifica.",
+   "sources": [
+    {
+     "name": "Caltrans QuickMap",
+     "url": "https://quickmap.dot.ca.gov/"
+    }
+   ]
+  },
+  {
+   "when": "Sat Dec 5",
+   "date": "2026-12-05",
+   "level": "world",
+   "title": "The Gambia presidential vote",
+   "detail": "Voters use the country's traditional marble system; President Barrow is seeking another term.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world"
+    }
+   ]
+  }
+ ],
+ "home_front": [
+  {
+   "id": "alerts",
+   "status": "watch",
+   "summary": "New surf alert from midnight tonight; no FEMA alerts.",
+   "items": [
+    {
+     "id": "alerts-beach-hazards",
+     "tag": "WATCH",
+     "severity": "hazard",
+     "title": "New Beach Hazards Statement starts tonight at midnight",
+     "detail": "NWS says sneaker waves and rip currents are expected on the Peninsula coast, including Pacifica, from 12 AM Friday to 1 AM Saturday. No FEMA IPAWS emergency alerts cover Pacifica today.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "NWS alerts, Pacifica",
+       "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+      },
+      {
+       "name": "FEMA IPAWS archive",
+       "url": "https://www.fema.gov/openfema-data-page/ipaws-archived-alerts-v1"
+      }
+     ],
+     "action": "Stay off the beach, jetties and pier Friday; keep children and pets away from the waterline.",
+     "when": "Fri 12 AM – Sat 1 AM",
+     "where": "Pacifica coast",
+     "lat": 37.61,
+     "lon": -122.5,
+     "area": 2
+    }
+   ]
+  },
+  {
+   "id": "utilities",
+   "status": "clear",
+   "summary": "No Pacifica outage or PSPS found; no hosting incident in the last 36 hours.",
+   "items": []
+  },
+  {
+   "id": "roads",
+   "status": "watch",
+   "summary": "Wet roads today; Hwy 1 one-way work south of Pacifica.",
+   "items": [
+    {
+     "id": "roads-hwy1-work",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Hwy 1 one-way traffic near Montara and Pescadero",
+     "detail": "Caltrans lists drainage work near Montara and slide repair near Pescadero on scattered days through Dec 9. Nothing is listed within Pacifica or at the Tom Lantos tunnels.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "infrastructure",
+     "sources": [
+      {
+       "name": "Caltrans QuickMap",
+       "url": "https://quickmap.dot.ca.gov/"
+      }
+     ],
+     "where": "Hwy 1, Montara to Pescadero",
+     "lat": 37.54,
+     "lon": -122.51,
+     "area": 2
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "status": "clear",
+   "summary": "Air quality moderate (AQI 51); no local advisories.",
+   "items": []
+  },
+  {
+   "id": "supplies",
+   "status": "clear",
+   "summary": "No verified local supply disruptions.",
+   "items": []
+  }
+ ],
+ "readiness": {
+  "default": {
+   "task": "Check flashlight and phone-charger batteries before the next storm.",
+   "why": "Strong El Niño winters bring wetter, windier weather and occasional short outages."
+  },
+  "3d": {
+   "task": "Confirm three days of drinking water, about 1 gallon per person per day.",
+   "why": "Storms can briefly disrupt water and power."
+  }
+ },
+ "ladder": [
+  {
+   "level": "pacifica",
+   "summary": "Quiet; no new local reporting.",
+   "items": []
+  },
+  {
+   "level": "california",
+   "summary": "Record El Niño building; Southern California flood warning over.",
+   "items": [
+    {
+     "id": "ca-elnino",
+     "tag": "WATCH",
+     "severity": "hazard",
+     "title": "UN says strongest El Niño on record peaks in December and January",
+     "detail": "The WMO says El Niño is almost certain to last through March, raising the odds of a wetter, stormier winter on the California coast. Pacifica's bluffs and pier are already storm-damaged.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/3/strongest-el-nino-on-record-to-peak-in-december-and-january-un-warns"
+      }
+     ],
+     "action": "If big storms are forecast, watch NWS warnings and avoid the bluff edges and beaches.",
+     "where": "Pacific Ocean / California",
+     "lat": 30,
+     "lon": -140,
+     "area": 5
+    },
+    {
+     "id": "ca-flood-over",
+     "tag": "INFO",
+     "severity": "hazard",
+     "title": "Southern California flood warning ended this morning",
+     "detail": "NWS flood warnings for Inyo and San Bernardino counties ended at 5 AM Thursday. The Bay Area was not affected. No new reporting on the earlier deaths.",
+     "trend": "easing",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "NWS alerts, California",
+       "url": "https://alerts.weather.gov/search?area=CA"
+      }
+     ],
+     "where": "Inyo / San Bernardino",
+     "lat": 35.5,
+     "lon": -116.5,
+     "area": 3
+    },
+    {
+     "id": "ca-gas-suit",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "California sues two Berkshire Hathaway fuel firms over gas-market manipulation",
+     "detail": "The state's gas-market watchdog alleges Pilot Travel Centers and Tartan Oil cost Californians hundreds of millions of dollars; Pilot denies wrongdoing. No price change at the pump is reported.",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "energy",
+     "sources": [
+      {
+       "name": "CalMatters",
+       "url": "https://calmatters.org/"
+      }
+     ],
+     "where": "California"
+    }
+   ]
+  },
+  {
+   "level": "usa",
+   "summary": "AI-driven cyber worries; Nvidia hearing; Supreme Court gun case.",
+   "items": [
+    {
+     "id": "us-crypto",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Tech firms back NSA call to move to quantum-resistant encryption",
+     "detail": "OpenAI, Anthropic, Microsoft and Google joined a statement after the NSA warned AI advances and data-harvesting raise risks to today's encryption. No action needed beyond keeping devices updated.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "cyber",
+     "sources": [
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/business/"
+      },
+      {
+       "name": "Defense One",
+       "url": "https://www.defenseone.com/"
+      }
+     ],
+     "where": "United States"
+    },
+    {
+     "id": "us-nvidia",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Nvidia chief faces Senate hearing on China ties today",
+     "detail": "Jensen Huang testifies in public after closed-door questioning; lawmakers also cite a suspected Chinese spy who sought an Nvidia job.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "political",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.com/news/world/us_and_canada"
+      }
+     ],
+     "where": "Washington, DC"
+    },
+    {
+     "id": "us-scotus-guns",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Supreme Court hears challenge to assault-style rifle bans",
+     "detail": "Justices appeared divided; a ruling could affect California's long-standing ban, expected by summer.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "political",
+     "sources": [
+      {
+       "name": "KQED",
+       "url": "https://www.kqed.org/news"
+      }
+     ],
+     "where": "Washington, DC"
+    },
+    {
+     "id": "us-china-space",
+     "tag": "INFO",
+     "severity": "watch",
+     "title": "Pentagon says China tested a space-based weapon",
+     "detail": "Defense One notes the test comes a month after the US disclosed its own orbital weapons. No new details since Wednesday.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "Defense One",
+       "url": "https://www.defenseone.com/"
+      }
+     ],
+     "where": "Orbit",
+     "lat": 38,
+     "lon": -100,
+     "area": 5
+    }
+   ]
+  },
+  {
+   "level": "west",
+   "summary": "NATO allies fear Ukraine war spillover.",
+   "items": [
+    {
+     "id": "west-nato",
+     "tag": "WATCH",
+     "severity": "elevated",
+     "title": "Rubio warns Ukraine war could spread to other countries",
+     "detail": "At a NATO meeting in Brussels, Rubio said spillover risk has grown; Poland urged shooting down Russian missiles and drones before they land. Allies cite hostile acts on NATO territory.",
+     "trend": "rising",
+     "confidence": "confirmed",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.com/news/world"
+      }
+     ],
+     "action": "Nothing for the household; watch for any NATO Article 4 call or direct NATO-Russia incident.",
+     "where": "Brussels / Eastern Europe",
+     "lat": 50.8,
+     "lon": 4.4,
+     "area": 4
+    }
+   ]
+  },
+  {
+   "level": "asia",
+   "summary": "China-North Korea ties deepen; India expands parliament.",
+   "items": [
+    {
+     "id": "asia-kim-xi",
+     "tag": "INFO",
+     "severity": "watch",
+     "title": "Xi and Kim agree to deepen cooperation after Kim's state visit",
+     "detail": "North Korea's leader finished his first state visit to China on Wednesday; no sanctions or arms details were announced.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "political",
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/sections/world/"
+      }
+     ],
+     "where": "Beijing",
+     "lat": 39.9,
+     "lon": 116.4,
+     "area": 4
+    },
+    {
+     "id": "asia-india-parl",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "India's parliament passes bills to expand seats and redraw districts",
+     "detail": "The delimitation bills cleared lawmakers Thursday; critics say they shift influence to populous northern states.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "political",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.com/news/world/asia"
+      }
+     ],
+     "where": "New Delhi",
+     "lat": 28.6,
+     "lon": 77.2,
+     "area": 3
+    }
+   ]
+  },
+  {
+   "level": "world",
+   "summary": "Kyiv strikes escalate; Houthi missile fire on Riyadh.",
+   "items": [
+    {
+     "id": "w-ukraine",
+     "tag": "WATCH",
+     "severity": "critical",
+     "title": "Russian strikes on Ukraine kill at least 33 civilians in three days",
+     "detail": "A Thursday strike on a Kyiv shopping mall killed four and wounded 12; BBC says the volume of drones and missiles overwhelmed Kyiv's air defences.",
+     "trend": "rising",
+     "confidence": "confirmed",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.com/news/world"
+      }
+     ],
+     "action": "If this widens to NATO territory or nuclear threats, the briefing level rises.",
+     "where": "Kyiv",
+     "lat": 50.45,
+     "lon": 30.52,
+     "area": 4
+    },
+    {
+     "id": "w-riyadh",
+     "tag": "WATCH",
+     "severity": "elevated",
+     "title": "Debris from intercepted Houthi missile wounds 4 in Riyadh",
+     "detail": "Saudi authorities say the cruise missile was launched by Yemen's Houthis; the Houthis have not commented. Fire between the two sides has continued since September.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/"
+      }
+     ],
+     "action": "Watch for strikes on Gulf oil facilities, which could move fuel prices.",
+     "where": "Riyadh",
+     "lat": 24.71,
+     "lon": 46.68,
+     "area": 3
+    },
+    {
+     "id": "w-sudan-uae",
+     "tag": "INFO",
+     "severity": "watch",
+     "title": "UAE leaves Sudan diplomatic Quad; Sudan welcomes the move",
+     "detail": "Abu Dhabi's exit is seen as an attempt to show commitment to a ceasefire; Khartoum called for an end to outside interference.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "political",
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/3/sudan-welcomes-uaes-quad-exit-calls-for-end-to-interference-in-affairs"
+      }
+     ],
+     "where": "Sudan",
+     "lat": 15.5,
+     "lon": 32.5,
+     "area": 3
+    }
+   ]
+  }
+ ],
+ "sources_used": [
+  {
+   "name": "NWS San Francisco",
+   "url": "https://www.weather.gov/mtr"
+  },
+  {
+   "name": "USGS",
+   "url": "https://earthquake.usgs.gov/"
+  },
+  {
+   "name": "NWS Tsunami Center",
+   "url": "https://www.tsunami.gov/"
+  },
+  {
+   "name": "Caltrans QuickMap",
+   "url": "https://quickmap.dot.ca.gov/"
+  },
+  {
+   "name": "FEMA IPAWS",
+   "url": "https://www.fema.gov/openfema-data-page/ipaws-archived-alerts-v1"
+  },
+  {
+   "name": "DreamHost status",
+   "url": "https://www.dreamhoststatus.com/"
+  },
+  {
+   "name": "BBC",
+   "url": "https://www.bbc.com/news"
+  },
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/"
+  },
+  {
+   "name": "NPR",
+   "url": "https://www.npr.org/sections/world/"
+  },
+  {
+   "name": "SFGate/AP",
+   "url": "https://www.sfgate.com/"
+  },
+  {
+   "name": "KQED",
+   "url": "https://www.kqed.org/news"
+  },
+  {
+   "name": "CalMatters",
+   "url": "https://calmatters.org/"
+  },
+  {
+   "name": "Defense One",
+   "url": "https://www.defenseone.com/"
+  }
+ ]
+}
