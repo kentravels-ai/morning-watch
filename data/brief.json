@@ -1,44 +1,42 @@
 {
  "schema": 1,
- "date": "2026-12-04",
- "generated_at": "2026-12-04T04:45:00-08:00",
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T04:35:00-08:00",
  "overall": {
   "level": "serious",
-  "headline": "Nothing needs action today; the surf alert now runs through Saturday night, and Iran says tankers hit mines in Hormuz.",
-  "bluf": "A Beach Hazards Statement for the Pacifica coast was extended to midnight Sunday, so stay off the beach, pier and rocks through the weekend. No FEMA alerts, outages or Hwy 1 closures in Pacifica turned up. Abroad, Iran's Guard says three tankers hit mines in the Strait of Hormuz, Indonesian police say 62 died in Papua unrest, and Russia's strikes on Kyiv continue."
+  "headline": "Nothing needs action today; surf stays dangerous through Sunday, and a US F-16 went down near Hormuz.",
+  "bluf": "Pacifica is quiet: no FEMA alerts, outages or Hwy 1 closures in town, but NWS keeps a Beach Hazards Statement in effect until midnight Sunday, so stay off the beach, pier and rocks. Abroad, a US F-16 went down near the Strait of Hormuz (pilot rescued, cause unknown), and Baloch separatists are holding about two dozen people at Pakistan's Reko Diq mine."
  },
  "status": {
   "local": {
    "level": "steady",
-   "note": "Surf alert through Sat night; roads open."
+   "note": "Surf alert to Sunday night; roads open."
   },
   "regional": {
    "level": "steady",
-   "note": "Calm weather; ICE surge tensions in state."
+   "note": "Calm weather; frost inland; ICE tensions."
   },
   "world": {
    "level": "serious",
-   "note": "Hormuz mine claims; Kyiv strikes; Papua unrest."
+   "note": "US jet down at Hormuz; Pakistan hostages."
   }
  },
  "changes": [
-  "Changed: NWS extended the Beach Hazards Statement for the Peninsula coast; it now ends 12 AM Monday Dec 7 instead of 1 AM Saturday (NWS).",
-  "Changed: Pacifica's rain forecast is now under a tenth of an inch, with a 50% chance this morning only; weekend is mostly sunny.",
-  "Ended: the Inyo and San Bernardino flood warning expires at 1 PM today.",
-  "New: Iran's Revolutionary Guard says three tankers caught fire after hitting mines in the Strait of Hormuz; unverified.",
-  "New: Indonesian police say the Papua unrest death toll is 62, up from 38 reported yesterday.",
-  "New: five people died in an explosives accident at Russia's Sarov nuclear research centre; officials report no radiation threat.",
-  "New: the US government warned of a 'significant threat' from AI to internet security; bitcoin fell on the news.",
-  "New: Houthis claim attacks on two Saudi bases; Syria says its naval chief died in one.",
-  "Dropped for lack of new reporting: El Niño outlook, California gas-market suit, Supreme Court rifle case, China space test, Kim-Xi visit, UAE-Sudan Quad exit."
+  "New: a US F-16 went down near the Strait of Hormuz Friday; the pilot was rescued, cause under investigation (CENTCOM, Al Jazeera).",
+  "New: Baloch separatists attacked Pakistan's Reko Diq mine camp; five killed and about two dozen still held hostage Saturday.",
+  "New: a truck fire in a Fujian, China highway tunnel killed 26.",
+  "Changed: Saudi Arabia says a Houthi missile hit a pier at Farasan port Saturday; no injuries.",
+  "Changed: Pacifica's rain chance moved to Sunday 9 AM-3 PM (30%); NWS Beach Hazards Statement still runs to 12 AM Monday.",
+  "Changed: Caltrans now lists a full Hwy 1 closure near San Francisco Dec 7-8 (maintenance) and Montara/Pescadero one-way work Dec 7-11.",
+  "Dropped for lack of new reporting: Iran's claim of three mined tankers, Papua unrest toll, Sarov accident, Yoon sentence, shadow-fleet meeting, González return, inland flood warning (expired)."
  ],
  "coming_up": [
   {
-   "when": "Now – Sun 11 PM",
-   "date": "2026-12-04",
+   "when": "Now – Sun 11:59 PM",
+   "date": "2026-12-05",
    "level": "pacifica",
    "title": "Beach Hazards Statement, Peninsula coast",
-   "detail": "Sneaker waves and rip currents; waves up to about 12 ft today. Stay off jetties, piers and rocks.",
+   "detail": "Sneaker waves and rip currents; stay off jetties, piers and rocks.",
    "sources": [
     {
      "name": "NWS alerts, Pacifica",
@@ -47,15 +45,15 @@
    ]
   },
   {
-   "when": "Today, Mon–Thu",
-   "date": "2026-12-04",
-   "level": "pacifica",
-   "title": "Hwy 1 one-way traffic near Montara and Pescadero",
-   "detail": "Caltrans drainage and slide-repair work today and Dec 7–10; expect delays south of Pacifica.",
+   "when": "Sat afternoon (Texas)",
+   "date": "2026-12-05",
+   "level": "usa",
+   "title": "Army firing-squad execution of Nidal Hasan, Fort Hood",
+   "detail": "Supreme Court declined to delay it; the first military firing-squad execution in the modern era per BBC.",
    "sources": [
     {
-     "name": "Caltrans QuickMap",
-     "url": "https://quickmap.dot.ca.gov/"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o"
     }
    ]
   },
@@ -64,24 +62,50 @@
    "date": "2026-12-05",
    "level": "world",
    "title": "The Gambia presidential vote",
-   "detail": "Voters use the country's traditional marble system.",
+   "detail": "President Barrow seeks a third term; voters use marbles.",
    "sources": [
     {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/03/voters-prepare-to-drop-their-marbles-in-uniquely-gambian-electoral-process"
+     "name": "SFGate/AP",
+     "url": "https://www.sfgate.com/news/world/"
     }
    ]
   },
   {
-   "when": "Sat night",
-   "date": "2026-12-05",
+   "when": "Sun 9 AM – 3 PM",
+   "date": "2026-12-06",
    "level": "pacifica",
-   "title": "Slight chance of light rain after 4 AM Sunday",
-   "detail": "NWS: 20% chance, otherwise mostly sunny and mild around 55-58.",
+   "title": "30% chance of light rain in Pacifica",
+   "detail": "Otherwise partly sunny, high near 55; sunny Monday.",
    "sources": [
     {
      "name": "NWS San Francisco Bay Area",
      "url": "https://forecast.weather.gov/MapClick.php?lat=37.6138&lon=-122.4869"
+    }
+   ]
+  },
+  {
+   "when": "Mon Dec 7",
+   "date": "2026-12-07",
+   "level": "california",
+   "title": "California Legislature sworn in",
+   "detail": "KQED: both chambers reach gender parity for the first time.",
+   "sources": [
+    {
+     "name": "KQED",
+     "url": "https://www.kqed.org/news"
+    }
+   ]
+  },
+  {
+   "when": "Mon Dec 7 – Fri Dec 11",
+   "date": "2026-12-07",
+   "level": "pacifica",
+   "title": "Hwy 1 work: Montara, Pescadero; full closure near San Francisco Dec 7-8",
+   "detail": "One-way traffic for drainage and slide repair south of Pacifica; expect delays on the coast route.",
+   "sources": [
+    {
+     "name": "Caltrans QuickMap",
+     "url": "https://quickmap.dot.ca.gov/"
     }
    ]
   }
@@ -90,15 +114,15 @@
   {
    "id": "alerts",
    "status": "watch",
-   "summary": "Surf alert extended to Sunday night; no FEMA alerts.",
+   "summary": "Surf alert to Sunday night; no FEMA alerts.",
    "items": [
     {
      "id": "alerts-beach-hazards",
      "tag": "WATCH",
      "severity": "hazard",
-     "title": "Beach Hazards Statement extended through Sunday night",
-     "detail": "NWS issued at 11:21 PM Thursday: sneaker waves and rip currents on the Peninsula coast, including Pacifica, from 12 AM Friday to 12 AM Monday. No FEMA IPAWS emergency alerts cover Pacifica.",
-     "trend": "rising",
+     "title": "Beach Hazards Statement in effect through Sunday night",
+     "detail": "NWS San Francisco issued it Dec 4 at 10:01 AM for the San Francisco Peninsula coast, including Pacifica, until 12 AM Monday. The feed shows no FEMA IPAWS emergency alerts covering Pacifica.",
+     "trend": "steady",
      "confidence": "confirmed",
      "topic": "environment",
      "sources": [
@@ -111,8 +135,8 @@
        "url": "https://www.fema.gov/openfema-data-page/ipaws-archived-alerts-v1"
       }
      ],
-     "action": "Stay off the beach, jetties, rocks and pier through Sunday; keep children and pets away from the waterline, and never turn your back on the ocean.",
-     "when": "Fri 12 AM – Mon 12 AM",
+     "action": "Stay off the beach, jetties, rocks and pier through Sunday; keep children and pets back from the waterline and never turn your back on the ocean.",
+     "when": "Now – Mon 12 AM",
      "where": "Pacifica coast",
      "lat": 37.61,
      "lon": -122.5,
@@ -128,15 +152,15 @@
   },
   {
    "id": "roads",
-   "status": "watch",
-   "summary": "Hwy 1 open; one-way work south of Pacifica.",
+   "status": "clear",
+   "summary": "Hwy 1 open in Pacifica; work south of town from Monday.",
    "items": [
     {
      "id": "roads-hwy1-work",
      "tag": "INFO",
      "severity": "low",
-     "title": "Hwy 1 one-way traffic near Montara and Pescadero",
-     "detail": "Caltrans lists drainage work near Montara and slide repair near Pescadero today and Dec 7-10. Nothing is listed within Pacifica or at the Tom Lantos tunnels.",
+     "title": "Hwy 1 one-way work near Montara and Pescadero, Dec 7-11",
+     "detail": "Caltrans lists drainage work near Montara and slide repair near Pescadero, plus a full Hwy 1 maintenance closure near San Francisco Dec 7-8. Nothing is listed inside Pacifica or at the Tom Lantos tunnels.",
      "trend": "steady",
      "confidence": "confirmed",
      "topic": "infrastructure",
@@ -146,6 +170,7 @@
        "url": "https://quickmap.dot.ca.gov/"
       }
      ],
+     "when": "Mon Dec 7 – Fri Dec 11",
      "where": "Hwy 1, Montara to Pescadero",
      "lat": 37.54,
      "lon": -122.51,
@@ -156,7 +181,7 @@
   {
    "id": "health",
    "status": "clear",
-   "summary": "Air quality good (AQI 38); no local advisories.",
+   "summary": "Air quality good (AQI 42); no local advisories.",
    "items": []
   },
   {
@@ -168,8 +193,8 @@
  ],
  "readiness": {
   "default": {
-   "task": "Review where you would go if beach-area streets were closed again by surf.",
-   "why": "Pacifica had a coastal evacuation advisory on Nov 25, and big surf continues this weekend."
+   "task": "Check that your phone alerts (SMC Alert, Wireless Emergency Alerts) are on and your go-bag is by the door.",
+   "why": "Big surf continues through Sunday and Pacifica had a coastal evacuation advisory on Nov 25."
   },
   "3d": {
    "task": "Confirm three days of drinking water, about 1 gallon per person per day.",
@@ -179,14 +204,14 @@
  "ladder": [
   {
    "level": "pacifica",
-   "summary": "Surf alert; erosion damage from last week's king tides remains.",
+   "summary": "Surf alert; bluff damage from king tides still unrepaired.",
    "items": [
     {
      "id": "pac-erosion",
      "tag": "INFO",
      "severity": "hazard",
      "title": "Seaside bluff homes and pier remain damaged after king tides",
-     "detail": "ABC7 reported Nov 30 that 14 homes at Viewpointe at Seaside were red-tagged and evacuated, and the pier lost its outer end. No new reports since Nov 30; keep clear of the bluff edge and seawall during this weekend's surf.",
+     "detail": "ABC7 reported Nov 30 that 14 homes at Viewpointe at Seaside were red-tagged and the pier lost its outer end. No new reports since Nov 30; keep clear of the bluff edge and seawall during this weekend's surf.",
      "trend": "steady",
      "confidence": "confirmed",
      "topic": "environment",
@@ -205,39 +230,15 @@
   },
   {
    "level": "california",
-   "summary": "Quiet weather; immigration-enforcement tensions rise.",
+   "summary": "Frost inland; immigration-enforcement tensions.",
    "items": [
     {
-     "id": "ca-ice",
-     "tag": "INFO",
-     "severity": "watch",
-     "title": "California officials seek investigations after ICE surge clashes",
-     "detail": "CalMatters reports viral incidents of agents using force against protesters; KQED says ICE detained 7 people in Sonoma County Wednesday. State officials are asking for inquiries.",
-     "trend": "new",
-     "confidence": "likely",
-     "topic": "public-safety",
-     "sources": [
-      {
-       "name": "CalMatters",
-       "url": "https://calmatters.org/"
-      },
-      {
-       "name": "KQED",
-       "url": "https://www.kqed.org/news"
-      }
-     ],
-     "where": "California",
-     "lat": 37.8,
-     "lon": -121.5,
-     "area": 3
-    },
-    {
-     "id": "ca-flood-over",
+     "id": "ca-freeze",
      "tag": "INFO",
      "severity": "hazard",
-     "title": "Inyo and San Bernardino flood warning ends at 1 PM",
-     "detail": "NWS Las Vegas says the warning ends today; a Freeze Watch for the Antelope Valley runs Fri night to Sat 8 AM. The Bay Area is not affected.",
-     "trend": "easing",
+     "title": "Freeze warnings for Antelope Valley and North Coast interior until 8 AM",
+     "detail": "NWS Los Angeles and Eureka issued freeze warnings for the Antelope Valley and interior Del Norte, Humboldt and Mendocino. The Bay Area is not covered.",
+     "trend": "new",
      "confidence": "confirmed",
      "topic": "environment",
      "sources": [
@@ -246,52 +247,92 @@
        "url": "https://alerts.weather.gov/search?area=CA"
       }
      ],
-     "where": "Inyo / San Bernardino",
-     "lat": 35.5,
-     "lon": -116.5,
+     "where": "Antelope Valley, North Coast",
+     "lat": 36.5,
+     "lon": -120.0,
+     "area": 3
+    },
+    {
+     "id": "ca-ice",
+     "tag": "INFO",
+     "severity": "watch",
+     "title": "Viral clashes mark ICE surge in the Central Valley",
+     "detail": "CalMatters (Dec 4) says viral incidents between agents and protesters have raised tension, and state officials are seeking investigations. No new Bay Area enforcement action was found.",
+     "trend": "steady",
+     "confidence": "likely",
+     "topic": "public-safety",
+     "sources": [
+      {
+       "name": "CalMatters",
+       "url": "https://calmatters.org/"
+      }
+     ],
+     "where": "Central Valley",
+     "lat": 37.0,
+     "lon": -120.5,
      "area": 3
     }
    ]
   },
   {
    "level": "usa",
-   "summary": "AI security warning; Nvidia hearing.",
+   "summary": "Hasan execution today; AI-security warnings; Nvidia fallout.",
    "items": [
     {
-     "id": "us-ai-crypto",
-     "tag": "WATCH",
-     "severity": "watch",
-     "title": "US warns of AI-discovered 'significant threat' to internet security; bitcoin falls",
-     "detail": "The NSA urged faster moves to quantum-resistant encryption and tech firms backed the call; markets reacted Friday. Details of the AI-found threat are not public.",
-     "trend": "rising",
-     "confidence": "likely",
-     "topic": "cyber",
+     "id": "us-hasan",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Fort Hood attacker to be executed by firing squad today",
+     "detail": "The Supreme Court refused a delay for Nidal Hasan, who killed 13 in 2009. Military authorities have not reported any security concern.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "public-safety",
      "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o"
+      },
       {
        "name": "SFGate/AP",
        "url": "https://www.sfgate.com/news/world/"
-      },
+      }
+     ],
+     "where": "Fort Hood, Texas",
+     "lat": 31.14,
+     "lon": -97.78,
+     "area": 2
+    },
+    {
+     "id": "us-quantum",
+     "tag": "WATCH",
+     "severity": "watch",
+     "title": "FBI and NSA urge preparing for quantum-resistant encryption",
+     "detail": "The FBI cyber chief repeated the call Dec 4, two days after the NSA's warning that adversaries are collecting encrypted traffic. The household step is routine hygiene only.",
+     "trend": "steady",
+     "confidence": "likely",
+     "topic": "cyber",
+     "sources": [
       {
        "name": "Defense One",
        "url": "https://www.defenseone.com/"
       }
      ],
-     "action": "Keep phones and computers updated; no other step needed unless the agencies publish specific patches.",
+     "action": "Keep phones and computers updated and use a password manager; act if agencies publish specific patches.",
      "where": "United States"
     },
     {
      "id": "us-nvidia",
      "tag": "INFO",
      "severity": "low",
-     "title": "Nvidia chief says AI chips were smuggled into China at Senate hearing",
-     "detail": "Jensen Huang faced senators Thursday on chip smuggling and ties to an alleged Chinese spy.",
+     "title": "Nvidia chief's Senate testimony transcripts released",
+     "detail": "BBC says transcripts show Jensen Huang answered 'I don't recall' or 'I don't know' over 250 times; AI stocks fell Friday.",
      "trend": "new",
      "confidence": "confirmed",
      "topic": "political",
      "sources": [
       {
        "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo"
+       "url": "https://www.bbc.co.uk/news/us-canada"
       }
      ],
      "where": "Washington, DC",
@@ -303,225 +344,188 @@
   },
   {
    "level": "west",
-   "summary": "Europe targets Russia's shadow fleet; fake-transcript row.",
+   "summary": "UK spy chief warns on AI; Russian losses.",
    "items": [
     {
-     "id": "west-fake",
+     "id": "west-mi6",
      "tag": "INFO",
      "severity": "watch",
-     "title": "Russia summons UK and French envoys over a transcript London and Paris call fake",
-     "detail": "Britain and France say the alleged leaders' call is 'transparent nonsense'; officials say it is a false claim spreading in Russian media.",
+     "title": "UK spy chief at Doha Forum: AI could speed conflict, cyber disruption ahead",
+     "detail": "MI6 head Blaise Metreweli also said Iran's activity in the Strait could restart the war, and that over 600,000 Russian troops have been killed in Ukraine, per AP.",
      "trend": "new",
-     "confidence": "confirmed",
-     "topic": "information",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know"
-      }
-     ],
-     "where": "London / Paris / Moscow",
-     "lat": 51.5,
-     "lon": -0.1,
-     "area": 3
-    },
-    {
-     "id": "west-shadow",
-     "tag": "INFO",
-     "severity": "watch",
-     "title": "About 40 nations meet in Paris on Russia's shadow tanker fleet",
-     "detail": "France says the fleet is a direct threat to Europe's safety; the aim is tougher action against it.",
-     "trend": "new",
-     "confidence": "confirmed",
-     "topic": "conflict",
+     "confidence": "likely",
+     "topic": "cyber",
      "sources": [
       {
        "name": "SFGate/AP",
        "url": "https://www.sfgate.com/news/world/"
       }
      ],
-     "where": "Paris",
-     "lat": 48.86,
-     "lon": 2.35,
-     "area": 4
-    },
-    {
-     "id": "west-venezuela",
-     "tag": "INFO",
-     "severity": "low",
-     "title": "Opposition leader Edmundo González returns to Venezuela",
-     "detail": "Seen by many as the rightful winner of the 2024 election; BBC reports his return.",
-     "trend": "new",
-     "confidence": "confirmed",
-     "topic": "political",
-     "sources": [
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.com/news/world"
-      }
-     ],
-     "where": "Venezuela",
-     "lat": 10.5,
-     "lon": -66.9,
+     "where": "Doha / London",
+     "lat": 51.5,
+     "lon": -0.1,
      "area": 3
     }
    ]
   },
   {
    "level": "asia",
-   "summary": "Papua unrest deadly; Yoon sentence cut.",
+   "summary": "Hostages at Pakistan mine; deadly tunnel fire in China.",
    "items": [
     {
-     "id": "asia-papua",
+     "id": "asia-rekodiq",
      "tag": "WATCH",
      "severity": "elevated",
-     "title": "Papua unrest kills at least 62, Indonesian police say",
-     "detail": "Mobs burned homes and shops after the Dec 1 independence anniversary; 69 were injured and most victims were beaten or trapped in burning buildings. Separatist rebels have stepped up attacks.",
-     "trend": "rising",
+     "title": "Baloch separatists hold about two dozen hostages at Pakistan's Reko Diq mine",
+     "detail": "The BLF attacked the camp late Friday; the provincial chief minister says four civilians and a security officer died, 14 were hurt and over 950 were secured. Two Australians and two South Africans are reportedly among the hostages.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "terrorism",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/world/asia"
+      }
+     ],
+     "action": "Nothing for the household; if you have Pakistan travel, check State Department advisories.",
+     "where": "Chagai, Balochistan",
+     "lat": 29.1,
+     "lon": 62.4,
+     "area": 3
+    },
+    {
+     "id": "asia-tunnel",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Truck fire in Fujian highway tunnel kills 26",
+     "detail": "Chinese state media says the fire began around midnight Friday in a tunnel in Ningde and trapped vehicles in heavy smoke.",
+     "trend": "new",
      "confidence": "confirmed",
      "topic": "public-safety",
      "sources": [
       {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia"
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o"
       },
       {
        "name": "SFGate/AP",
        "url": "https://www.sfgate.com/news/world/"
       }
      ],
-     "action": "Nothing for the household; watch for travel advisories for Indonesia.",
+     "where": "Ningde, Fujian",
+     "lat": 26.66,
+     "lon": 119.55,
+     "area": 2
+    },
+    {
+     "id": "asia-papua",
+     "tag": "INFO",
+     "severity": "watch",
+     "title": "Papua unrest: police toll was 62 on Dec 4",
+     "detail": "No new casualty figure found since Friday's report; watch for Indonesia travel notices.",
+     "trend": "steady",
+     "confidence": "likely",
+     "topic": "public-safety",
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia"
+      }
+     ],
      "where": "Papua, Indonesia",
      "lat": -4.3,
      "lon": 138.0,
      "area": 3
-    },
-    {
-     "id": "asia-yoon",
-     "tag": "INFO",
-     "severity": "low",
-     "title": "South Korean court lowers ex-President Yoon's sentence for drone incursions",
-     "detail": "Prosecutors said he provoked North Korea as a pretext for his December 2024 martial law.",
-     "trend": "new",
-     "confidence": "confirmed",
-     "topic": "political",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/4/south-korean-court-lowers-ex-president-yoons-sentence-for-drone-incursions"
-      }
-     ],
-     "where": "Seoul",
-     "lat": 37.57,
-     "lon": 126.98,
-     "area": 2
     }
    ]
   },
   {
    "level": "world",
-   "summary": "Hormuz mine claims; Kyiv strikes; Houthi-Saudi fire.",
+   "summary": "US jet down at Hormuz; Houthi-Saudi strikes; Lebanon protests.",
    "items": [
     {
-     "id": "w-hormuz",
+     "id": "w-f16",
      "tag": "WATCH",
      "severity": "elevated",
-     "title": "Iran says three tankers hit mines in Strait of Hormuz",
-     "detail": "The Revolutionary Guard says they caught fire and exploded since Thursday night; two more turned back. The claim is unverified. Iran is hosting a regional trade summit under a US naval blockade.",
-     "trend": "rising",
-     "confidence": "likely",
-     "topic": "energy",
+     "title": "US F-16 goes down near Strait of Hormuz; pilot rescued",
+     "detail": "CENTCOM says the pilot ejected near Oman's coast and is in good condition; cause is under investigation. Iran claims another US jet shot it down, and CBS cites a US official saying a missile likely did. The US-Iran war is in its tenth month and Hormuz remains closed.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "conflict",
      "sources": [
       {
-       "name": "SFGate/AP",
-       "url": "https://www.sfgate.com/news/world/"
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o"
       }
      ],
-     "action": "Watch for oil and gasoline price moves; top off the fuel tank if prices jump.",
+     "action": "Watch for oil and gasoline price moves; top off the car's fuel tank if prices jump.",
      "where": "Strait of Hormuz",
      "lat": 26.6,
      "lon": 56.3,
      "area": 4
     },
     {
-     "id": "w-ukraine",
-     "tag": "WATCH",
-     "severity": "critical",
-     "title": "Russia's strikes on Kyiv continue; shopping centre hit Thursday",
-     "detail": "BBC says the volume of drones and missiles overwhelmed Kyiv's air defences. No newer casualty total was in Friday's feeds.",
-     "trend": "steady",
-     "confidence": "confirmed",
-     "topic": "conflict",
-     "sources": [
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo"
-      }
-     ],
-     "action": "If this widens to NATO territory or nuclear threats, the briefing level rises.",
-     "where": "Kyiv",
-     "lat": 50.45,
-     "lon": 30.52,
-     "area": 4
-    },
-    {
      "id": "w-houthi",
      "tag": "WATCH",
      "severity": "elevated",
-     "title": "Houthis claim attacks on two Saudi bases; Syria says its naval chief died",
-     "detail": "Syrian officials told Reuters the officer was killed during a Saudi exercise; Saudi Arabia has not been quoted in the feed.",
-     "trend": "new",
+     "title": "Saudi Arabia says Houthi missile hit pier at Farasan port",
+     "detail": "The Saudi military reports damage but no injuries Saturday and an intercepted drone over the south. Strikes between the two sides are escalating.",
+     "trend": "rising",
      "confidence": "likely",
      "topic": "conflict",
      "sources": [
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o"
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/"
       }
      ],
      "action": "Watch for strikes on Gulf oil facilities, which could move fuel prices.",
-     "where": "Saudi Arabia",
-     "lat": 24.7,
-     "lon": 46.7,
+     "where": "Farasan, Saudi Arabia",
+     "lat": 16.7,
+     "lon": 42.1,
      "area": 3
     },
     {
-     "id": "w-sarov",
+     "id": "w-lebanon",
      "tag": "INFO",
      "severity": "watch",
-     "title": "Five die in explosives accident at Russian nuclear research centre",
-     "detail": "Officials say radiation is normal and there is no threat to people or the environment.",
+     "title": "Hezbollah supporters block Beirut roads for days; grenade attack hurts three soldiers",
+     "detail": "Al Jazeera says protests reached the airport road and the south as the government weighs disarming Hezbollah, though the deputy PM says not by force.",
      "trend": "new",
      "confidence": "confirmed",
-     "topic": "public-safety",
+     "topic": "political",
      "sources": [
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo"
-      },
-      {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre"
+       "url": "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government"
       }
      ],
-     "where": "Sarov, Russia",
-     "lat": 54.93,
-     "lon": 43.32,
-     "area": 2
+     "where": "Beirut, Lebanon",
+     "lat": 33.89,
+     "lon": 35.5,
+     "area": 3
     },
     {
      "id": "w-gaza",
      "tag": "INFO",
      "severity": "watch",
-     "title": "Storms batter Gaza; UN says Israeli restrictions hamper aid",
-     "detail": "Israel and Hamas were urged to remove obstacles to relief; the Board of Peace reports allegations against Hamas.",
-     "trend": "new",
+     "title": "Winter storms flood Gaza tents; aid still restricted",
+     "detail": "Al Jazeera reports displaced families in flooded tents with little food, while leaders at the Doha Forum criticised continuing Israeli strikes.",
+     "trend": "steady",
      "confidence": "confirmed",
      "topic": "conflict",
      "sources": [
       {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza"
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/"
       }
      ],
      "where": "Gaza",
@@ -564,10 +568,6 @@
   {
    "name": "Al Jazeera",
    "url": "https://www.aljazeera.com/"
-  },
-  {
-   "name": "The Guardian",
-   "url": "https://www.theguardian.com/world"
   },
   {
    "name": "SFGate/AP",
