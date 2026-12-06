@@ -1,0 +1,543 @@
+{
+ "schema": 1,
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T04:50:00-08:00",
+ "overall": {
+  "level": "serious",
+  "headline": "Nothing needs action today; surf warnings continue, and tankers are burning in the Gulf of Oman.",
+  "bluf": "Pacifica is quiet: no FEMA alerts, outages or Hwy 1 closures in town, but NWS has a Beach Hazards Statement through tonight and a High Surf Advisory all day Monday, so stay off the beach, pier and rocks. Abroad, Iran and the UAE report several tankers hit near Hormuz and Fujairah, Israel says it killed Hamas's military chief, and Israel's deadline to form a new government falls today."
+ },
+ "status": {
+  "local": {
+   "level": "steady",
+   "note": "Surf alerts to Monday night; roads open."
+  },
+  "regional": {
+   "level": "steady",
+   "note": "Calm weather; Hwy 1 work from Monday."
+  },
+  "world": {
+   "level": "serious",
+   "note": "Tankers hit near Hormuz; Gaza strike."
+  }
+ },
+ "changes": [
+  "New: NWS added a High Surf Advisory for Monday 12 AM-10 PM; the Beach Hazards Statement now runs to 12 AM Monday.",
+  "New: Iran's navy says five tankers were hit in the eastern Strait of Hormuz; UKMTO logged four incidents off Fujairah, UAE, since Friday (Al Jazeera).",
+  "New: Israel says it killed Hamas military-wing head Nafez Sabih in a Gaza City strike; at least six died, per Civil Defence.",
+  "New: Iran says it seized the US sea drone that rescued the downed F-16 pilot (Iranian claim, unverified).",
+  "New: Lebanon's president urged calm after days of Hezbollah-backed protests; Hezbollah called for open-ended demonstrations.",
+  "Changed: Reko Diq mine attack toll now eight killed, three of them foreigners, per BBC; dozens were held hostage.",
+  "Done: the Fort Hood attacker was executed by firing squad Saturday night (BBC).",
+  "Dropped for lack of new reporting: Fujian tunnel fire, Papua unrest, MI6 speech, Nvidia transcripts, Central Valley ICE clashes, freeze warnings (expired this morning), Pacifica bluff damage."
+ ],
+ "coming_up": [
+  {
+   "when": "Now – Mon 12 AM",
+   "date": "2026-12-06",
+   "level": "pacifica",
+   "title": "Beach Hazards Statement, Peninsula coast",
+   "detail": "Sneaker waves and rip currents; stay off jetties, piers and rocks.",
+   "sources": [
+    {
+     "name": "NWS alerts, Pacifica",
+     "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+    }
+   ]
+  },
+  {
+   "when": "Mon 12 AM – 10 PM",
+   "date": "2026-12-07",
+   "level": "pacifica",
+   "title": "High Surf Advisory, Peninsula coast",
+   "detail": "Same advice: stay out of the water and off waterside rocks.",
+   "sources": [
+    {
+     "name": "NWS alerts, Pacifica",
+     "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+    }
+   ]
+  },
+  {
+   "when": "Mon Dec 7 – Fri Dec 11",
+   "date": "2026-12-07",
+   "level": "pacifica",
+   "title": "Hwy 1 work: full closure near San Francisco Dec 7-8; one-way at Montara",
+   "detail": "Caltrans lists drainage work near Montara and slide repair near Pescadero; nothing inside Pacifica.",
+   "sources": [
+    {
+     "name": "Caltrans QuickMap",
+     "url": "https://quickmap.dot.ca.gov/"
+    }
+   ]
+  },
+  {
+   "when": "Mon Dec 7",
+   "date": "2026-12-07",
+   "level": "california",
+   "title": "California Legislature sworn in",
+   "detail": "KQED: both chambers reach gender parity for the first time.",
+   "sources": [
+    {
+     "name": "KQED",
+     "url": "https://www.kqed.org/news"
+    }
+   ]
+  },
+  {
+   "when": "Today (Israel)",
+   "date": "2026-12-06",
+   "level": "west",
+   "title": "Eisenkot's deadline to form an Israeli government",
+   "detail": "He can ask for a one-time 14-day extension; ultra-Orthodox parties are weighing his proposal.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
+    }
+   ]
+  }
+ ],
+ "home_front": [
+  {
+   "id": "alerts",
+   "status": "watch",
+   "summary": "Surf alerts to Monday night; no FEMA alerts.",
+   "items": [
+    {
+     "id": "alerts-surf",
+     "tag": "WATCH",
+     "severity": "hazard",
+     "title": "Beach Hazards Statement today, High Surf Advisory Monday",
+     "detail": "NWS San Francisco issued both at 12:08 AM today for the Peninsula coast including Pacifica. The IPAWS feed shows no emergency alert covering Pacifica.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "NWS alerts, Pacifica",
+       "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+      },
+      {
+       "name": "FEMA IPAWS archive",
+       "url": "https://www.fema.gov/openfema-data-page/ipaws-archived-alerts-v1"
+      }
+     ],
+     "action": "Stay out of the water and off the pier, jetties and rocks through Monday night; keep children and pets back and never turn your back on the ocean.",
+     "when": "Now – Mon 10 PM",
+     "where": "Pacifica coast",
+     "lat": 37.61,
+     "lon": -122.5,
+     "area": 2
+    }
+   ]
+  },
+  {
+   "id": "utilities",
+   "status": "clear",
+   "summary": "No Pacifica outage or PSPS found; DreamHost incident resolved.",
+   "items": [
+    {
+     "id": "util-dreamhost",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "DreamHost US-East connectivity incident resolved",
+     "detail": "DreamHost says the Ashburn data-center connectivity problem was fixed and stable since about 3:20 PM PT Saturday. If a site still fails to load, clear the browser cache.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "infrastructure",
+     "sources": [
+      {
+       "name": "DreamHost status",
+       "url": "https://www.dreamhoststatus.com/"
+      }
+     ],
+     "when": "Resolved Sat 3:20 PM PT"
+    }
+   ]
+  },
+  {
+   "id": "roads",
+   "status": "clear",
+   "summary": "Hwy 1 open in Pacifica; work south of town from Monday.",
+   "items": [
+    {
+     "id": "roads-hwy1-work",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Hwy 1 work Dec 7-11: full closure near San Francisco Dec 7-8, one-way at Montara",
+     "detail": "Caltrans lists drainage work near Montara and slide repair near Pescadero. Nothing is listed inside Pacifica or at the Tom Lantos tunnels; expect delays heading north or south.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "infrastructure",
+     "sources": [
+      {
+       "name": "Caltrans QuickMap",
+       "url": "https://quickmap.dot.ca.gov/"
+      }
+     ],
+     "when": "Mon Dec 7 – Fri Dec 11",
+     "where": "Hwy 1, Montara to SF",
+     "lat": 37.54,
+     "lon": -122.51,
+     "area": 2
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "status": "clear",
+   "summary": "Air quality moderate (AQI 52); no local advisories.",
+   "items": []
+  },
+  {
+   "id": "supplies",
+   "status": "clear",
+   "summary": "No verified local supply disruptions.",
+   "items": []
+  }
+ ],
+ "readiness": {
+  "default": {
+   "task": "Test your weather radio or phone alerts and keep your go-bag by the door.",
+   "why": "Surf alerts run through Monday and coastal hazards can change fast."
+  },
+  "3d": {
+   "task": "Confirm three days of drinking water, about 1 gallon per person per day.",
+   "why": "Cheap insurance before winter storms."
+  }
+ },
+ "ladder": [
+  {
+   "level": "pacifica",
+   "summary": "Quiet; surf the main hazard.",
+   "items": []
+  },
+  {
+   "level": "california",
+   "summary": "Calm; Legislature sworn in Monday.",
+   "items": [
+    {
+     "id": "ca-leg",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Legislature swears in a new class Monday",
+     "detail": "KQED says the state Senate and Assembly will both reach gender parity for the first time.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "political",
+     "sources": [
+      {
+       "name": "KQED",
+       "url": "https://www.kqed.org/news"
+      }
+     ],
+     "where": "Sacramento",
+     "lat": 38.58,
+     "lon": -121.49,
+     "area": 2
+    }
+   ]
+  },
+  {
+   "level": "usa",
+   "summary": "Fort Hood execution carried out; AI-security push.",
+   "items": [
+    {
+     "id": "us-hasan",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Fort Hood attacker executed by firing squad",
+     "detail": "BBC reports the first US military execution since 1961, carried out Saturday night after a long legal fight. No security incidents were reported.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "public-safety",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o"
+      }
+     ],
+     "where": "Fort Hood, Texas",
+     "lat": 31.14,
+     "lon": -97.78,
+     "area": 2
+    },
+    {
+     "id": "us-encryption",
+     "tag": "INFO",
+     "severity": "watch",
+     "title": "OpenAI and Anthropic say they are speeding encryption upgrades",
+     "detail": "Al Jazeera reports both firms found weaknesses in current systems; it follows NSA and FBI calls this week to move to quantum-resistant encryption. Nothing for households beyond keeping devices updated.",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "cyber",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems"
+      },
+      {
+       "name": "Defense One",
+       "url": "https://www.defenseone.com/"
+      }
+     ],
+     "where": "United States"
+    },
+    {
+     "id": "us-markets",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Stocks slip; volatility gauge jumps",
+     "detail": "S&P 500 fell 1.5% Friday and the VIX rose 17% to 21.7, still below the 25 stress mark. Oil eased about 1.4%.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "economy",
+     "sources": [
+      {
+       "name": "Market feed (Yahoo Finance data)",
+       "url": "https://finance.yahoo.com/"
+      }
+     ],
+     "where": "United States"
+    }
+   ]
+  },
+  {
+   "level": "west",
+   "summary": "Israel's government deadline today; Bondi anniversary.",
+   "items": [
+    {
+     "id": "west-israel-gov",
+     "tag": "WATCH",
+     "severity": "watch",
+     "title": "Eisenkot faces deadline to form Israel's next government",
+     "detail": "Al Jazeera says he is expected to tell the president he has a government, with ultra-Orthodox and Arab parties holding the outcome; he can seek a 14-day extension. A change of prime minister would affect Gaza and Iran policy.",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "political",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
+      }
+     ],
+     "action": "Nothing for the household; watch for war-policy changes that could move oil prices.",
+     "where": "Jerusalem",
+     "lat": 31.77,
+     "lon": 35.21,
+     "area": 3
+    },
+    {
+     "id": "west-bondi",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Thousands mark one year since Bondi Beach Hanukkah shooting",
+     "detail": "BBC says crowds gathered in Sydney Sunday to commemorate the attack.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "terrorism",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.com/news/world"
+      }
+     ],
+     "where": "Sydney, Australia",
+     "lat": -33.89,
+     "lon": 151.27,
+     "area": 2
+    }
+   ]
+  },
+  {
+   "level": "asia",
+   "summary": "Mine attack in Pakistan; Indonesia quake offshore.",
+   "items": [
+    {
+     "id": "asia-rekodiq",
+     "tag": "WATCH",
+     "severity": "elevated",
+     "title": "Eight killed in militant attack on Pakistan's Reko Diq mine; hostages held",
+     "detail": "BBC says three foreigners are among eight dead and dozens more were held hostage; Balochistan's chief minister blamed Baloch Liberation Army-linked militants and security forces launched an operation. Barrick confirmed the attack.",
+     "trend": "rising",
+     "confidence": "confirmed",
+     "topic": "terrorism",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.com/news/world/asia"
+      },
+      {
+       "name": "CTV/Reuters",
+       "url": "https://www.ctvnews.ca/business/article/militants-take-hostages-at-canadian-miner-barricks-project-in-pakistan/"
+      }
+     ],
+     "action": "Nothing for the household; check State Department advisories if you plan Pakistan travel.",
+     "where": "Chagai, Balochistan",
+     "lat": 29.1,
+     "lon": 62.4,
+     "area": 3
+    }
+   ]
+  },
+  {
+   "level": "world",
+   "summary": "Tankers hit near Hormuz; Hamas chief killed; Lebanon tension.",
+   "items": [
+    {
+     "id": "w-tankers",
+     "tag": "WATCH",
+     "severity": "elevated",
+     "title": "Tankers hit near Hormuz and off Fujairah, UAE",
+     "detail": "Iran's navy says five tankers were struck in the eastern Strait; UKMTO logged four incidents off Fujairah since Friday, including one fire, with several crew injured. Al Jazeera says Houthi drones were also shot down over Saudi Arabia and Gulf diplomats met in Doha.",
+     "trend": "rising",
+     "confidence": "confirmed",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
+      },
+      {
+       "name": "UKMTO",
+       "url": "https://www.ukmto.org/"
+      }
+     ],
+     "action": "Watch gasoline prices; top off the car's tank if pump prices jump.",
+     "where": "Strait of Hormuz / Fujairah",
+     "lat": 25.4,
+     "lon": 56.6,
+     "area": 4
+    },
+    {
+     "id": "w-f16",
+     "tag": "INFO",
+     "severity": "elevated",
+     "title": "US F-16 downed near Hormuz; Iran says it seized rescue drone",
+     "detail": "The pilot was rescued Friday; Trump says nobody knows exactly what happened. Iran claims it seized the US sea drone used in the rescue; that is Iran's claim and unverified.",
+     "trend": "steady",
+     "confidence": "likely",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/"
+      }
+     ],
+     "where": "Strait of Hormuz",
+     "lat": 26.6,
+     "lon": 56.3,
+     "area": 4
+    },
+    {
+     "id": "w-gaza",
+     "tag": "WATCH",
+     "severity": "elevated",
+     "title": "Israel says it killed Hamas military head Nafez Sabih",
+     "detail": "Netanyahu and Katz announced it Sunday after a strike on a Gaza City apartment block that Civil Defence says killed at least six. Hamas had not commented; strikes continue despite the October 2025 ceasefire.",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.com/news/world"
+      }
+     ],
+     "action": "Watch for retaliation or a ceasefire breakdown; no household step.",
+     "where": "Gaza City",
+     "lat": 31.5,
+     "lon": 34.46,
+     "area": 3
+    },
+    {
+     "id": "w-lebanon",
+     "tag": "INFO",
+     "severity": "watch",
+     "title": "Lebanon's president urges calm as Hezbollah backers protest",
+     "detail": "Al Jazeera says Hezbollah called for open-ended demonstrations after the cabinet referred an explosives case to the judiciary.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "political",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests"
+      }
+     ],
+     "where": "Beirut, Lebanon",
+     "lat": 33.89,
+     "lon": 35.5,
+     "area": 3
+    },
+    {
+     "id": "w-drc",
+     "tag": "INFO",
+     "severity": "watch",
+     "title": "Fighting nears Uvira in eastern DR Congo",
+     "detail": "Al Jazeera reports fears of another rebel takeover as combat approaches the city.",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira"
+      }
+     ],
+     "where": "Uvira, DR Congo",
+     "lat": -3.4,
+     "lon": 29.14,
+     "area": 3
+    }
+   ]
+  }
+ ],
+ "sources_used": [
+  {
+   "name": "NWS San Francisco",
+   "url": "https://www.weather.gov/mtr"
+  },
+  {
+   "name": "USGS",
+   "url": "https://earthquake.usgs.gov/"
+  },
+  {
+   "name": "Caltrans QuickMap",
+   "url": "https://quickmap.dot.ca.gov/"
+  },
+  {
+   "name": "FEMA IPAWS",
+   "url": "https://www.fema.gov/openfema-data-page/ipaws-archived-alerts-v1"
+  },
+  {
+   "name": "DreamHost status",
+   "url": "https://www.dreamhoststatus.com/"
+  },
+  {
+   "name": "BBC",
+   "url": "https://www.bbc.com/news"
+  },
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/"
+  },
+  {
+   "name": "KQED",
+   "url": "https://www.kqed.org/news"
+  },
+  {
+   "name": "Defense One",
+   "url": "https://www.defenseone.com/"
+  }
+ ]
+}
