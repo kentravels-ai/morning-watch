@@ -1,164 +1,59 @@
 {
  "schema": 1,
- "date": "2026-12-09",
- "generated_at": "2026-12-09T04:40:00-08:00",
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T04:35:00-08:00",
  "overall": {
   "level": "serious",
-  "headline": "Nothing needs action today; beach hazards run to Thursday, and the Houthis have hit Riyadh.",
-  "bluf": "Pacifica is quiet: no FEMA alerts, outages or Hwy 1 closures in town, but a Beach Hazards Statement runs until 7 AM Thursday, and city crews are still repairing the seawall ahead of higher king tides around Christmas. Abroad, the Fed decides on rates today, Congress faces a Friday funding deadline, Israel's Knesset votes Thursday on Eisenkot's government, and the Houthis struck a Riyadh skyscraper overnight."
+  "headline": "Nothing needs action today; Beach Hazards now run to Saturday night, and Israel votes this morning on a new government.",
+  "bluf": "Pacifica is quiet: no FEMA alerts, outages or Hwy 1 closures in town, but NWS extended its Beach Hazards Statement to 9 PM Saturday and air quality is moderate (AQI 81). The Fed raised rates a quarter point and the federal funding deadline is Friday midnight. Abroad, the Knesset votes at 7:30 AM Pacific on Eisenkot's government, Putin vowed new forces in Kaliningrad, and Hezbollah called a new day of protest in Beirut."
  },
  "status": {
-  "local": {
-   "level": "steady",
-   "note": "Beach hazards to Thu 7 AM; roads open."
-  },
-  "regional": {
-   "level": "strained",
-   "note": "Early severe flu season; shutdown deadline Fri."
-  },
-  "world": {
-   "level": "serious",
-   "note": "Houthis hit Riyadh; Gulf shipping attacks go on."
-  }
+  "local": {"level": "steady", "note": "Beach hazards to Sat 9 PM; roads open."},
+  "regional": {"level": "strained", "note": "Funding deadline Fri; Fed hike; early flu season."},
+  "world": {"level": "serious", "note": "Gulf and Ukraine war go on; Israel votes today."}
  },
  "changes": [
-  "New: Houthi missile hit Riyadh's Kingdom Tower overnight, injuring at least 13; it follows a drone strike on another Riyadh tower Sunday (Al Jazeera, BBC).",
-  "New: Israel's Knesset repealed Netanyahu's judicial-selection law 65-44 and is set to vote Thursday on Eisenkot's government (Al Jazeera, Times of Israel).",
-  "New: California reports 198 flu deaths and over 9,400 hospitalizations this season, far ahead of normal (KQED, state data via SF Chronicle).",
-  "Changed: Woolworths' online shopping stays offline for a second day with no restoration date; in-store shopping is open (ABC News).",
-  "Changed: Pakistan says its Nimroz strike killed 36 or more; the Taliban say 3 guards died and claim retaliatory strikes in Balochistan (AFINTL, Amu TV).",
-  "New: Hezbollah supporters held the largest of nine days of Beirut road blockades, then left the streets (Al Jazeera).",
-  "New: Flights cancelled across Japan after an Amadeus systems outage; the company says it was a configuration change, not a cyberattack, and has recovered.",
-  "Dropped for lack of new reporting: German AfD item (now covered only by background), California child-safety rules item, Hwy 1 Montara single-day entry replaced by the feed's updated dates."
+  "Changed: NWS reissued the Beach Hazards Statement for the Peninsula coast, now running until 9 PM Saturday Dec 12 (was 7 AM Thursday).",
+  "New: The Fed raised its rate a quarter point, unanimously, and signalled more rises in 2027; US stock futures were down about 0.8% overnight (BBC, AP).",
+  "New: Knesset confidence vote on Eisenkot is set for 5:30 PM Israel time today (7:30 AM Pacific); Arab parties plan to abstain, which gives him a narrow technical majority (Al Jazeera).",
+  "New: Putin said Russia will deploy new military assets in Kaliningrad; Hezbollah called another day of protest in Beirut; a US plane trip by FBI Director Patel to Moscow was confirmed.",
+  "New: Singapore's Changi Airport says data on 1.7 million passengers, including passport details, was stolen; Greece reports a major AI-assisted cyberattack on government services.",
+  "New: A boat capsized seven miles west of the Golden Gate; two dead, one missing (KQED).",
+  "Dropped for lack of new reporting: Woolworths outage, Amadeus outage, Gaza strikes, Germany AfD item. Houthi, Hormuz and funding-bill items are kept with notes that nothing newer was found."
  ],
  "coming_up": [
-  {
-   "when": "Today 2 PM ET (11 AM PT)",
-   "date": "2026-12-09",
-   "level": "usa",
-   "title": "Federal Reserve rate decision",
-   "detail": "A quarter-point rate rise is the widely expected outcome; November CPI follows Thursday.",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html"
-    }
-   ]
-  },
-  {
-   "when": "Today",
-   "date": "2026-12-09",
-   "level": "usa",
-   "title": "House vote on short-term funding bill expected",
-   "detail": "Rival House and Senate Republican plans; the House bill would fund the government to mid-March.",
-   "sources": [
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/politics/congress/house-releases-short-term-bill-avert-government-shutdown-holiday-rcna613341"
-    }
-   ]
-  },
-  {
-   "when": "Now – Thu 7 AM",
-   "date": "2026-12-10",
-   "level": "pacifica",
-   "title": "Beach Hazards Statement, Peninsula coast",
-   "detail": "Stay off jetties, piers and rocks; waves near 3 m with 14-15 second periods.",
-   "sources": [
-    {
-     "name": "NWS alerts, Pacifica",
-     "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
-    }
-   ]
-  },
-  {
-   "when": "Thu Dec 10",
-   "date": "2026-12-10",
-   "level": "west",
-   "title": "Knesset vote on Eisenkot government",
-   "detail": "A special session is set for Thursday; he lacks a clear majority, so the outcome is uncertain.",
-   "sources": [
-    {
-     "name": "Times of Israel",
-     "url": "https://www.timesofisrael.com/liveblog_entry/in-first-major-legislative-victory-eisenkots-bloc-repeals-key-component-of-judicial-overhaul"
-    }
-   ]
-  },
-  {
-   "when": "Thu after 4 PM – Fri early",
-   "date": "2026-12-10",
-   "level": "pacifica",
-   "title": "Light rain chance (20% Thu day, 40% Thu night)",
-   "detail": "Gusts to 25 mph Thursday night; sunny and cooler Friday.",
-   "sources": [
-    {
-     "name": "NWS San Francisco",
-     "url": "https://www.weather.gov/mtr"
-    }
-   ]
-  },
-  {
-   "when": "Tue Dec 9 – Fri Dec 11",
-   "date": "2026-12-09",
-   "level": "pacifica",
-   "title": "Hwy 1 one-way traffic at Montara (drainage work)",
-   "detail": "Daily work; nothing listed inside Pacifica. Expect delays south of town.",
-   "sources": [
-    {
-     "name": "Caltrans QuickMap",
-     "url": "https://quickmap.dot.ca.gov/"
-    }
-   ]
-  },
-  {
-   "when": "Fri Dec 11",
-   "date": "2026-12-11",
-   "level": "usa",
-   "title": "US federal funding deadline",
-   "detail": "A partial shutdown would begin early Saturday Dec 12 if no bill passes.",
-   "sources": [
-    {
-     "name": "The Hill",
-     "url": "https://thehill.com/homenews/house/6264348-threat-government-shutdown-deadline/"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid"
-    }
-   ]
-  }
+  {"when": "Today 7:30 AM PT (5:30 PM Israel)", "date": "2026-12-10", "level": "west", "title": "Knesset confidence vote on Eisenkot government", "detail": "He is expected to win narrowly if Arab parties abstain; if approved he would replace Netanyahu.", "sources": [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset"}]},
+  {"when": "Now – Sat 9 PM", "date": "2026-12-12", "level": "pacifica", "title": "Beach Hazards Statement, Peninsula coast", "detail": "Stay off jetties, piers and rocks; surf up to about 3 m near 12-14 second periods through Friday.", "sources": [{"name": "NWS alerts, Pacifica", "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"}]},
+  {"when": "Thu 9 PM – midnight", "date": "2026-12-10", "level": "pacifica", "title": "Light rain chance (40%), gusts to 28 mph", "detail": "Under a tenth of an inch; sunny Friday with north-northwest gusts to 28 mph.", "sources": [{"name": "NWS San Francisco", "url": "https://www.weather.gov/mtr"}]},
+  {"when": "Thu Dec 10 – Fri Dec 11", "date": "2026-12-10", "level": "pacifica", "title": "Hwy 1 one-way traffic at Montara; paving near Half Moon Bay", "detail": "Daily drainage work at Montara and lane paving near Half Moon Bay; nothing listed inside Pacifica.", "sources": [{"name": "Caltrans QuickMap", "url": "https://quickmap.dot.ca.gov/"}]},
+  {"when": "Fri Dec 11 midnight", "date": "2026-12-11", "level": "usa", "title": "US federal funding deadline", "detail": "Funding lapses Saturday morning if no bill passes; the House bill would fund to March 19, while the Senate is working on a larger package.", "sources": [{"name": "NBC News", "url": "https://www.nbcnews.com/politics/congress/house-releases-short-term-bill-avert-government-shutdown-holiday-rcna613341"}]},
+  {"when": "Dec 23-25", "date": "2026-12-23", "level": "pacifica", "title": "Higher king tides forecast", "detail": "Local coverage expects stronger tides than recent ones; no official NWS text yet.", "sources": [{"name": "NBC Bay Area", "url": "https://www.nbcbayarea.com/news/local/work-shore-up-pacifica-waterfront-rain/4185651/"}]}
  ],
  "home_front": [
   {
    "id": "alerts",
    "status": "watch",
-   "summary": "Beach Hazards Statement to Thu 7 AM; no FEMA alerts.",
+   "summary": "Beach Hazards Statement to Sat 9 PM; no FEMA alerts.",
    "items": [
     {
      "id": "alerts-beach",
      "tag": "WATCH",
      "severity": "hazard",
-     "title": "Beach Hazards Statement through Thursday morning",
-     "detail": "NWS San Francisco's statement for the Peninsula coast, including Pacifica, runs until 7 AM Thursday Dec 10, with surf periods of 14-15 seconds. The IPAWS feed shows no emergency alert covering Pacifica, and the tsunami center's only item today is a minor Aleutian event with no Pacific-wide threat posted.",
+     "title": "Beach Hazards Statement extended to Saturday night",
+     "detail": "NWS San Francisco reissued its statement at 9:48 PM Wednesday; it now runs until 9 PM Saturday Dec 12 for the Peninsula coast including Pacifica. Surf is forecast near 2.6 m today and 3 m Friday, with periods easing from 14 to 10 seconds by Saturday. The IPAWS feed shows no emergency alert covering Pacifica, and the tsunami center posted no threat.",
      "trend": "steady",
      "confidence": "confirmed",
      "topic": "environment",
      "sources": [
-      {
-       "name": "NWS alerts, Pacifica",
-       "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
-      },
-      {
-       "name": "FEMA IPAWS archive",
-       "url": "https://www.fema.gov/openfema-data-page/ipaws-archived-alerts-v1"
-      }
+      {"name": "NWS alerts, Pacifica", "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"},
+      {"name": "FEMA IPAWS archive", "url": "https://www.fema.gov/openfema-data-page/ipaws-archived-alerts-v1"}
      ],
      "where": "Pacifica coast",
      "lat": 37.61,
      "lon": -122.5,
      "area": 2,
-     "action": "Stay out of the water and off the pier, jetties and rocks; keep children and pets back and never turn your back on the ocean. The pier and Beach Blvd are damaged, so keep clear of them.",
-     "when": "Now – Thu Dec 10, 7 AM"
+     "action": "Stay out of the water and off the pier, jetties and rocks; keep children and pets back and never turn your back on the ocean.",
+     "when": "Now – Sat Dec 12, 9 PM"
     }
    ]
   },
@@ -171,26 +66,20 @@
      "id": "util-dreamhost",
      "tag": "INFO",
      "severity": "low",
-     "title": "DreamHost emergency security maintenance finished",
-     "detail": "DreamHost says shared-hosting emergency security maintenance ran longer than planned and all services are now fully available; no customer action is required. A network maintenance window and a DreamPress MySQL window also completed Tuesday evening. Tell support if thetins.com or its subdomains misbehave.",
-     "trend": "new",
+     "title": "DreamHost maintenance windows completed",
+     "detail": "DreamHost's scheduled network maintenance finished at 7:22 PM PT Wednesday, and the emergency shared-hosting security maintenance posted Tuesday night is complete with all services available. No customer action is required; contact support if thetins.com or its subdomains misbehave.",
+     "trend": "easing",
      "confidence": "confirmed",
      "topic": "infrastructure",
      "sources": [
-      {
-       "name": "DreamHost status",
-       "url": "https://www.dreamhoststatus.com/"
-      },
-      {
-       "name": "DreamHost maintenance notice",
-       "url": "https://status.io/pages/maintenance/575f0f606826303142000510/6b1893b2dd9bd403d2ff4cbc"
-      }
+      {"name": "DreamHost status", "url": "https://www.dreamhoststatus.com/"},
+      {"name": "DreamHost maintenance notice", "url": "https://status.io/pages/maintenance/575f0f606826303142000510/6b108d3e162c0c03d1458a4b"}
      ],
      "where": "DreamHost shared hosting",
      "lat": 33.75,
      "lon": -117.87,
      "area": 1,
-     "when": "Resolved Wed Dec 9, about 12:30 AM PT"
+     "when": "Resolved Wed Dec 9, 7:22 PM PT"
     }
    ]
   },
@@ -203,54 +92,55 @@
      "id": "roads-hwy1-montara",
      "tag": "INFO",
      "severity": "low",
-     "title": "Hwy 1 one-way traffic at Montara through Dec 11",
-     "detail": "Caltrans lists daily drainage work near Montara through Friday, plus slide repair near Pescadero. Nothing is listed inside Pacifica or at the Tom Lantos tunnels; Hwy 84 at La Honda has paving Thursday and Friday.",
+     "title": "Hwy 1 one-way traffic at Montara Thursday and Friday",
+     "detail": "Caltrans lists one-lane drainage work near Montara today and Friday, lane paving near Half Moon Bay, and slide repair near Pescadero. Nothing is listed inside Pacifica or at the Tom Lantos tunnels.",
      "trend": "steady",
      "confidence": "confirmed",
      "topic": "infrastructure",
-     "sources": [
-      {
-       "name": "Caltrans QuickMap",
-       "url": "https://quickmap.dot.ca.gov/"
-      }
-     ],
+     "sources": [{"name": "Caltrans QuickMap", "url": "https://quickmap.dot.ca.gov/"}],
      "where": "Hwy 1, Montara",
      "lat": 37.54,
      "lon": -122.51,
      "area": 2,
-     "when": "Wed Dec 9 – Fri Dec 11"
+     "when": "Thu Dec 10 – Fri Dec 11"
     }
    ]
   },
   {
    "id": "health",
-   "status": "watch",
-   "summary": "Early severe flu season; air quality moderate (AQI 63).",
+   "status": "clear",
+   "summary": "Air quality moderate (AQI 81); early flu season continues.",
    "items": [
     {
-     "id": "health-flu",
-     "tag": "WATCH",
+     "id": "health-air",
+     "tag": "INFO",
      "severity": "hazard",
-     "title": "California flu season is early and severe",
-     "detail": "The state counts 198 flu deaths (three of them children) and over 9,400 hospitalizations so far, with Bay Area hospitals at January-February levels; the main strain is a variant H1N1. San Francisco flu admissions are about 14 times last year's, and Marin reported four deaths among people over 60.",
+     "title": "Air quality moderate in Pacifica, peaking near AQI 87 midday",
+     "detail": "Fine-particle readings (PM2.5 about 32) put the AQI at 81 early today, forecast to peak near 87 around noon. That is acceptable for most people; unusually sensitive people may want to cut long outdoor exertion.",
      "trend": "new",
      "confidence": "confirmed",
      "topic": "health",
-     "sources": [
-      {
-       "name": "KQED",
-       "url": "https://www.kqed.org/news/12113050/california-health-officials-report-88-flu-related-deaths-early-illness-surge-in-bay-area"
-      },
-      {
-       "name": "SF Chronicle",
-       "url": "https://www.sfchronicle.com/health/article/marin-flu-deaths-california-22568217.php"
-      }
-     ],
+     "sources": [{"name": "Open-Meteo air quality", "url": "https://open-meteo.com/en/docs/air-quality-api"}],
+     "where": "Pacifica",
+     "lat": 37.61,
+     "lon": -122.49,
+     "area": 2,
+     "when": "Today"
+    },
+    {
+     "id": "health-flu",
+     "tag": "INFO",
+     "severity": "hazard",
+     "title": "California flu season remains early and severe",
+     "detail": "No new reports since Dec 9: the state counted 198 flu deaths and over 9,400 hospitalizations, with Bay Area hospitals at January-February levels. A flu shot is still the main protection.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "health",
+     "sources": [{"name": "KQED", "url": "https://www.kqed.org/news/12113050/california-health-officials-report-88-flu-related-deaths-early-illness-surge-in-bay-area"}],
      "where": "Bay Area",
      "lat": 37.77,
      "lon": -122.42,
      "area": 3,
-     "action": "If anyone in the household, especially over 60 or with chronic illness, has not had a flu shot, book one this week; stay home when sick and call a doctor early if symptoms are severe.",
      "when": "This week"
     }
    ]
@@ -263,138 +153,109 @@
   }
  ],
  "readiness": {
-  "default": {
-   "task": "Charge phones and power banks, and put a flashlight where you can find it in the dark.",
-   "why": "Thursday night brings gusts to 25 mph, and king tides are forecast around Christmas."
-  },
-  "3d": {
-   "task": "Confirm three days of drinking water, about 1 gallon per person per day.",
-   "why": "Cheap insurance before winter storms and coastal flooding."
-  }
+  "default": {"task": "Check the refill dates on everyone's prescriptions and ask for any due before the holidays.", "why": "Pharmacies are busier and slower in the last two weeks of December."},
+  "3d": {"task": "Confirm three days of drinking water, about 1 gallon per person per day.", "why": "King tides and winter storms are possible later this month."}
  },
  "ladder": [
   {
    "level": "pacifica",
-   "summary": "Seawall repairs continue; higher king tides around Christmas.",
+   "summary": "Minor Colma quake; seawall repairs and king tides ahead.",
    "items": [
     {
-     "id": "pac-seawall",
-     "tag": "WATCH",
+     "id": "pac-quake-colma",
+     "tag": "INFO",
      "severity": "hazard",
-     "title": "Seawall and pier repairs continue; higher king tides due Dec 23-25",
-     "detail": "No new city reports since Dec 3. Then NBC Bay Area said crews were still placing boulders at the Beach Blvd seawall at low tide, after 14 mobile homes at ViewPointe at Seaside were red-tagged and the outer pier collapsed in late November. Coverage says the Christmas-week tides may be higher still; the NWS has not yet issued its warning text.",
+     "title": "Magnitude 3.4 quake near Colma, about 5 km from Pacifica",
+     "detail": "USGS recorded the quake at 8:06 AM PT Wednesday, 4 km WSW of Colma. It was likely felt as a short jolt; no damage reports were found.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [{"name": "USGS", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75475941"}],
+     "where": "Near Colma",
+     "lat": 37.66,
+     "lon": -122.5,
+     "area": 1,
+     "when": "Wed Dec 9, 8:06 AM"
+    },
+    {
+     "id": "pac-seawall",
+     "tag": "INFO",
+     "severity": "hazard",
+     "title": "Seawall and pier repairs; higher king tides expected Dec 23-25",
+     "detail": "No new reports since Dec 3 from the city or local news; then crews were placing boulders at the Beach Blvd seawall after 14 mobile homes were red-tagged and the outer pier collapsed. CalMatters reports today that state regulators have approved more emergency coastal armoring permits this year than in at least a decade. The NWS has not issued tide warning text yet.",
      "trend": "steady",
      "confidence": "likely",
      "topic": "environment",
      "sources": [
-      {
-       "name": "NBC Bay Area",
-       "url": "https://www.nbcbayarea.com/news/local/work-shore-up-pacifica-waterfront-rain/4185651/"
-      },
-      {
-       "name": "SFist",
-       "url": "https://sfist.com/2026/11/30/pacifica-orders-14-homes-evacuated-as-king-tides-erode-coastal-bluffs/"
-      }
+      {"name": "NBC Bay Area", "url": "https://www.nbcbayarea.com/news/local/work-shore-up-pacifica-waterfront-rain/4185651/"},
+      {"name": "SFist", "url": "https://sfist.com/2026/11/30/pacifica-orders-14-homes-evacuated-as-king-tides-erode-coastal-bluffs/"}
      ],
      "where": "Beach Blvd and Pacifica Pier",
      "lat": 37.6,
      "lon": -122.5,
      "area": 1,
-     "action": "If you live near the shore or bluffs, keep sandbags and an evacuation bag ready before Dec 23, and watch the city's El Niño page and SMC Alert for orders.",
+     "action": "If you live near the shore or bluffs, plan to have sandbags and an evacuation bag ready before Dec 23, and watch SMC Alert for orders.",
      "when": "Dec 23-25"
     }
    ]
   },
   {
    "level": "california",
-   "summary": "Flu surge; new AI and immigration-arrest stories.",
+   "summary": "Boating deaths off San Francisco; no state-level alerts.",
    "items": [
     {
-     "id": "ca-ai-layoffs",
+     "id": "ca-boat",
      "tag": "INFO",
-     "severity": "low",
-     "title": "California to require disclosure when AI causes mass layoffs, from Jan 1",
-     "detail": "KQED reports (Dec 9) that employers laying off workers en masse must tell the state if AI or automation is the reason. It is unclear how many will say so.",
+     "severity": "hazard",
+     "title": "Boat capsizes off San Francisco: two dead, one missing",
+     "detail": "Four people were aboard when the boat capsized about seven miles west of the Golden Gate around 3:30 PM Tuesday; one was rescued, two bodies were recovered, and the Coast Guard is still searching for the third. A small craft advisory covered the coast through Wednesday night, and heavy surf continues.",
      "trend": "new",
-     "confidence": "likely",
-     "topic": "political",
-     "sources": [
-      {
-       "name": "KQED",
-       "url": "https://www.kqed.org/news"
-      }
-     ],
-     "where": "California",
-     "lat": 38.58,
-     "lon": -121.49,
-     "area": 3
-    },
-    {
-     "id": "ca-ice-dmv",
-     "tag": "INFO",
-     "severity": "watch",
-     "title": "Attorneys say ICE is using DMV records to make Bay Area arrests",
-     "detail": "KQED (Dec 9) reports immigration attorneys calling the tactic illegal; no agency response was in the summary.",
-     "trend": "new",
-     "confidence": "likely",
+     "confidence": "confirmed",
      "topic": "public-safety",
-     "sources": [
-      {
-       "name": "KQED",
-       "url": "https://www.kqed.org/news"
-      }
-     ],
-     "where": "Bay Area",
-     "lat": 37.77,
-     "lon": -122.42,
-     "area": 3
+     "sources": [{"name": "KQED", "url": "https://www.kqed.org/news/12113269/search-continues-for-3-missing-after-boat-capsizes-off-of-the-san-francisco-coast"}],
+     "where": "Off San Francisco",
+     "lat": 37.78,
+     "lon": -122.65,
+     "area": 2
     }
    ]
   },
   {
    "level": "usa",
-   "summary": "Fed decides today; funding deadline Friday.",
+   "summary": "Fed raised rates; funding deadline Friday; FBI chief visited Moscow.",
    "items": [
     {
      "id": "us-shutdown",
      "tag": "WATCH",
      "severity": "elevated",
-     "title": "Funding deadline Friday; House vote expected today",
-     "detail": "The House plans a narrow bill funding the government to mid-March, while Senate Republicans want a larger package; defense money and the Iran war are the sticking points. Trump has said a lapse would force troop moves and end Ukraine aid, and the Pentagon is reported to be preparing for that; analysts call it largely bargaining.",
+     "title": "Funding deadline Friday midnight; no deal reported yet",
+     "detail": "No report of a House or Senate vote has surfaced since Dec 8. Then House Republicans released a bill funding the government to March 19, while Senate negotiators worked on a larger package that could add the defense bill and military funding.",
      "trend": "steady",
      "confidence": "confirmed",
      "topic": "political",
      "sources": [
-      {
-       "name": "NBC News",
-       "url": "https://www.nbcnews.com/politics/congress/house-releases-short-term-bill-avert-government-shutdown-holiday-rcna613341"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/world/us_and_canada"
-      }
+      {"name": "NBC News", "url": "https://www.nbcnews.com/politics/congress/house-releases-short-term-bill-avert-government-shutdown-holiday-rcna613341"},
+      {"name": "Defense One", "url": "https://www.defenseone.com/threats/2026/12/top-space-force-officer-invokes-chinese-space-weapon-test-budget-plea-congress/417651/"}
      ],
      "where": "Washington, DC",
      "lat": 38.9,
      "lon": -77.04,
      "area": 4,
-     "action": "If a lapse looks likely Thursday, expect delays at federal offices and some airports; nothing to do before then.",
+     "action": "If a lapse looks likely by Friday, expect delays at federal offices and some airports; nothing to do before then.",
      "when": "Deadline Fri Dec 11"
     },
     {
      "id": "us-fed",
      "tag": "INFO",
      "severity": "low",
-     "title": "Fed expected to raise rates a quarter point today",
-     "detail": "The decision is due at 2 PM ET with a 94.9% market-implied chance of a quarter-point rise, after a weak jobs report. The VIX is 22.8 (up 4% on the day, below the 25 stress line); WTI is $82, little changed; the S&P 500 and Brent feeds failed today.",
+     "title": "Fed raises rates a quarter point and signals more in 2027",
+     "detail": "The Fed voted unanimously Wednesday, and US stock futures fell about 0.8% overnight. Markets show no stress signal: VIX 21.4 (below 25), WTI $82.3, S&P 500 flat on the day, 10-year yield 4.94%.",
      "trend": "new",
-     "confidence": "likely",
+     "confidence": "confirmed",
      "topic": "economy",
      "sources": [
-      {
-       "name": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html"
-      }
+      {"name": "BBC", "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo"},
+      {"name": "AP via SFGate", "url": "https://www.sfgate.com/news/world/article/asian-stocks-climb-and-us-futures-fall-after-the-22573883.php"}
      ],
      "where": "Washington, DC",
      "lat": 38.89,
@@ -402,245 +263,186 @@
      "area": 4
     },
     {
-     "id": "us-shifts",
+     "id": "us-patel-russia",
      "tag": "INFO",
-     "severity": "low",
-     "title": "State Department probes hack of unclassified payment system",
-     "detail": "Defense One (Dec 8) says the intrusion hit SHIFTS, which pays US embassy staff and expenses; the attacker is unknown. It is unclassified and not a household risk.",
+     "severity": "watch",
+     "title": "US confirms FBI director made an unannounced Russia trip",
+     "detail": "Attorney General Blanche called it coordination on cybersecurity and counterterrorism; Axios reported Patel met FSB chief Bortnikov, which the FBI has not confirmed. It is the first visit by an FBI director since 2013.",
      "trend": "new",
      "confidence": "likely",
-     "topic": "cyber",
-     "sources": [
-      {
-       "name": "Defense One",
-       "url": "https://www.defenseone.com/"
-      }
-     ],
-     "where": "Washington, DC",
-     "lat": 38.89,
-     "lon": -77.04,
+     "topic": "political",
+     "sources": [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia"}],
+     "where": "Moscow, Russia",
+     "lat": 55.75,
+     "lon": 37.62,
      "area": 3
     }
    ]
   },
   {
    "level": "west",
-   "summary": "Eisenkot vote Thursday; Woolworths still offline.",
+   "summary": "Israel votes today; Greece cyberattack; Colombia drone attack.",
    "items": [
     {
      "id": "west-israel-gov",
      "tag": "WATCH",
      "severity": "watch",
-     "title": "Knesset set to vote Thursday on Eisenkot government",
-     "detail": "The Knesset repealed Netanyahu's judicial-selection law 65-44 on Wednesday, Eisenkot's first major win, and a special session on his minority government is set for Thursday. He lacks 61 seats and relies on outside support from Arab-led blocs; Bennett is expected to abstain.",
-     "trend": "rising",
+     "title": "Knesset votes today on Eisenkot government",
+     "detail": "The vote is at 5:30 PM Israel time (7:30 AM Pacific). Eisenkot's coalition has 54 seats; with Arab parties' 19 seats pledging to abstain, he is expected to win narrowly and replace Netanyahu.",
+     "trend": "steady",
      "confidence": "confirmed",
      "topic": "political",
      "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-overturns-netanyahus-judicial-reforms"
-      },
-      {
-       "name": "Times of Israel",
-       "url": "https://www.timesofisrael.com/liveblog_entry/in-first-major-legislative-victory-eisenkots-bloc-repeals-key-component-of-judicial-overhaul"
-      }
+      {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset"},
+      {"name": "BBC", "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo"}
      ],
      "where": "Jerusalem",
      "lat": 31.77,
      "lon": 35.21,
      "area": 3,
      "action": "Nothing for the household; watch for war-policy changes that could move oil prices.",
-     "when": "Thu Dec 10"
+     "when": "Thu Dec 10, 7:30 AM PT"
     },
     {
-     "id": "west-woolworths",
-     "tag": "WATCH",
-     "severity": "watch",
-     "title": "Woolworths online stays offline after second cyber incident",
-     "detail": "ABC News says the shutdown covers supermarkets, BIG W, Milkrun, BWS and Dan Murphy's online, with no restoration date; orders are being refunded and stores are open. This follows the exposure of about 14 million customer records disclosed Friday.",
-     "trend": "rising",
-     "confidence": "confirmed",
-     "topic": "cyber",
-     "sources": [
-      {
-       "name": "ABC News",
-       "url": "https://www.abc.net.au/news/2026-12-09/woolworths-australia-post-data-breach-asx-markets-live-updates/107477420"
-      }
-     ],
-     "where": "Australia",
-     "lat": -33.87,
-     "lon": 151.21,
-     "area": 3,
-     "action": "Nothing for the household unless you have family in Australia; if you hold a Woolworths rewards account, expect phishing and change its password.",
-     "when": "Ongoing"
-    },
-    {
-     "id": "west-afd",
+     "id": "west-greece-cyber",
      "tag": "INFO",
      "severity": "watch",
-     "title": "Germany reacts to AfD premier in Saxony-Anhalt",
-     "detail": "The chancellor called it a turning point after Ulrich Siegmund took office; Germans are now debating whether the 'firewall' against the party at state level has failed.",
-     "trend": "steady",
+     "title": "Greece hit by major AI-assisted cyberattack on government services",
+     "detail": "Detected last week, it forced online government services offline for several hours Wednesday; officials call it one of the most serious in the country's history and are tightening security.",
+     "trend": "new",
      "confidence": "confirmed",
-     "topic": "political",
-     "sources": [
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/world"
-      }
-     ],
-     "where": "Saxony-Anhalt, Germany",
-     "lat": 51.9,
-     "lon": 11.6,
+     "topic": "cyber",
+     "sources": [{"name": "AP via SFGate", "url": "https://www.sfgate.com/news/world/article/greece-tightens-cybersecurity-after-major-22574093.php"}],
+     "where": "Greece",
+     "lat": 37.98,
+     "lon": 23.73,
      "area": 3
+    },
+    {
+     "id": "west-colombia-drone",
+     "tag": "INFO",
+     "severity": "watch",
+     "title": "Colombia's president says his helicopter was targeted by a drone",
+     "detail": "President de la Espriella called it a terrorist attack in Pasto; one woman was killed and another seriously hurt when the drone hit a house. The claim comes from the president and is not independently verified.",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "terrorism",
+     "sources": [
+      {"name": "The Guardian", "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack"},
+      {"name": "BBC", "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo"}
+     ],
+     "where": "Pasto, Colombia",
+     "lat": 1.21,
+     "lon": -77.28,
+     "area": 3
+    },
+    {
+     "id": "west-eu-mobility",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "EU states agree deal to speed military movement across Europe",
+     "detail": "Al Jazeera says the deal responds to concern over Russian threats; details were not in the summary.",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "conflict",
+     "sources": [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/"}],
+     "where": "Europe",
+     "lat": 50.85,
+     "lon": 4.35,
+     "area": 4
     }
    ]
   },
   {
    "level": "asia",
-   "summary": "Pakistan-Taliban strikes; Papua riots; Japan flight outage.",
+   "summary": "Changi data theft; Nipah outbreak in Telangana; Papua unrest.",
    "items": [
     {
-     "id": "asia-pak-afg",
-     "tag": "WATCH",
-     "severity": "elevated",
-     "title": "Pakistan and Taliban trade strikes after Nimroz air raid",
-     "detail": "Pakistan says its strike killed 36 or more militants meeting Taliban intelligence officials in Zaranj; the Taliban say three guards died and four civilians were killed, and claim retaliatory strikes in Balochistan, which Pakistan denies. Casualty figures are unverified.",
-     "trend": "rising",
-     "confidence": "likely",
-     "topic": "conflict",
+     "id": "asia-changi",
+     "tag": "INFO",
+     "severity": "watch",
+     "title": "Changi Airport data theft hits 1.7 million passengers",
+     "detail": "The operator says unauthorized access to a cloud environment hosting support systems, detected Dec 6, exposed personal data including passport details. It warns passengers to watch for scam calls and emails; if you flew through Changi recently, expect phishing.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "cyber",
      "sources": [
-      {
-       "name": "Amu TV",
-       "url": "https://amu.tv/258390/"
-      },
-      {
-       "name": "Afghanistan International",
-       "url": "https://www.afintl.com/en/202612084570"
-      }
+      {"name": "AP via SFGate", "url": "https://www.sfgate.com/news/world/article/singapore-s-changi-airport-operator-investigating-22574103.php"},
+      {"name": "BBC", "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o"}
      ],
-     "where": "Nimroz, Afghanistan",
-     "lat": 31.0,
-     "lon": 62.0,
-     "area": 3,
-     "action": "Nothing for the household; check State Department advisories before travel to either country."
+     "where": "Singapore",
+     "lat": 1.36,
+     "lon": 103.99,
+     "area": 3
+    },
+    {
+     "id": "asia-nipah",
+     "tag": "INFO",
+     "severity": "hazard",
+     "title": "Nipah virus kills at least five in India's Telangana state",
+     "detail": "Nearly 700 people are quarantined as the state races to contain the outbreak, BBC reports. No US advisory or local risk was found.",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "health",
+     "sources": [{"name": "BBC", "url": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o"}],
+     "where": "Telangana, India",
+     "lat": 17.4,
+     "lon": 78.5,
+     "area": 3
     },
     {
      "id": "asia-papua",
      "tag": "INFO",
      "severity": "watch",
-     "title": "Papua riots: 64 killed, over 11,000 displaced",
-     "detail": "BBC says it is Indonesian Papua's deadliest unrest in more than a decade, following an attack on students last week.",
+     "title": "Papua unrest: false reports blamed for sparking deadly riots",
+     "detail": "AP reports that fake news helped spark the riots that killed at least 64 and displaced more than 11,000 in Indonesian Papua in early December. Officials describe the claims as false; the death toll comes from BBC reporting on Dec 9.",
      "trend": "steady",
      "confidence": "confirmed",
-     "topic": "public-safety",
+     "topic": "information",
      "sources": [
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/world/asia"
-      }
+      {"name": "AP via SFGate", "url": "https://www.sfgate.com/news/world/"},
+      {"name": "BBC", "url": "https://www.bbc.co.uk/news/world/asia"}
      ],
      "where": "Papua, Indonesia",
      "lat": -4.3,
      "lon": 138.0,
-     "area": 3
-    },
-    {
-     "id": "asia-amadeus",
-     "tag": "INFO",
-     "severity": "low",
-     "title": "Amadeus outage cancels Japan flights",
-     "detail": "Amadeus says a configuration change, not a cyberattack, caused the outage, and systems have recovered; JAL cancelled over 110 flights and about 14,000 travelers were affected. Check with the airline if you have Japan travel today.",
-     "trend": "new",
-     "confidence": "confirmed",
-     "topic": "infrastructure",
-     "sources": [
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/world/asia"
-      },
-      {
-       "name": "Business Travel News Europe",
-       "url": "https://www.businesstravelnewseurope.com/Air-Travel/amadeus-it-outage-disrupts-flights-in-japan"
-      }
-     ],
-     "where": "Japan",
-     "lat": 35.55,
-     "lon": 139.78,
      "area": 3
     }
    ]
   },
   {
    "level": "world",
-   "summary": "Houthis hit Riyadh; Gulf attacks, Beirut blockades, Baidoa fighting.",
+   "summary": "Putin on Kaliningrad; Hezbollah protests; Nigeria school abduction.",
    "items": [
     {
-     "id": "w-riyadh",
+     "id": "w-ukraine-putin",
      "tag": "WATCH",
      "severity": "elevated",
-     "title": "Houthi missile hits Riyadh's Kingdom Tower, 13 hurt",
-     "detail": "Saudi Civil Defence says seven Saudis and six foreign residents were injured after the Houthis warned people to leave; it follows a drone strike on Al Faisaliah tower Sunday. The Gulf Cooperation Council called it terrorism, and a Saudi-led military response is reported.",
-     "trend": "new",
+     "title": "Putin vows new forces in Kaliningrad, no end date for Ukraine war",
+     "detail": "At his year-end news conference Putin said Russia will deploy upgraded assets in Kaliningrad, claimed gains in Donbas, and said he is ready to sign security guarantees but gave no timeline. Al Jazeera also reports another Russian strike on a mall in Ukraine today; London and Paris called a Russian-cited leaders' call transcript a fake.",
+     "trend": "rising",
      "confidence": "confirmed",
      "topic": "conflict",
      "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/world"
-      }
+      {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin"},
+      {"name": "AP via SFGate", "url": "https://www.sfgate.com/news/world/"}
      ],
-     "where": "Riyadh, Saudi Arabia",
-     "lat": 24.71,
-     "lon": 46.67,
+     "where": "Kaliningrad / Ukraine",
+     "lat": 54.71,
+     "lon": 20.51,
      "area": 4,
-     "action": "Nothing for the household; watch oil prices and Red Sea shipping if the Saudi response widens."
-    },
-    {
-     "id": "w-hormuz",
-     "tag": "WATCH",
-     "severity": "elevated",
-     "title": "Hormuz attacks widen to tugboats; new US sanctions on Iranian oil network",
-     "detail": "Iran is reported to be hitting tugs serving ships waiting to transit, and the IRGC says three tankers hit mines Dec 7, which the US disputes. Washington named a shipping network it says smuggled oil past its blockade; WTI is $82, down 5% over five days, so no market stress signal.",
-     "trend": "rising",
-     "confidence": "likely",
-     "topic": "conflict",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/"
-      },
-      {
-       "name": "Foreign Policy",
-       "url": "https://foreignpolicy.com/2026/12/08/hormuz-oil-gas-trump-iran-china-blockade-water-war"
-      }
-     ],
-     "where": "Strait of Hormuz",
-     "lat": 26.0,
-     "lon": 56.3,
-     "area": 4,
-     "action": "Nothing for the household; if you drive a lot, top up your tank if California gasoline prices begin rising."
+     "action": "Nothing for the household; watch for NATO responses and energy prices."
     },
     {
      "id": "w-lebanon",
      "tag": "WATCH",
      "severity": "watch",
-     "title": "Hezbollah supporters block Beirut roads for ninth day",
-     "detail": "Al Jazeera calls Wednesday the largest day so far; protesters blocked the airport road and the Beirut-Damascus highway before leaving the streets. The protests oppose a government move to try Hezbollah members over smuggled explosives; the prime minister says over 115 troops and police were hurt.",
-     "trend": "rising",
+     "title": "Hezbollah calls another day of protest in Beirut",
+     "detail": "Supporters clashed overnight with the army near government headquarters and gathered again Thursday, timed to a cabinet meeting Hezbollah ministers are boycotting. The protests oppose referral of 13 suspects in a Hezbollah explosives-smuggling case to the Judicial Council.",
+     "trend": "steady",
      "confidence": "confirmed",
      "topic": "political",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/9/beirut-roads-reopen-after-ninth-and-largest-day-of-hezbollah-protests"
-      }
-     ],
+     "sources": [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon"}],
      "where": "Beirut, Lebanon",
      "lat": 33.89,
      "lon": 35.5,
@@ -648,113 +450,82 @@
      "action": "Nothing for the household; check State Department advisories before travel to Lebanon."
     },
     {
-     "id": "w-baidoa",
-     "tag": "WATCH",
-     "severity": "watch",
-     "title": "Fighting in Somalia's Baidoa enters fourth day",
-     "detail": "Federal and South West State forces are fighting supporters of the ousted state president; estimates range from 20 to 40 dead, and a mortar hit a hospital. The UN has suspended aid flights to a city sheltering over 400,000 displaced people.",
+     "id": "w-houthi-riyadh",
+     "tag": "INFO",
+     "severity": "elevated",
+     "title": "Houthi strikes on Riyadh and Saudi-led response",
+     "detail": "No new reports since Dec 9, when a Houthi missile hit Riyadh's Kingdom Tower and injured 13. A Saudi-led coalition promised a decisive response on Dec 5, and the Houthis have threatened Riyadh landmarks if Sanaa is attacked.",
      "trend": "steady",
      "confidence": "confirmed",
      "topic": "conflict",
      "sources": [
-      {
-       "name": "Washington Post",
-       "url": "https://www.washingtonpost.com/world/2026/12/08/somalia-baidoa-fighting-killed-hospital-wounded-patients/dc6cc788-f2f8-11f1-86fa-1c77a3d526b5_story.html"
-      }
+      {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"},
+      {"name": "Al Jazeera, Dec 5", "url": "https://aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition"}
      ],
-     "where": "Baidoa, Somalia",
-     "lat": 3.11,
-     "lon": 43.65,
-     "area": 3,
-     "action": "Nothing for the household; watch for spread to Mogadishu."
+     "where": "Riyadh, Saudi Arabia",
+     "lat": 24.71,
+     "lon": 46.67,
+     "area": 4,
+     "when": "Ongoing"
     },
     {
-     "id": "w-ukraine",
+     "id": "w-nigeria",
      "tag": "INFO",
      "severity": "elevated",
-     "title": "Russia hits Zaporizhzhia and Kyiv regions as prisoner swap pushed",
-     "detail": "Russia's Defense Ministry reported an overnight strike on the Zaporizhzhia and Kyiv regions; US envoy Kushner says a large prisoner exchange is planned before Christmas. Al Jazeera says Putin was told troops are near Zaporizhzhia city; the Kremlin sees no talks resuming before year-end.",
+     "title": "Gunmen kill teacher, abduct 25 students in Nigerian school raid",
+     "detail": "BBC reports the latest school abduction in a country where armed groups have repeatedly targeted schools. Location and responsibility were not stated in the summary.",
      "trend": "new",
      "confidence": "likely",
-     "topic": "conflict",
-     "sources": [
-      {
-       "name": "WISN/AP",
-       "url": "https://www.wisn.com/article/russia-hits-ukrainian-regions-us-mediators-prisoner-swap/74649027"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/"
-      }
-     ],
-     "where": "Zaporizhzhia, Ukraine",
-     "lat": 47.84,
-     "lon": 35.14,
+     "topic": "terrorism",
+     "sources": [{"name": "BBC", "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go"}],
+     "where": "Nigeria",
+     "lat": 10.0,
+     "lon": 8.0,
+     "area": 3
+    },
+    {
+     "id": "w-hormuz",
+     "tag": "INFO",
+     "severity": "elevated",
+     "title": "Gulf shipping and the Iran war",
+     "detail": "No new reports found since Dec 8, when Iran was reported attacking tugs serving ships waiting to transit Hormuz and the US named an oil-smuggling network. Oil shows no stress: WTI $82.3, Brent $90.1, both down over five days.",
+     "trend": "steady",
+     "confidence": "likely",
+     "topic": "energy",
+     "sources": [{"name": "Foreign Policy", "url": "https://foreignpolicy.com/2026/12/08/hormuz-oil-gas-trump-iran-china-blockade-water-war"}],
+     "where": "Strait of Hormuz",
+     "lat": 26.0,
+     "lon": 56.3,
      "area": 4
     },
     {
-     "id": "w-gaza",
+     "id": "w-climate",
      "tag": "INFO",
-     "severity": "elevated",
-     "title": "Gaza ceasefire strained by Israeli strikes",
-     "detail": "No new reports since Dec 7: an Israeli strike killed Hamas military chief Nafez Sbeih and three commanders Dec 6, and two more people Dec 7. Gaza's Health Ministry counts 1,739 killed since the October 2025 ceasefire.",
-     "trend": "steady",
-     "confidence": "confirmed",
-     "topic": "conflict",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians"
-      }
-     ],
-     "where": "Gaza",
-     "lat": 31.5,
-     "lon": 34.46,
-     "area": 3
+     "severity": "hazard",
+     "title": "Global temperatures pass 2 degrees above baseline for first time",
+     "detail": "Al Jazeera reports experts calling it a stark preview after the warmest November on record. It is context, not a local hazard.",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "environment",
+     "sources": [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record"}],
+     "where": "Global",
+     "lat": 0.0,
+     "lon": 0.0,
+     "area": 5
     }
    ]
   }
  ],
  "sources_used": [
-  {
-   "name": "NWS San Francisco",
-   "url": "https://www.weather.gov/mtr"
-  },
-  {
-   "name": "USGS",
-   "url": "https://earthquake.usgs.gov/"
-  },
-  {
-   "name": "Caltrans QuickMap",
-   "url": "https://quickmap.dot.ca.gov/"
-  },
-  {
-   "name": "FEMA IPAWS archive",
-   "url": "https://www.fema.gov/openfema-data-page/ipaws-archived-alerts-v1"
-  },
-  {
-   "name": "DreamHost status",
-   "url": "https://www.dreamhoststatus.com/"
-  },
-  {
-   "name": "BBC",
-   "url": "https://www.bbc.com/news"
-  },
-  {
-   "name": "Al Jazeera",
-   "url": "https://www.aljazeera.com/"
-  },
-  {
-   "name": "KQED",
-   "url": "https://www.kqed.org/news"
-  },
-  {
-   "name": "ABC News Australia",
-   "url": "https://www.abc.net.au/news"
-  },
-  {
-   "name": "NBC Bay Area",
-   "url": "https://www.nbcbayarea.com/"
-  }
+  {"name": "NWS San Francisco", "url": "https://www.weather.gov/mtr"},
+  {"name": "USGS", "url": "https://earthquake.usgs.gov/"},
+  {"name": "Caltrans QuickMap", "url": "https://quickmap.dot.ca.gov/"},
+  {"name": "FEMA IPAWS archive", "url": "https://www.fema.gov/openfema-data-page/ipaws-archived-alerts-v1"},
+  {"name": "DreamHost status", "url": "https://www.dreamhoststatus.com/"},
+  {"name": "BBC", "url": "https://www.bbc.com/news"},
+  {"name": "Al Jazeera", "url": "https://www.aljazeera.com/"},
+  {"name": "KQED", "url": "https://www.kqed.org/news"},
+  {"name": "AP via SFGate", "url": "https://www.sfgate.com/news/world/"},
+  {"name": "Defense One", "url": "https://www.defenseone.com/"}
  ]
 }
