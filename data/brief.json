@@ -1,81 +1,57 @@
 {
  "schema": 1,
- "date": "2026-12-12",
- "generated_at": "2026-12-12T04:40:00-08:00",
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T04:30:00-08:00",
  "overall": {
   "level": "strained",
-  "headline": "Nothing needs action today; a US mosque attack and a huge Serbian blast lead the news.",
-  "bluf": "Pacifica is quiet: no FEMA alerts, outages or Highway 1 problems in town, and the Beach Hazards Statement ends at 9 PM tonight. The Senate passed the funding bill 82-14, so the shutdown deadline looks averted once Trump signs. A teenage gunman attacked a Milwaukee-area mosque on Friday, a large explosives-factory blast near Belgrade injured hundreds, and Trump says Russia and Ukraine accepted short holiday ceasefires."
+  "headline": "Nothing needs action today; Hormuz tension and the Serbia blast lead the world news.",
+  "bluf": "Pacifica is quiet: no NWS or FEMA alerts, no outages and Highway 1 is open, but crews are rushing a wave barrier before king tides on Dec 23-25. The Senate-passed funding bill means no shutdown, and a Milwaukee mosque attack is under FBI investigation. Abroad, Iran says three more tankers hit mines near Hormuz (unconfirmed), Houthi drones are still being fired at Riyadh, and the Serbian factory blast toll has risen to 13."
  },
  "status": {
   "local": {
    "level": "steady",
-   "note": "Beach hazards end 9 PM tonight; roads open."
+   "note": "No alerts or outages; king tides Dec 23-25."
   },
   "regional": {
    "level": "steady",
-   "note": "Shutdown averted in Senate; markets calmer."
+   "note": "No shutdown; SoCal wind and freeze warnings."
   },
   "world": {
-   "level": "strained",
-   "note": "Serbia blast; Lebanon unrest; holiday truce talk."
+   "level": "serious",
+   "note": "Hormuz tension, Houthi-Saudi strikes, Serbia blast."
   }
  },
  "changes": [
-  "Update: The Senate passed the House funding bill 82-14 late Friday, funding agencies to March 19. It now goes to Trump; no signature is reported yet (Al Jazeera, BBC).",
-  "New: A 19-year-old gunman attacked the Islamic Dawah Center near Milwaukee during Friday prayers; police call it a targeted attack on the Muslim community (BBC, Al Jazeera).",
-  "New: A blast at an explosives factory in Baric, near Belgrade, killed several people and injured hundreds; residents were evacuated (Al Jazeera, NPR).",
-  "New: Trump says Putin and Zelenskyy agreed to two short holiday ceasefires and a 1,702-for-1,702 prisoner swap (BBC, AP).",
-  "Update: Markets steadied: S&P 500 +0.28% Friday, VIX 23.3. Brent fell 6% to $84.77; no cause confirmed (market feed).",
-  "New: Ryanair and Jet2 disclosed passenger data breaches affecting about 575,000 people (BBC).",
-  "Resolved: Shutdown deadline watch, DreamHost Managed VPS maintenance (completed 8:50 PM Friday), Cyclone Kaani."
+  "New: Pacifica began building a 1,000-foot boulder-and-sand wave barrier at the Clarendon Road gap on Beach Blvd; NWS expects king tides to peak Dec 23-25 (Local News Matters, KRON4).",
+  "New: An 80-year-old man was killed by a driver near Fassler Ave and Roberts Rd in Pacifica; police are asking for witnesses (SF Chronicle).",
+  "Update: The Beach Hazards Statement expired Saturday night; no NWS alerts are active for Pacifica and surf is about 2.3 m.",
+  "Update: Serbia blast toll rose to 13 dead and nearly 1,800 injured; sabotage not ruled out (BBC, AP).",
+  "New: Iran's Revolutionary Guard says three more tankers hit mines near Hormuz; CENTCOM has called earlier such claims disinformation (Türkiye Today, CBS).",
+  "Update: Houthi drone aimed at Riyadh was intercepted Sunday; Houthis say Saudi strikes killed nine, including six children (AP, Al Jazeera).",
+  "New: Israel's new Eisenkot government faces rival rallies; about 25 arrests Saturday in Tel Aviv (Al Jazeera, NPR).",
+  "New: Belgium's prime minister resigned after failed budget talks (BBC).",
+  "Resolved: Beach Hazards Statement, Lebanon march day (the march went ahead; the standoff continues)."
  ],
  "coming_up": [
   {
-   "when": "Now – tonight 9 PM",
-   "date": "2026-12-12",
-   "level": "pacifica",
-   "title": "Beach Hazards Statement, Peninsula coast",
-   "detail": "Stay off jetties, piers and rocks. Sunny through Monday.",
-   "sources": [
-    {
-     "name": "NWS alerts, Pacifica",
-     "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
-    }
-   ]
-  },
-  {
-   "when": "Sat afternoon (Beirut)",
-   "date": "2026-12-12",
-   "level": "world",
-   "title": "Hezbollah march in Beirut",
-   "detail": "Protests over the government's explosives-case referral have run 12 days.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march"
-    }
-   ]
-  },
-  {
-   "when": "This weekend, after dark",
+   "when": "Tonight, after dark",
    "date": "2026-12-13",
    "level": "pacifica",
-   "title": "Geminid meteor shower",
-   "detail": "KQED says the peak is this weekend; NWS forecasts mostly clear nights (lows near 46).",
+   "title": "Geminid meteor shower peaks",
+   "detail": "NWS forecasts a clear night with a low near 46.",
    "sources": [
-    {
-     "name": "KQED",
-     "url": "https://www.kqed.org/news/12113826/meteors-are-coming-this-weekend-heres-how-to-watch-the-geminid-meteor-shower"
-    },
     {
      "name": "NWS San Francisco",
      "url": "https://www.weather.gov/mtr"
+    },
+    {
+     "name": "KQED",
+     "url": "https://www.kqed.org/news/12113826/meteors-are-coming-this-weekend-heres-how-to-watch-the-geminid-meteor-shower"
     }
    ]
   },
   {
-   "when": "Mon Dec 14 – Fri Dec 18",
+   "when": "Mon Dec 14 – Sat Dec 19",
    "date": "2026-12-14",
    "level": "pacifica",
    "title": "Hwy 1 one-way traffic and paving south of Pacifica",
@@ -88,15 +64,49 @@
    ]
   },
   {
-   "when": "Late December",
-   "date": "2026-12-23",
-   "level": "pacifica",
-   "title": "Higher king tides expected",
-   "detail": "Local coverage says December tides could exceed November's; no NWS tide text yet.",
+   "when": "Mon–Tue Dec 14-15",
+   "date": "2026-12-14",
+   "level": "usa",
+   "title": "G20 leaders' summit, Doral, Florida",
+   "detail": "Trump hosts; Al Jazeera says he wants a 'back to basics' agenda. Heavy traffic in Miami-Dade Dec 14.",
    "sources": [
     {
-     "name": "KTVU",
-     "url": "https://www.ktvu.com/news/king-tides-forecast-bay-area-potential-flooding-travel-impacts"
+     "name": "US State Department",
+     "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/10/media-logistics-for-the-g20-leaders-summit-in-miami-florida"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/"
+    }
+   ]
+  },
+  {
+   "when": "Thu night Dec 17",
+   "date": "2026-12-17",
+   "level": "pacifica",
+   "title": "Light rain possible on the coast",
+   "detail": "Forecasts show under a tenth of an inch; one outlet flags a bigger system around Dec 20-21 (not yet an NWS product).",
+   "sources": [
+    {
+     "name": "SF Chronicle",
+     "url": "https://www.sfchronicle.com/weather-forecast/article/rain-fog-cold-air-22573330.php"
+    }
+   ]
+  },
+  {
+   "when": "Dec 22/23 – 25",
+   "date": "2026-12-23",
+   "level": "pacifica",
+   "title": "King tides; NWS expects 8 ft or more above average high tide",
+   "detail": "Peak mornings Dec 23-25 are about 2.5 inches higher than Thanksgiving week; a storm on top could cause major flooding on Beach Blvd.",
+   "sources": [
+    {
+     "name": "Local News Matters",
+     "url": "https://localnewsmatters.org/2026/12/12/pacifica-begins-emergency-construction-of-wave-barrier-ahead-of-king-tides/"
+    },
+    {
+     "name": "KQED",
+     "url": "https://www.kqed.org/science/2002690/el-nino-is-reclaiming-californias-coast-will-this-pacifica-family-stay-or-go"
     }
    ]
   },
@@ -104,8 +114,8 @@
    "when": "Jan 1, 2027",
    "date": "2027-01-01",
    "level": "world",
-   "title": "Iran's announced Hormuz ban takes effect",
-   "detail": "Ships calling at Israeli ports would be barred for up to 24 months, by Iran's announcement on Dec 11.",
+   "title": "Iran's announced Hormuz ban on ships calling at Israeli ports",
+   "detail": "Announced Dec 11 for up to 24 months; US Navy blockade of Iranian ports continues.",
    "sources": [
     {
      "name": "Al Jazeera",
@@ -118,18 +128,26 @@
   {
    "id": "alerts",
    "status": "watch",
-   "summary": "Beach Hazards Statement to 9 PM tonight; no FEMA alerts.",
+   "summary": "No NWS or FEMA alerts; king tides Dec 23-25 are the thing to prepare for.",
    "items": [
     {
-     "id": "alerts-beach",
+     "id": "alerts-kingtide",
      "tag": "WATCH",
      "severity": "hazard",
-     "title": "Beach Hazards Statement ends tonight at 9 PM",
-     "detail": "NWS San Francisco's statement covers the Peninsula coast including Pacifica until 9 PM Saturday. Surf is forecast near 2.8 m today and 2.4 m Sunday. The IPAWS feed shows no emergency alert for Pacifica and the tsunami center posted nothing for the area.",
-     "trend": "easing",
+     "title": "Wave barrier going up at Beach Blvd before Dec 23-25 king tides",
+     "detail": "Work began Thursday on a $750,000, six-foot, 1,000-foot boulder-and-sand barrier at the Clarendon Road gap to protect West Sharp Park. The city says it reduces overtopping but cannot stop extreme conditions; NWS expects morning highs of 8 ft or more above average high tide. No active NWS or IPAWS alert for Pacifica this morning.",
+     "trend": "steady",
      "confidence": "confirmed",
      "topic": "environment",
      "sources": [
+      {
+       "name": "Local News Matters",
+       "url": "https://localnewsmatters.org/2026/12/12/pacifica-begins-emergency-construction-of-wave-barrier-ahead-of-king-tides/"
+      },
+      {
+       "name": "KRON4",
+       "url": "https://www.kron4.com/news/bay-area/pacifica-begins-emergency-construction-of-wave-barrier-against-king-tides/"
+      },
       {
        "name": "NWS alerts, Pacifica",
        "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
@@ -139,10 +157,10 @@
        "url": "https://www.fema.gov/openfema-data-page/ipaws-archived-alerts-v1"
       }
      ],
-     "action": "Stay out of the water and off the pier, jetties and rocks until the statement ends; never turn your back on the ocean.",
-     "when": "Now – Sat Dec 12, 9 PM",
-     "where": "Pacifica coast",
-     "lat": 37.61,
+     "action": "If you live or park near the shore, plan an evacuation route and pack a go-bag before Dec 22, and watch SMC Alert for notices.",
+     "when": "Work now; tides Dec 22/23-25",
+     "where": "West Sharp Park / Beach Blvd",
+     "lat": 37.6,
      "lon": -122.5,
      "area": 2
     }
@@ -151,14 +169,14 @@
   {
    "id": "utilities",
    "status": "clear",
-   "summary": "No Pacifica outage found; DreamHost work completed.",
+   "summary": "No Pacifica outage or PSPS found; no DreamHost issue.",
    "items": [
     {
      "id": "util-dreamhost",
      "tag": "INFO",
      "severity": "low",
-     "title": "DreamHost: Managed VPS security maintenance completed",
-     "detail": "DreamHost posted a Managed VPS emergency security maintenance (host restarts) that completed at 8:50 PM PT Friday. Shared hosting work finished Thursday, so thetins.com and its subdomains were not affected; no action is required.",
+     "title": "DreamHost: no open incidents for shared hosting",
+     "detail": "The last posted work was Managed VPS maintenance, completed 8:50 PM PT Friday; shared hosting work ended Thursday. thetins.com and subdomains were not affected and nothing new has been posted since.",
      "trend": "easing",
      "confidence": "confirmed",
      "topic": "infrastructure",
@@ -168,7 +186,7 @@
        "url": "https://www.dreamhoststatus.com/"
       }
      ],
-     "when": "Fri Dec 11",
+     "when": "Resolved Fri Dec 11",
      "where": "DreamHost",
      "lat": 33.75,
      "lon": -117.87,
@@ -179,14 +197,14 @@
   {
    "id": "roads",
    "status": "clear",
-   "summary": "Hwy 1 open in Pacifica; no work listed today.",
+   "summary": "Hwy 1 open in Pacifica; one-way work south of town from Monday.",
    "items": [
     {
      "id": "roads-hwy1",
      "tag": "INFO",
      "severity": "low",
-     "title": "Hwy 1 clear locally; one-way work resumes south of town Monday",
-     "detail": "Caltrans lists no active lane work near Montara today. Pescadero slide repair (one-way) runs Dec 14-18 and Half Moon Bay paving Dec 14-19. Nothing is listed inside Pacifica or at the Tom Lantos tunnels.",
+     "title": "Hwy 1 clear locally; one-way slide repair near Pescadero from Monday",
+     "detail": "Caltrans lists no lane work inside Pacifica or at the Tom Lantos tunnels. Pescadero one-way traffic runs Dec 14-18 and Half Moon Bay paving Dec 14-19, so allow extra time if heading south.",
      "trend": "steady",
      "confidence": "confirmed",
      "topic": "infrastructure",
@@ -207,15 +225,15 @@
   {
    "id": "health",
    "status": "clear",
-   "summary": "Air quality good (AQI 30).",
+   "summary": "Air quality good (AQI 32); peaks near 65 Monday evening.",
    "items": [
     {
      "id": "health-air",
      "tag": "INFO",
      "severity": "hazard",
-     "title": "Air quality good in Pacifica",
-     "detail": "The US AQI is 30 this morning, forecast to peak near 56 on Sunday night. Fine particles are low; no precautions are needed.",
-     "trend": "easing",
+     "title": "Air quality good, rising to moderate Monday evening",
+     "detail": "The US AQI is 32 this morning. The forecast peaks near 65 (moderate) around 6 PM Monday; only unusually sensitive people need to limit long outdoor exertion.",
+     "trend": "steady",
      "confidence": "confirmed",
      "topic": "health",
      "sources": [
@@ -224,7 +242,7 @@
        "url": "https://open-meteo.com/en/docs/air-quality-api"
       }
      ],
-     "when": "Today",
+     "when": "Today–Mon",
      "where": "Pacifica",
      "lat": 37.61,
      "lon": -122.49,
@@ -235,15 +253,40 @@
   {
    "id": "supplies",
    "status": "clear",
-   "summary": "No verified local supply disruptions; one Bay Area recall.",
+   "summary": "No local disruptions; CA gas near $5.22; one Bay Area recall in effect.",
    "items": [
+    {
+     "id": "supply-gas",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "California gasoline about $5.22 a gallon, falling",
+     "detail": "AAA puts the state average near $5.22-5.25, down 7 cents in a week but 82 cents above a year ago. Hormuz tension could reverse the drop; no shortage is reported.",
+     "trend": "easing",
+     "confidence": "confirmed",
+     "topic": "energy",
+     "sources": [
+      {
+       "name": "AAA state averages",
+       "url": "https://gasprices.aaa.com/state-gas-price-averages/"
+      },
+      {
+       "name": "Contra Costa News",
+       "url": "https://contracosta.news/2026/12/11/aaa-california-pump-prices-continue-falling-but-remain-higher-than-last-year/"
+      }
+     ],
+     "when": "Today",
+     "where": "California",
+     "lat": 36.78,
+     "lon": -119.42,
+     "area": 3
+    },
     {
      "id": "supply-herb",
      "tag": "INFO",
      "severity": "low",
-     "title": "Salmonella recall: San Francisco Herb Co. Yellow Dock Root",
-     "detail": "The FDA posted the recall Friday for 226 one-pound packages of Yellow Dock Root that may be contaminated with Salmonella. Check any bulk herbs you bought from this company.",
-     "trend": "new",
+     "title": "Salmonella recall still in effect: San Francisco Herb Co. Yellow Dock Root",
+     "detail": "The FDA notice, posted Dec 11, covers 226 one-pound packages. No newer FDA update is posted; check any bulk herbs bought from this company.",
+     "trend": "steady",
      "confidence": "confirmed",
      "topic": "health",
      "sources": [
@@ -263,118 +306,152 @@
  ],
  "readiness": {
   "default": {
-   "task": "Test your weather radio and replace its batteries if the signal is weak.",
-   "why": "Tsunami and storm alerts reach you even if cell service fails."
+   "task": "Pack or refresh your go-bag and decide on an evacuation route away from the shoreline.",
+   "why": "King tides on Dec 23-25 could flood Beach Blvd again, and a go-bag is quick to check now."
   },
   "3d": {
    "task": "Confirm three days of drinking water, about 1 gallon per person per day.",
-   "why": "King tides and winter storms are possible later this month."
+   "why": "Coastal flooding or a quake can interrupt water service."
+  },
+  "3w": {
+   "task": "Check your fuel level and keep the car above half a tank.",
+   "why": "Gas stations lose power in floods and storms, and Hormuz tension keeps fuel prices volatile."
   }
  },
  "ladder": [
   {
    "level": "pacifica",
-   "summary": "Quiet; seawall repairs and king tides ahead.",
+   "summary": "Fatal pedestrian crash; barrier work under way.",
    "items": [
     {
-     "id": "pac-seawall",
+     "id": "pac-crash",
      "tag": "INFO",
-     "severity": "hazard",
-     "title": "Seawall and pier repairs; higher king tides expected late December",
-     "detail": "No new city reports since Dec 3, when crews were placing boulders at the Beach Blvd seawall after 14 mobile homes were red-tagged. KTVU says December tides could exceed November's.",
-     "trend": "steady",
-     "confidence": "likely",
-     "topic": "environment",
+     "severity": "low",
+     "title": "80-year-old pedestrian killed near Fassler Ave and Roberts Rd",
+     "detail": "An 80-year-old man was struck by a driver who stayed at the scene about 5:20 PM Friday. Police did not name either person and ask witnesses to call 650-738-7314.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "public-safety",
      "sources": [
       {
-       "name": "KTVU",
-       "url": "https://www.ktvu.com/news/king-tides-forecast-bay-area-potential-flooding-travel-impacts"
+       "name": "SF Chronicle",
+       "url": "https://www.sfchronicle.com/bayarea/article/80-year-old-pedestrian-killed-pacifica-collision-22576981.php"
       },
       {
-       "name": "SFist",
-       "url": "https://sfist.com/2026/11/30/pacifica-orders-14-homes-evacuated-as-king-tides-erode-coastal-bluffs/"
+       "name": "NBC Bay Area",
+       "url": "https://www.nbcbayarea.com/news/local/man-struck-killed-vehicle-pacifica/4190179/"
       }
      ],
-     "action": "If you live near the shore, have an evacuation bag ready before Dec 23 and watch SMC Alert.",
-     "when": "Late December",
-     "where": "Beach Blvd and Pacifica Pier",
+     "when": "Fri Dec 11, about 5:20 PM",
+     "where": "Fassler Ave / Roberts Rd, Pacifica",
      "lat": 37.6,
-     "lon": -122.5,
+     "lon": -122.48,
      "area": 1
     }
    ]
   },
   {
    "level": "california",
-   "summary": "Coastal Commission funding fight; no state alerts.",
+   "summary": "Wind and freeze warnings in the south; Bay Area rallies and an SF shooting.",
    "items": [
     {
-     "id": "ca-coastal",
+     "id": "ca-weather",
      "tag": "INFO",
-     "severity": "low",
-     "title": "Federal review threatens $3.2 million in Coastal Commission funding",
-     "detail": "A federal review this week listed policy changes California must make or lose $3.2 million a year; state officials criticised the move. No effect on Pacifica permits is reported yet.",
+     "severity": "hazard",
+     "title": "High wind and freeze warnings across Southern California",
+     "detail": "NWS issued a High Wind Warning for LA-area mountains until 2 PM and Freeze Warnings in Santa Barbara County and the Ojai Valley until 8 AM. Nothing applies to the Bay Area.",
      "trend": "new",
      "confidence": "confirmed",
-     "topic": "political",
+     "topic": "environment",
      "sources": [
       {
-       "name": "KQED",
-       "url": "https://ww2.kqed.org/news/2026/12/11/california-officials-blast-trump-over-coastal-commission-funding/"
+       "name": "NWS Los Angeles/Oxnard",
+       "url": "https://www.weather.gov/lox"
       }
      ],
-     "where": "California",
-     "lat": 38.58,
-     "lon": -121.49,
+     "when": "Until Sun Dec 13, 2 PM",
+     "where": "Southern California",
+     "lat": 34.2,
+     "lon": -118.6,
      "area": 3
     },
     {
-     "id": "ca-losaltos",
+     "id": "ca-sfshoot",
      "tag": "INFO",
      "severity": "low",
-     "title": "Three bodies found in Los Altos home",
-     "detail": "Los Altos police are investigating and say there is no ongoing public safety concern.",
+     "title": "Off-duty federal officer fatally shoots driver in San Francisco",
+     "detail": "SF police say the off-duty Customs and Border Protection officer and the other driver were involved in an incident; the investigation is open and no details on cause are released.",
      "trend": "new",
      "confidence": "confirmed",
      "topic": "public-safety",
      "sources": [
       {
        "name": "KQED",
-       "url": "https://ww2.kqed.org/news/2026/12/11/3-bodies-found-inside-south-bay-home-police-still-investigating/"
+       "url": "https://www.kqed.org/news/"
       }
      ],
-     "where": "Los Altos",
-     "lat": 37.38,
-     "lon": -122.11,
+     "when": "Sat Dec 12",
+     "where": "San Francisco",
+     "lat": 37.77,
+     "lon": -122.42,
      "area": 1
+    },
+    {
+     "id": "ca-jacky",
+     "tag": "INFO",
+     "severity": "watch",
+     "title": "Thousands rally in Bay Area for 'Jacky' Liang, killed in New York",
+     "detail": "National Jacky Liang Day events on Saturday drew crowds in San Francisco, Oakland and San Jose, part of 100+ rallies in 84 cities. Three teenagers are charged in the New York attack; the rallies were peaceful in the reports.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "public-safety",
+     "sources": [
+      {
+       "name": "Local News Matters",
+       "url": "https://localnewsmatters.org/2026/12/12/thousands-across-bay-area-honor-slain-father-on-national-jacky-liang-day/"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o"
+      }
+     ],
+     "when": "Sat Dec 12",
+     "where": "Bay Area",
+     "lat": 37.77,
+     "lon": -122.42,
+     "area": 3
     }
    ]
   },
   {
    "level": "usa",
-   "summary": "Mosque attack in Wisconsin; Senate passes funding bill.",
+   "summary": "Mosque attack probe; no shutdown; stocks and oil swing.",
    "items": [
     {
      "id": "us-mosque",
      "tag": "WATCH",
      "severity": "critical",
-     "title": "Gunman attacks Milwaukee-area mosque during Friday prayers",
-     "detail": "Police call it a targeted attack on the Muslim community at the Islamic Dawah Center. BBC reports one person killed; the 19-year-old suspect, wearing body armour with a swastika, was shot by an armed person at the scene and died. Accounts of the toll differ, and Los Angeles ordered extra patrols at mosques.",
-     "trend": "new",
+     "title": "FBI and police probe Milwaukee-area mosque attack; one killed",
+     "detail": "A 21-year-old volunteer guard, David Alston, was killed and another person wounded at the Islamic Dawah Center on Friday. The 19-year-old gunman died; police call it a targeted attack and the FBI opened a tip line (1-800-CALL-FBI). Extra patrols were ordered at mosques in some cities.",
+     "trend": "steady",
      "confidence": "confirmed",
      "topic": "terrorism",
      "sources": [
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro"
+       "name": "CBS News",
+       "url": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/"
       },
       {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate"
+       "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro"
       }
      ],
      "action": "Nothing for the household; if you attend a house of worship, report suspicious behaviour to local police.",
-     "when": "Fri Dec 11, about 1:18 PM CT",
+     "when": "Fri Dec 11",
      "where": "Near Milwaukee, WI",
      "lat": 43.1,
      "lon": -87.95,
@@ -384,22 +461,18 @@
      "id": "us-funding",
      "tag": "INFO",
      "severity": "low",
-     "title": "Senate passes funding bill 82-14, avoiding shutdown",
-     "detail": "The bill funds agencies through March 19 and now goes to Trump; his signature has not been reported yet. The midnight Friday deadline passed with no lapse reported.",
+     "title": "Trump confirms no shutdown after Senate funding vote",
+     "detail": "BBC reports Trump said Saturday the government stays funded and 'there'll be no shutdown'. Agencies are funded to March 19.",
      "trend": "easing",
      "confidence": "confirmed",
      "topic": "political",
      "sources": [
       {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump"
-      },
-      {
        "name": "BBC",
        "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o"
       }
      ],
-     "when": "Passed late Fri Dec 11",
+     "when": "Sat Dec 12",
      "where": "Washington, DC",
      "lat": 38.9,
      "lon": -77.04,
@@ -409,8 +482,8 @@
      "id": "us-markets",
      "tag": "INFO",
      "severity": "watch",
-     "title": "Stocks steady after Thursday's drop; oil falls 6%",
-     "detail": "The S&P 500 rose 0.28% Friday to 7,066 and the VIX eased to 23.3 from 25. Brent fell 6.0% to $84.77 and WTI 5.75%; no cause is confirmed. The 10-year yield is 4.88%.",
+     "title": "Oil drops about 8% in the market feed; stocks still down 3% on the week",
+     "detail": "The feed shows Brent $83.04 (-7.9% on the day) and WTI $77.20 (-5.8%). The S&P 500 is 7,066, up 0.3% on Friday but 3.2% lower over five days; the VIX is 23.3, below the 25 stress mark. Iran's tanker-mine claims and the House war powers vote are in the news; no single cause is confirmed.",
      "trend": "easing",
      "confidence": "confirmed",
      "topic": "economy",
@@ -418,118 +491,109 @@
       {
        "name": "Market gauges (Yahoo Finance data)",
        "url": "https://finance.yahoo.com/markets/"
+      },
+      {
+       "name": "CBS News",
+       "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
       }
      ],
+     "when": "Fri Dec 11 close",
      "where": "Wall Street",
      "lat": 40.71,
      "lon": -74.01,
      "area": 4
     },
     {
-     "id": "us-airlinedata",
+     "id": "us-house",
      "tag": "INFO",
      "severity": "low",
-     "title": "Ryanair and Jet2 report passenger data breaches",
-     "detail": "Ryanair says about 500,000 passengers were affected and Jet2 says 75,000 had limited personal data exposed. Only matters if you booked either airline; watch for phishing emails.",
+     "title": "Republicans win last two House seats after Louisiana runoffs",
+     "detail": "Saturday's runoffs settled the final midterm seats, BBC reports.",
      "trend": "new",
      "confidence": "confirmed",
-     "topic": "cyber",
+     "topic": "political",
      "sources": [
       {
        "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o"
+       "url": "https://www.bbc.co.uk/news/world/us_and_canada"
       }
      ],
-     "where": "UK / Ireland",
-     "lat": 53.35,
-     "lon": -6.26,
+     "when": "Sat Dec 12",
+     "where": "Louisiana",
+     "lat": 30.98,
+     "lon": -91.96,
      "area": 3
     }
    ]
   },
   {
    "level": "west",
-   "summary": "Ceasefire talk on Ukraine; AfD takes a state.",
+   "summary": "Ukraine truce details unclear; Israel's new government contested.",
    "items": [
     {
      "id": "west-truce",
      "tag": "WATCH",
      "severity": "elevated",
-     "title": "Trump says Russia and Ukraine back short holiday ceasefires",
-     "detail": "Trump announced Putin agreed to two brief holiday ceasefires and a 1,702-for-1,702 prisoner swap; Zelenskyy also signalled support and renewed an invitation for Trump to visit. Dates and terms are not confirmed, and Russia struck Kyiv and Dnipro as recently as Thursday.",
-     "trend": "new",
+     "title": "Holiday ceasefires for Ukraine: dates still unsettled",
+     "detail": "The Kremlin says Putin proposed two short truces and a 3,404-person prisoner swap. Zelenskyy listed dates under discussion (Dec 24-26, Dec 31-Jan 2, Jan 6-8), while Trump named different ones, and on Sunday Zelenskyy warned partners against welcoming Russia back. Russian strikes on Kyiv continue; a bus strike killed 25 on Dec 11.",
+     "trend": "steady",
      "confidence": "likely",
      "topic": "conflict",
      "sources": [
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go"
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
       },
       {
-       "name": "AP via SFGate",
-       "url": "https://www.sfgate.com/news/world/article/zelenskyy-renews-invitation-for-trump-to-visit-22577455.php"
+       "name": "ABC News",
+       "url": "https://abcnews.com/Politics/trump-putin-agreed-holiday-ceasefire-ukraine/story?id=138854291"
+      },
+      {
+       "name": "RTE",
+       "url": "https://www.rte.ie/news/ukraine/2026/1211/1602551-russia-ukraine/"
       }
      ],
-     "action": "Nothing for the household; watch whether strikes actually pause.",
+     "action": "Nothing for the household; watch whether strikes actually pause around Dec 24.",
+     "when": "Proposed Dec 24-Jan 8",
      "where": "Ukraine / Russia",
      "lat": 50.45,
      "lon": 30.52,
      "area": 4
     },
     {
-     "id": "west-afd",
-     "tag": "INFO",
+     "id": "west-israel",
+     "tag": "WATCH",
      "severity": "watch",
-     "title": "AfD takes control of Saxony-Anhalt government",
-     "detail": "Al Jazeera reports the far-right party now leads the state, a first in Germany since World War II, with a plan to deport undocumented migrants. Protests and vigils took place across Germany.",
+     "title": "Rival rallies as Eisenkot's government takes office in Israel",
+     "detail": "Gadi Eisenkot won the Knesset vote 58-50 on Dec 10 and leads a minority government. About 25 people were arrested and five officers hurt at a far-right rally in Tel Aviv Saturday; Netanyahu says he will work to bring it down.",
      "trend": "new",
      "confidence": "confirmed",
      "topic": "political",
      "sources": [
       {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain"
+       "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/sections/world/"
       }
      ],
-     "where": "Magdeburg, Germany",
-     "lat": 52.13,
-     "lon": 11.63,
+     "action": "Nothing for the household; avoid Tel Aviv's main highway if travelling there.",
+     "when": "Sat Dec 12",
+     "where": "Tel Aviv, Israel",
+     "lat": 32.08,
+     "lon": 34.78,
      "area": 3
     },
     {
-     "id": "west-puigdemont",
+     "id": "west-belgium",
      "tag": "INFO",
      "severity": "low",
-     "title": "Puigdemont returns to Spain after nine years",
-     "detail": "The Catalan separatist landed in Barcelona without arrest after an amnesty decision by the Supreme Court.",
+     "title": "Belgian prime minister De Wever resigns after budget talks fail",
+     "detail": "Bart De Wever quit after months of failed budget negotiations; no caretaker details yet in the reporting.",
      "trend": "new",
      "confidence": "confirmed",
-     "topic": "political",
-     "sources": [
-      {
-       "name": "AP via SFGate",
-       "url": "https://www.sfgate.com/news/world/article/catalan-separatist-puigdemont-returns-to-spain-22577447.php"
-      }
-     ],
-     "where": "Barcelona",
-     "lat": 41.39,
-     "lon": 2.17,
-     "area": 3
-    }
-   ]
-  },
-  {
-   "level": "asia",
-   "summary": "Nothing major new; India-Bangladesh treaty lapses.",
-   "items": [
-    {
-     "id": "asia-water",
-     "tag": "INFO",
-     "severity": "low",
-     "title": "India-Bangladesh water treaty expires with no deal",
-     "detail": "BBC reports the treaty is set to expire with no renewal in sight; Bangladesh accuses India of stalling. No local effect.",
-     "trend": "steady",
-     "confidence": "likely",
      "topic": "political",
      "sources": [
       {
@@ -537,129 +601,207 @@
        "url": "https://www.bbc.co.uk/news/world"
       }
      ],
-     "where": "South Asia",
-     "lat": 23.8,
-     "lon": 90.4,
+     "when": "Sat Dec 12",
+     "where": "Brussels, Belgium",
+     "lat": 50.85,
+     "lon": 4.35,
      "area": 3
     },
     {
-     "id": "asia-xinjiang",
+     "id": "west-canada-india",
      "tag": "INFO",
      "severity": "low",
-     "title": "Research group publishes partial count of Xinjiang custody deaths",
-     "detail": "A new partial count has been released; the figures are from the group and not independently verified.",
+     "title": "Canada and India conclude trade deal",
+     "detail": "Carney and Modi say most bilateral tariffs will be cut or removed, ending a long diplomatic freeze.",
      "trend": "new",
-     "confidence": "unconfirmed",
+     "confidence": "confirmed",
+     "topic": "economy",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/world"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/"
+      }
+     ],
+     "when": "Sun Dec 13",
+     "where": "Canada / India",
+     "lat": 45.42,
+     "lon": -75.7,
+     "area": 3
+    }
+   ]
+  },
+  {
+   "level": "asia",
+   "summary": "Nipah outbreak in southern India; Japan succession protests.",
+   "items": [
+    {
+     "id": "asia-nipah",
+     "tag": "WATCH",
+     "severity": "hazard",
+     "title": "Nipah virus: 7 confirmed cases in Telangana, 5 deaths reported",
+     "detail": "One new case was confirmed Saturday among 98 samples tested; about 580 people are quarantined, and officials deny spread to Hyderabad. Raw palm sap sales are banned. No travel advisory affects the US.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "health",
+     "sources": [
+      {
+       "name": "ANI",
+       "url": "https://www.aninews.in/news/national/general-news/telangana-reports-one-new-nipah-virus-case-total-tally-reaches-720261212211219/"
+      },
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html"
+      }
+     ],
+     "action": "Nothing for the household; if you travel to southern India, avoid raw palm sap and follow state health advisories.",
+     "when": "Updated Sat Dec 12",
+     "where": "Jagtial / Karimnagar, India",
+     "lat": 18.8,
+     "lon": 79.0,
+     "area": 3
+    },
+    {
+     "id": "asia-japan",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Japan law bars Princess Aiko from becoming empress; protests follow",
+     "detail": "NPR reports a new law ending any path for a reigning empress; supporters have taken to the streets.",
+     "trend": "new",
+     "confidence": "confirmed",
      "topic": "political",
      "sources": [
       {
-       "name": "AP via SFGate",
-       "url": "https://www.sfgate.com/news/world/"
+       "name": "NPR",
+       "url": "https://www.npr.org/sections/world/"
       }
      ],
-     "where": "Xinjiang, China",
-     "lat": 41.0,
-     "lon": 85.0,
-     "area": 4
+     "when": "Sun Dec 13",
+     "where": "Tokyo, Japan",
+     "lat": 35.68,
+     "lon": 139.69,
+     "area": 3
     }
    ]
   },
   {
    "level": "world",
-   "summary": "Serbia blast; Beirut unrest; Houthi prison strike toll 41.",
+   "summary": "Hormuz mine claims; Houthi-Saudi strikes; Serbia blast; Beirut standoff.",
    "items": [
+    {
+     "id": "w-hormuz",
+     "tag": "WATCH",
+     "severity": "elevated",
+     "title": "Iran says three more tankers hit mines near Hormuz; claim unconfirmed",
+     "detail": "The Revolutionary Guard said the ships were struck since Saturday night, one east of the strait and two north of Oman's Ganem Island. CENTCOM called similar earlier claims 'IRGC disinformation' and has not confirmed these. UK monitors say Hormuz traffic is down about 80%, talks are stalled, the US blockade continues and Iran's ban on ships serving Israeli ports starts Jan 1.",
+     "trend": "steady",
+     "confidence": "likely",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "Türkiye Today",
+       "url": "https://www.turkiyetoday.com/region/iran-says-3-oil-tankers-hit-naval-mines-catch-fire-near-strait-of-hormuz-3234435"
+      },
+      {
+       "name": "CBS News",
+       "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
+      }
+     ],
+     "action": "Nothing for the household; if fuel prices jump, top off the tank and delay non-essential driving.",
+     "when": "Since Sat Dec 12 night",
+     "where": "Strait of Hormuz",
+     "lat": 26.0,
+     "lon": 56.3,
+     "area": 5
+    },
     {
      "id": "w-serbia",
      "tag": "WATCH",
      "severity": "elevated",
-     "title": "Explosives-factory blast near Belgrade kills several, injures hundreds",
-     "detail": "Blasts hit a factory in Baric, about 29 km from Belgrade, early Saturday. Al Jazeera reports several dead, including a firefighter, and more than 1,000 injured; NPR and BBC say hundreds. Houses were damaged and residents evacuated; no cause has been stated and the toll may change.",
-     "trend": "new",
+     "title": "Serbia factory blast: 13 dead, nearly 1,800 injured, cause unknown",
+     "detail": "Blasts at the Prva Iskra explosives plant in Baric, near Belgrade, began about 3 AM Saturday. Residents remain evacuated; officials have not ruled out sabotage and urge media to avoid speculation.",
+     "trend": "steady",
      "confidence": "confirmed",
      "topic": "public-safety",
      "sources": [
       {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700"
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo"
       },
       {
-       "name": "NPR",
-       "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents"
+      },
+      {
+       "name": "AP via SFGate",
+       "url": "https://www.sfgate.com/news/world/"
       }
      ],
      "action": "Nothing for the household.",
-     "when": "Sat Dec 12, early morning",
+     "when": "Sat Dec 12, 3 AM",
      "where": "Baric, Serbia",
      "lat": 44.65,
      "lon": 20.3,
      "area": 2
     },
     {
+     "id": "w-yemen",
+     "tag": "WATCH",
+     "severity": "elevated",
+     "title": "Houthi drone fired at Riyadh intercepted; Houthis report Saudi strikes killed nine",
+     "detail": "Saudi air defences destroyed a drone aimed at the Riyadh region Sunday. The Houthis claim five attacks on Saudi targets and say airstrikes they blame on Saudi Arabia killed nine, including six children; neither claim is independently verified. A Houthi drone damaged Riyadh's Faisaliah Tower on Dec 6.",
+     "trend": "rising",
+     "confidence": "likely",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "ABC News / AP",
+       "url": "https://abcnews.com/International/wireStory/houthis-saudi-strike-killed-6-children-mideast-news-138883465"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
+      }
+     ],
+     "action": "Nothing for the household; oil and shipping prices are the likely spillover.",
+     "when": "Sun Dec 13",
+     "where": "Yemen / Saudi Arabia",
+     "lat": 24.7,
+     "lon": 46.7,
+     "area": 4
+    },
+    {
      "id": "w-lebanon",
      "tag": "WATCH",
      "severity": "watch",
-     "title": "Hezbollah supporters block Beirut roads ahead of march",
-     "detail": "Protests over the government's referral of an explosives case have run 12 days, with fireworks and tear gas Friday night. Lebanon's leaders say they will not reverse the decision; a march is set for Saturday afternoon.",
-     "trend": "rising",
+     "title": "Hezbollah march in Beirut goes ahead; standoff with government continues",
+     "detail": "Protests over the Dec 1 decision to refer an explosives case to the Supreme Council of Justice are in their second week; supporters burned tyres on the Ring Bridge Saturday. No reversal has been reported.",
+     "trend": "steady",
      "confidence": "confirmed",
      "topic": "political",
      "sources": [
       {
        "name": "Al Jazeera",
        "url": "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march"
+      },
+      {
+       "name": "News24",
+       "url": "https://www.news24.com/world/hezbollah-supporters-hold-fresh-anti-govt-rally-in-central-beirut-20261212/"
       }
      ],
-     "action": "Nothing for the household; if you have family in Beirut, avoid downtown today.",
+     "action": "Nothing for the household; if you have family in Beirut, avoid the Ring Bridge and downtown.",
      "when": "Sat Dec 12",
      "where": "Beirut, Lebanon",
      "lat": 33.89,
      "lon": 35.5,
      "area": 3
-    },
-    {
-     "id": "w-yemen",
-     "tag": "INFO",
-     "severity": "elevated",
-     "title": "Airstrike on Houthi-run prison: death toll rises to 41",
-     "detail": "Health authorities put the toll at 41 for Friday's strike on a Houthi security prison. Separately, the siege of Taiz is in its 70th day and the Houthis cut communications there; Israeli strikes killed six in Gaza on Saturday.",
-     "trend": "new",
-     "confidence": "likely",
-     "topic": "conflict",
-     "sources": [
-      {
-       "name": "AP via SFGate",
-       "url": "https://www.sfgate.com/business/article/death-toll-from-strike-on-houthi-run-prison-22577470.php"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city"
-      }
-     ],
-     "where": "Yemen / Gaza",
-     "lat": 15.4,
-     "lon": 44.2,
-     "area": 4
-    },
-    {
-     "id": "w-hormuz-ban",
-     "tag": "INFO",
-     "severity": "elevated",
-     "title": "Iran's Hormuz ban on ships calling at Israeli ports starts Jan 1",
-     "detail": "No new reports since Dec 11 on responses from the US or Israel. Iran says ships that call at Israeli ports will be barred for up to 24 months from Jan 1, 2027.",
-     "trend": "steady",
-     "confidence": "confirmed",
-     "topic": "energy",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
-      }
-     ],
-     "when": "Takes effect Jan 1, 2027",
-     "where": "Strait of Hormuz",
-     "lat": 26.0,
-     "lon": 56.3,
-     "area": 4
     }
    ]
   }
@@ -702,8 +844,12 @@
    "url": "https://www.npr.org/sections/world/"
   },
   {
-   "name": "AP via SFGate",
-   "url": "https://www.sfgate.com/news/world/"
+   "name": "CBS News",
+   "url": "https://www.cbsnews.com/"
+  },
+  {
+   "name": "Local News Matters",
+   "url": "https://localnewsmatters.org/"
   }
  ]
 }
