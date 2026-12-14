@@ -1,0 +1,664 @@
+{
+ "schema": 1,
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T04:40:00-08:00",
+ "overall": {
+  "level": "strained",
+  "headline": "Nothing needs action today; Iran has hit a Kuwait air base and a China quake has killed over 60.",
+  "bluf": "Pacifica is quiet: NWS has a Beach Hazards Statement for dangerous surf through Tuesday afternoon, there are no outages or IPAWS alerts, and Highway 1 is open locally. Abroad, Iran claims drone and missile strikes on a US-used air base in Kuwait, a Gansu, China earthquake has killed at least 61 and the Serbian explosives-plant blast toll is 14."
+ },
+ "status": {
+  "local": {
+   "level": "steady",
+   "note": "Surf advisory to Tue; no outages or alerts."
+  },
+  "regional": {
+   "level": "steady",
+   "note": "No CA warnings; G20 in Florida today."
+  },
+  "world": {
+   "level": "serious",
+   "note": "Iran-Kuwait strikes, Yemen fighting, China quake."
+  }
+ },
+ "changes": [
+  "New: NWS issued a Beach Hazards Statement for the San Francisco Peninsula Coast, 4 AM today to 4 PM Tuesday (NWS).",
+  "New: Iran's Revolutionary Guard says it hit a US communications centre at Kuwait's Ali al Salem air base; Kuwait condemned it (Al Jazeera, AP).",
+  "New: A Gansu, China earthquake has killed at least 61 and left dozens trapped in freezing weather (BBC, NPR, AP).",
+  "Update: Serbia blast toll is 14 dead and over 1,700 injured; small detonations still block access to the site (AP, BBC).",
+  "New: UK sanctions a Russian intelligence cyber unit over a summer attack on its energy sector; the EU sanctions an Iranian cyber unit (Al Jazeera, AP).",
+  "New: A Meta outage (Facebook, Instagram, WhatsApp) and a Microsoft outage that grounded 200+ IndiGo flights are resolved (BBC).",
+  "Resolved: DreamHost shared hosting and VPS maintenance posts are now older than 36 hours and are dropped.",
+  "Dropped: items with no reporting in the last 36 hours (Pacifica crash, Milwaukee mosque, SoCal wind warnings, gas prices)."
+ ],
+ "coming_up": [
+  {
+   "when": "Today 4 AM – Tue 4 PM",
+   "date": "2026-12-14",
+   "level": "pacifica",
+   "title": "Beach Hazards Statement for the Peninsula coast",
+   "detail": "Surf near 2.4 m (about 8 ft) with periods up to 11-12 seconds; stay off rocks, jetties and piers.",
+   "sources": [
+    {
+     "name": "NWS San Francisco",
+     "url": "https://www.weather.gov/mtr"
+    }
+   ]
+  },
+  {
+   "when": "Mon–Tue Dec 14-15",
+   "date": "2026-12-14",
+   "level": "usa",
+   "title": "G20 leaders' summit, Doral, Florida",
+   "detail": "Sessions on growth, AI, trade and Ukraine; some leaders are skipping it.",
+   "sources": [
+    {
+     "name": "SFGate / AP",
+     "url": "https://www.sfgate.com/news/world/"
+    }
+   ]
+  },
+  {
+   "when": "Dec 14-19",
+   "date": "2026-12-14",
+   "level": "pacifica",
+   "title": "Hwy 1 one-way traffic and paving south of Pacifica",
+   "detail": "Slide repair near Pescadero Dec 14-18 and lane paving near Half Moon Bay through Dec 19; nothing listed inside Pacifica.",
+   "sources": [
+    {
+     "name": "Caltrans QuickMap",
+     "url": "https://quickmap.dot.ca.gov/"
+    }
+   ]
+  },
+  {
+   "when": "Dec 22/23 – 25",
+   "date": "2026-12-23",
+   "level": "pacifica",
+   "title": "King tides; NWS expects 8 ft or more above average high tide",
+   "detail": "Peak mornings are Dec 23-25; the city's Beach Blvd wave barrier is under construction (reported Dec 12).",
+   "sources": [
+    {
+     "name": "Local News Matters",
+     "url": "https://localnewsmatters.org/2026/12/12/pacifica-begins-emergency-construction-of-wave-barrier-ahead-of-king-tides/"
+    }
+   ]
+  },
+  {
+   "when": "Jan 1, 2027",
+   "date": "2027-01-01",
+   "level": "world",
+   "title": "Iran's announced Hormuz ban on ships calling at Israeli ports",
+   "detail": "Announced Dec 11 for up to 24 months.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
+    }
+   ]
+  }
+ ],
+ "home_front": [
+  {
+   "id": "alerts",
+   "status": "watch",
+   "summary": "Beach Hazards Statement to Tuesday; king tides Dec 23-25 ahead; no IPAWS alerts.",
+   "items": [
+    {
+     "id": "alerts-surf",
+     "tag": "WATCH",
+     "severity": "hazard",
+     "title": "Beach Hazards Statement: dangerous surf until Tuesday 4 PM",
+     "detail": "NWS San Francisco issued it at 2:44 AM today for the Peninsula coast, including Pacifica. Surf near 2.4 m and long-period swell make rocks, piers and jetties dangerous; no flood or evacuation alert is active and no FEMA IPAWS alert covers Pacifica.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "NWS alerts, Pacifica",
+       "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+      },
+      {
+       "name": "NWS San Francisco",
+       "url": "https://www.weather.gov/mtr"
+      },
+      {
+       "name": "FEMA IPAWS archive",
+       "url": "https://www.fema.gov/openfema-data-page/ipaws-archived-alerts-v1"
+      }
+     ],
+     "when": "Today 4 AM – Tue Dec 16, 4 PM",
+     "where": "Pacifica coast",
+     "lat": 37.61,
+     "lon": -122.5,
+     "area": 2,
+     "action": "Keep children and pets off the beach, rocks and the pier area; never turn your back on the ocean. If water reaches streets, check SMC Alert."
+    },
+    {
+     "id": "alerts-kingtide",
+     "tag": "INFO",
+     "severity": "hazard",
+     "title": "King tides Dec 23-25; Beach Blvd wave barrier still under construction",
+     "detail": "The city began a $750,000 boulder-and-sand barrier at the Clarendon Road gap on Dec 10 to protect West Sharp Park. No newer city update has been found since the Dec 12 reports; the barrier cannot stop extreme conditions.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "Local News Matters",
+       "url": "https://localnewsmatters.org/2026/12/12/pacifica-begins-emergency-construction-of-wave-barrier-ahead-of-king-tides/"
+      },
+      {
+       "name": "KRON4",
+       "url": "https://www.kron4.com/news/bay-area/pacifica-begins-emergency-construction-of-wave-barrier-against-king-tides/"
+      }
+     ],
+     "when": "Tides Dec 22/23-25",
+     "where": "West Sharp Park / Beach Blvd",
+     "lat": 37.6,
+     "lon": -122.5,
+     "area": 2,
+     "action": "If you live or park near the shore, plan a route away from the shoreline before Dec 22."
+    }
+   ]
+  },
+  {
+   "id": "utilities",
+   "status": "clear",
+   "summary": "No Pacifica outage or PSPS found; no current DreamHost incident.",
+   "items": []
+  },
+  {
+   "id": "roads",
+   "status": "clear",
+   "summary": "Hwy 1 open in Pacifica; one-way work near Pescadero this week.",
+   "items": [
+    {
+     "id": "roads-hwy1",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Hwy 1 clear locally; one-way slide repair near Pescadero through Friday",
+     "detail": "Caltrans lists no lane work inside Pacifica or at the Tom Lantos tunnels. One-way traffic near Pescadero runs Dec 14-18 and Half Moon Bay paving Dec 14-19, so allow extra time if you head south.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "infrastructure",
+     "sources": [
+      {
+       "name": "Caltrans QuickMap",
+       "url": "https://quickmap.dot.ca.gov/"
+      }
+     ],
+     "when": "Dec 14-19",
+     "where": "Hwy 1, Pescadero to Half Moon Bay",
+     "lat": 37.4,
+     "lon": -122.4,
+     "area": 2
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "status": "clear",
+   "summary": "Air quality moderate (AQI 58), peaking near 66 at 7 PM today.",
+   "items": [
+    {
+     "id": "health-air",
+     "tag": "INFO",
+     "severity": "hazard",
+     "title": "Air quality moderate, peaking near 66 this evening",
+     "detail": "US AQI is 58 now (PM2.5 17). Only unusually sensitive people need to limit long outdoor exertion this evening; skies are clear and dry through Wednesday.",
+     "trend": "rising",
+     "confidence": "confirmed",
+     "topic": "health",
+     "sources": [
+      {
+       "name": "Open-Meteo air quality",
+       "url": "https://open-meteo.com/en/docs/air-quality-api"
+      }
+     ],
+     "when": "Today",
+     "where": "Pacifica",
+     "lat": 37.61,
+     "lon": -122.49,
+     "area": 2
+    }
+   ]
+  },
+  {
+   "id": "supplies",
+   "status": "clear",
+   "summary": "No disruptions found; one Bay Area herb recall remains in effect.",
+   "items": [
+    {
+     "id": "supply-herb",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "FDA recall in effect: San Francisco Herb Co. Yellow Dock Root (Salmonella)",
+     "detail": "The FDA notice posted Dec 11 covers 226 one-pound packages; no newer update has been published. Check any bulk herbs bought from this company.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "health",
+     "sources": [
+      {
+       "name": "FDA recalls",
+       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+      }
+     ],
+     "when": "Posted Dec 11",
+     "where": "San Francisco",
+     "lat": 37.77,
+     "lon": -122.41,
+     "area": 2
+    }
+   ]
+  }
+ ],
+ "readiness": {
+  "default": {
+   "task": "Pack or refresh your go-bag and pick a route away from the shoreline.",
+   "why": "King tides on Dec 23-25 could flood Beach Blvd again, and the checklist takes ten minutes now."
+  },
+  "3d": {
+   "task": "Confirm three days of drinking water, about 1 gallon per person per day.",
+   "why": "Coastal flooding or a quake can interrupt water service."
+  },
+  "3w": {
+   "task": "Keep the car above half a tank.",
+   "why": "Gas stations lose power in floods, and Gulf tension keeps fuel prices volatile."
+  }
+ },
+ "ladder": [
+  {
+   "level": "pacifica",
+   "summary": "Nothing new beyond the surf statement and king-tide preparations.",
+   "items": []
+  },
+  {
+   "level": "california",
+   "summary": "Quiet weather; an SF road-rage shooting investigation continues.",
+   "items": [
+    {
+     "id": "ca-sfshoot",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "SF mourns educator Olivia Kim Quinn, shot by off-duty federal officer",
+     "detail": "SF police call Friday's shooting a 'road rage incident' involving an off-duty Customs and Border Protection officer; the investigation is open and no details on cause are released.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "public-safety",
+     "sources": [
+      {
+       "name": "KQED",
+       "url": "https://www.kqed.org/news/"
+      }
+     ],
+     "when": "Fri Dec 11; mourning Sun Dec 13",
+     "where": "San Francisco",
+     "lat": 37.77,
+     "lon": -122.42,
+     "area": 1
+    }
+   ]
+  },
+  {
+   "level": "usa",
+   "summary": "G20 opens in Florida; a Meta outage is resolved.",
+   "items": [
+    {
+     "id": "us-g20",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Trump hosts G20 leaders at Doral; heavy Miami-area traffic",
+     "detail": "Talks cover AI, trade and Ukraine; the White House has set an 'America First' tone and some leaders are absent. A White House 'hearing' on Fed governor Lisa Cook is also scheduled today.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "political",
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing"
+      },
+      {
+       "name": "SFGate / AP",
+       "url": "https://www.sfgate.com/news/article/trump-s-florida-g20-summit-will-have-a-mar-a-lago-22579747.php"
+      }
+     ],
+     "when": "Mon–Tue Dec 14-15",
+     "where": "Doral, Florida",
+     "lat": 25.81,
+     "lon": -80.33,
+     "area": 3
+    },
+    {
+     "id": "us-meta",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Meta outage knocks out Facebook, Instagram and WhatsApp; resolved",
+     "detail": "Meta says it fixed the problem 'as quickly as possible' and apologised. No cause has been given; a separate Microsoft outage grounded 200+ IndiGo flights in India.",
+     "trend": "easing",
+     "confidence": "confirmed",
+     "topic": "infrastructure",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/world"
+      }
+     ],
+     "when": "Mon Dec 14",
+     "where": "Global",
+     "lat": 37.48,
+     "lon": -122.15,
+     "area": 4
+    }
+   ]
+  },
+  {
+   "level": "west",
+   "summary": "UK-Russia cyber sanctions; UK says Russia will escalate in Ukraine.",
+   "items": [
+    {
+     "id": "west-ukcyber",
+     "tag": "WATCH",
+     "severity": "watch",
+     "title": "UK accuses Russia of summer cyberattack on its energy sector; sanctions imposed",
+     "detail": "London sanctioned a Russian military-intelligence cyber unit. Separately, a declassified UK assessment says Russia is likely to escalate attacks on Ukraine and step up hybrid attacks in Europe in 2027, while avoiding direct war with NATO.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "cyber",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/"
+      },
+      {
+       "name": "SFGate / AP",
+       "url": "https://www.sfgate.com/news/world/article/russia-likely-to-escalate-attacks-on-ukraine-and-22579791.php"
+      }
+     ],
+     "when": "Announced Mon Dec 14",
+     "where": "UK / Europe",
+     "lat": 51.5,
+     "lon": -0.12,
+     "area": 4,
+     "action": "Nothing for the household; keep devices and apps updated as a routine."
+    },
+    {
+     "id": "west-iranEU",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "EU sanctions Iranian Guard cyber unit over supermarket attacks",
+     "detail": "The EU targeted the Revolutionary Guard's electronic-warfare departments for large-scale campaigns including attacks on supermarkets.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "cyber",
+     "sources": [
+      {
+       "name": "SFGate / AP",
+       "url": "https://www.sfgate.com/news/world/article/eu-slaps-sanctions-on-iranian-state-actors-linked-22579840.php"
+      }
+     ],
+     "when": "Mon Dec 14",
+     "where": "Brussels, Belgium",
+     "lat": 50.85,
+     "lon": 4.35,
+     "area": 3
+    },
+    {
+     "id": "west-israel",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Israel's new cabinet approves state inquiry into the Oct 7 attack",
+     "detail": "The first inquiry into the failures that enabled the 2023 attack was approved Monday; Trump is to host new PM Eisenkot in Florida next week.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "political",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/world"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/"
+      }
+     ],
+     "when": "Mon Dec 14",
+     "where": "Jerusalem, Israel",
+     "lat": 31.77,
+     "lon": 35.21,
+     "area": 3
+    }
+   ]
+  },
+  {
+   "level": "asia",
+   "summary": "Gansu quake kills 61+; India mine rescue; Pakistan polio workers shot.",
+   "items": [
+    {
+     "id": "asia-gansu",
+     "tag": "WATCH",
+     "severity": "critical",
+     "title": "Gansu, China earthquake kills at least 61; dozens trapped in freezing weather",
+     "detail": "Chinese state media report 61-62 dead and over 100 injured after a magnitude 5.4-5.8 quake (agencies differ) in the mountains; thousands of homes are damaged and rescuers work in snow and sub-zero temperatures. The toll is likely to rise.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "public-safety",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/world/asia"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
+      },
+      {
+       "name": "SFGate / AP",
+       "url": "https://www.sfgate.com/news/world/article/strong-earthquake-northwest-china-kills-least-61-22579608.php"
+      }
+     ],
+     "when": "Early Mon Dec 14",
+     "where": "Gansu province, China",
+     "lat": 35.7,
+     "lon": 103.2,
+     "area": 3,
+     "action": "Nothing for the household; use the Red Cross or similar for relief donations if desired."
+    },
+    {
+     "id": "asia-coalmine",
+     "tag": "INFO",
+     "severity": "elevated",
+     "title": "More than 50 workers feared trapped after West Bengal coal mine explosion",
+     "detail": "BBC reports a race to find survivors after an explosion underground; no casualty count is confirmed.",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "public-safety",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/world"
+      }
+     ],
+     "when": "Mon Dec 14",
+     "where": "West Bengal, India",
+     "lat": 23.68,
+     "lon": 87.12,
+     "area": 2
+    },
+    {
+     "id": "asia-polio",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Gunmen kill two health workers on a polio vaccination round in Pakistan",
+     "detail": "The attack happened in Bajaur district near the Afghan border; police say the attackers fled and no group has claimed it.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "public-safety",
+     "sources": [
+      {
+       "name": "SFGate / AP",
+       "url": "https://www.sfgate.com/news/world/article/gunmen-kill-2-pakistani-polio-workers-during-22579855.php"
+      }
+     ],
+     "when": "Mon Dec 14",
+     "where": "Bajaur, Pakistan",
+     "lat": 34.7,
+     "lon": 71.5,
+     "area": 2
+    }
+   ]
+  },
+  {
+   "level": "world",
+   "summary": "Iran-Kuwait strikes; Yemen hospital hit; Serbia blast; Beirut protests.",
+   "items": [
+    {
+     "id": "w-kuwait",
+     "tag": "WATCH",
+     "severity": "elevated",
+     "title": "Iran says it hit a US communications centre at Kuwait's Ali al Salem air base",
+     "detail": "The Revolutionary Guard claims drone and missile strikes; Kuwait condemned a 'flagrant violation'. Analysts say Tehran is targeting US infrastructure used to bypass its Hormuz restrictions. Damage and casualties are not independently confirmed, and no new tanker incidents have been confirmed since Dec 13.",
+     "trend": "rising",
+     "confidence": "confirmed",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/"
+      },
+      {
+       "name": "SFGate / AP",
+       "url": "https://www.sfgate.com/news/article/iran-claims-drone-attack-on-air-base-in-kuwait-22579784.php"
+      },
+      {
+       "name": "Al Jazeera analysis",
+       "url": "https://www.aljazeera.com/news/"
+      }
+     ],
+     "when": "Mon Dec 14",
+     "where": "Kuwait / Gulf",
+     "lat": 29.35,
+     "lon": 47.52,
+     "area": 5,
+     "action": "Nothing for the household; if fuel prices jump, top off the tank and delay non-essential driving."
+    },
+    {
+     "id": "w-yemen",
+     "tag": "WATCH",
+     "severity": "elevated",
+     "title": "Hospital struck in Taiz as fighting intensifies across Yemen",
+     "detail": "Local officials blame Houthi attacks for civilian casualties, including at an amputee centre at al-Thawra General Hospital. Houthi-Saudi exchanges continue; claims are not independently verified.",
+     "trend": "steady",
+     "confidence": "likely",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/"
+      }
+     ],
+     "when": "Mon Dec 14",
+     "where": "Taiz, Yemen",
+     "lat": 13.58,
+     "lon": 44.02,
+     "area": 4,
+     "action": "Nothing for the household; oil and shipping prices are the likely spillover."
+    },
+    {
+     "id": "w-serbia",
+     "tag": "WATCH",
+     "severity": "elevated",
+     "title": "Serbia blast: 14 dead, over 1,700 injured; small detonations still block the site",
+     "detail": "Investigators cannot reach the Baric explosives plant near Belgrade; authorities say large explosions are no longer a risk and the cause is unknown. European officials separately note a run of fires at defence sites and say Russia is waging a sabotage campaign, but no link to this blast is established.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "public-safety",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/world"
+      },
+      {
+       "name": "SFGate / AP",
+       "url": "https://www.sfgate.com/news/world/article/serbia-grapples-with-aftermath-of-massive-22579792.php"
+      }
+     ],
+     "when": "Sat Dec 12, 3 AM; ongoing",
+     "where": "Baric, Serbia",
+     "lat": 44.65,
+     "lon": 20.3,
+     "area": 2,
+     "action": "Nothing for the household."
+    },
+    {
+     "id": "w-lebanon",
+     "tag": "WATCH",
+     "severity": "watch",
+     "title": "Beirut: judge summons ex-PM Diab over port blast as Hezbollah protests continue",
+     "detail": "Judge Tarek Bitar summoned Hassan Diab and dozens of others, while pro-Hezbollah protesters blocked roads near the central bank in nearly two weeks of rallies over a weapons case.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "political",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/"
+      }
+     ],
+     "when": "Mon Dec 14",
+     "where": "Beirut, Lebanon",
+     "lat": 33.89,
+     "lon": 35.5,
+     "area": 3,
+     "action": "Nothing for the household; avoid central Beirut if you have family there."
+    }
+   ]
+  }
+ ],
+ "sources_used": [
+  {
+   "name": "NWS San Francisco",
+   "url": "https://www.weather.gov/mtr"
+  },
+  {
+   "name": "USGS",
+   "url": "https://earthquake.usgs.gov/"
+  },
+  {
+   "name": "Caltrans QuickMap",
+   "url": "https://quickmap.dot.ca.gov/"
+  },
+  {
+   "name": "FEMA IPAWS archive",
+   "url": "https://www.fema.gov/openfema-data-page/ipaws-archived-alerts-v1"
+  },
+  {
+   "name": "DreamHost status",
+   "url": "https://www.dreamhoststatus.com/"
+  },
+  {
+   "name": "BBC",
+   "url": "https://www.bbc.co.uk/news/world"
+  },
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/"
+  },
+  {
+   "name": "KQED",
+   "url": "https://www.kqed.org/news"
+  },
+  {
+   "name": "NPR",
+   "url": "https://www.npr.org/sections/world/"
+  },
+  {
+   "name": "SFGate / AP",
+   "url": "https://www.sfgate.com/news/world/"
+  },
+  {
+   "name": "Local News Matters",
+   "url": "https://localnewsmatters.org/"
+  }
+ ]
+}
