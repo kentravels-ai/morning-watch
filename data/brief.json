@@ -1,43 +1,42 @@
 {
  "schema": 1,
- "date": "2026-12-15",
- "generated_at": "2026-12-15T04:30:00-08:00",
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T04:40:00-08:00",
  "overall": {
   "level": "strained",
-  "headline": "Nothing needs action today; surf advisory runs to Thursday and Gulf and Yemen strikes continue.",
-  "bluf": "Pacifica is quiet: NWS extended its Beach Hazards Statement for dangerous surf to 6 AM Wednesday, and no outages, IPAWS alerts or Highway 1 problems affect the town. DreamHost is running emergency MySQL maintenance that may briefly break database-backed sites. Abroad, the G20 in Florida ended its first day with Putin attending by video, 50+ miners remain trapped in India, and Houthi missiles were again aimed at Riyadh."
+  "headline": "Nothing needs action today; bigger surf arrives Thursday and the Russia-Ukraine prisoner swap continues.",
+  "bluf": "Pacifica is quiet: no outages, FEMA alerts or Highway 1 problems in town, but NWS has added a High Surf Advisory from Thursday morning to Saturday, with waves near 3.4 m on a coast already damaged by king tides. The G20 in Florida closed with Ukraine talks unresolved while the largest prisoner exchange of the war runs a second day. Houthi missile fire at Riyadh and Australia's Woolworths cyber crisis continue."
  },
  "status": {
   "local": {
    "level": "steady",
-   "note": "Surf advisory to Wed 6 AM; no outages or alerts."
+   "note": "Surf advisory Thu-Sat; no outages or alerts."
   },
   "regional": {
    "level": "steady",
-   "note": "No CA warnings; G20 talks in Florida."
+   "note": "No CA warnings; El Niño flood worries in Marin."
   },
   "world": {
    "level": "serious",
-   "note": "Gulf strikes, Houthi attacks, Serbia and India disasters."
+   "note": "Gulf missile fire, Haiti operation, Ukraine war."
   }
  },
  "changes": [
-  "Update: NWS reissued the Beach Hazards Statement for the Peninsula coast; it now runs until 6 AM Wednesday Dec 16 (NWS).",
-  "New: DreamHost is running MySQL emergency security maintenance; database servers restart one at a time, a few minutes each (DreamHost status).",
-  "New: Putin addressed the G20 by video and Trump said 'it takes two to tango' on ending the Ukraine war; US signed trade deals with Vietnam and India (NPR, BBC).",
-  "New: Russia and Ukraine are preparing the largest prisoner swap of the war, in Belarus (AP).",
-  "Update: 50+ miners remain trapped 36 hours after the West Bengal coal mine blast; poisonous gas slows rescue (Al Jazeera, BBC).",
-  "New: Woolworths, Australia's largest grocer, has empty shelves and halted online shopping after cyberattacks (NPR).",
-  "Update: Saudi Arabia says it intercepted a Houthi missile and three drones aimed at Riyadh (AP).",
-  "Dropped: Meta outage, EU/UK cyber sanctions, SF shooting and Pakistan polio items, with no new reporting."
+  "New: NWS issued a High Surf Advisory for the Peninsula coast, Thu 6 AM to Sat midnight; the Beach Hazards Statement now runs to Thu 6 AM (NWS).",
+  "Resolved: DreamHost's MySQL emergency maintenance was closed as stable at 5:10 AM PST Tuesday (DreamHost status).",
+  "Update: the Russia-Ukraine prisoner swap entered its second day; US envoys Kushner and Witkoff are in Belarus (BBC).",
+  "New: the G20 closed; Trump said Putin wants a deal but Zelensky does not (BBC).",
+  "New: UK attributed a June energy-sector cyberattack to Russia's FSB and sanctioned a unit (ITV, Al Jazeera).",
+  "New: a Border Patrol agent was charged with murder over the Alex Pretti shooting (BBC).",
+  "Dropped for lack of new reporting: Kuwait base strike claim, Serbia blast, Gansu quake, Israel government items, FDA herb recall detail refreshed."
  ],
  "coming_up": [
   {
-   "when": "Through Wed 6 AM",
-   "date": "2026-12-15",
+   "when": "Thu 6 AM – Sat midnight",
+   "date": "2026-12-17",
    "level": "pacifica",
-   "title": "Beach Hazards Statement for the Peninsula coast",
-   "detail": "Stay off rocks, jetties and piers; surf is forecast to build to about 3.5 m on Thursday.",
+   "title": "High Surf Advisory for the Peninsula coast",
+   "detail": "Surf forecast near 3.4 m Thursday and Friday with 16-second swell; stay off rocks, jetties and the damaged pier.",
    "sources": [
     {
      "name": "NWS alerts, Pacifica",
@@ -50,11 +49,11 @@
    ]
   },
   {
-   "when": "Dec 15-19",
-   "date": "2026-12-15",
+   "when": "Dec 16-19",
+   "date": "2026-12-16",
    "level": "pacifica",
    "title": "Hwy 1 one-way traffic and paving south of Pacifica",
-   "detail": "Slide repair near Pescadero through Dec 18 and lane paving near Half Moon Bay through Dec 19; nothing listed inside Pacifica.",
+   "detail": "Slide repair near Pescadero through Dec 18; lane paving near Half Moon Bay through Dec 19. Nothing listed inside Pacifica.",
    "sources": [
     {
      "name": "Caltrans QuickMap",
@@ -67,7 +66,7 @@
    "date": "2026-12-23",
    "level": "pacifica",
    "title": "King tides; NWS expects 8 ft or more above average high tide",
-   "detail": "Peak mornings are Dec 23-25; the Beach Blvd wave barrier is under construction (reported Dec 12).",
+   "detail": "The Beach Blvd wave barrier at Clarendon Road was under construction as of Dec 12; no completion report found.",
    "sources": [
     {
      "name": "Local News Matters",
@@ -93,7 +92,7 @@
    "date": "2027-01-10",
    "level": "usa",
    "title": "US-China trade truce runs out",
-   "detail": "Trump says it will be extended; he and Xi meet at the G20 today.",
+   "detail": "Trump and Xi met at the G20; Trump has said the truce will be extended.",
    "sources": [
     {
      "name": "Al Jazeera",
@@ -106,15 +105,15 @@
   {
    "id": "alerts",
    "status": "watch",
-   "summary": "Beach Hazards Statement to Wed 6 AM; king tides Dec 23-25 ahead; no IPAWS alerts.",
+   "summary": "Beach Hazards to Thu 6 AM, then High Surf Advisory to Sat; no IPAWS alerts.",
    "items": [
     {
      "id": "alerts-surf",
      "tag": "WATCH",
      "severity": "hazard",
-     "title": "Beach Hazards Statement extended: dangerous surf until Wednesday 6 AM",
-     "detail": "NWS San Francisco reissued it at 9:20 PM Monday for the Peninsula coast, including Pacifica. Long-period swell makes rocks, piers and jetties dangerous, and larger surf (about 3.5 m) is forecast Thursday. No flood or evacuation alert is active and no FEMA IPAWS alert covers Pacifica.",
-     "trend": "steady",
+     "title": "High Surf Advisory Thursday to Saturday; Beach Hazards Statement until Thursday 6 AM",
+     "detail": "NWS San Francisco issued both at 9:14 PM Tuesday for the Peninsula coast including Pacifica. Long-period swell makes rocks, piers and jetties dangerous, and the surf forecast peaks near 3.4 m Thursday-Friday. No flood or evacuation alert is active and no FEMA IPAWS alert covers Pacifica.",
+     "trend": "rising",
      "confidence": "confirmed",
      "topic": "environment",
      "sources": [
@@ -131,19 +130,19 @@
        "url": "https://www.fema.gov/openfema-data-page/ipaws-archived-alerts-v1"
       }
      ],
-     "when": "Now – Wed Dec 16, 6 AM",
+     "when": "Now – Sat Dec 19, midnight",
      "where": "Pacifica coast",
      "lat": 37.61,
      "lon": -122.5,
      "area": 2,
-     "action": "Keep children and pets off the beach, rocks and pier area; never turn your back on the ocean. If water reaches streets, check SMC Alert."
+     "action": "Keep children and pets off the beach, rocks and pier area; never turn your back on the ocean. If the surf reaches streets near Beach Blvd, check SMC Alert and move cars inland."
     },
     {
      "id": "alerts-kingtide",
      "tag": "INFO",
      "severity": "hazard",
-     "title": "King tides Dec 23-25; Beach Blvd wave barrier under construction",
-     "detail": "The city began a $750,000 boulder-and-sand barrier at the Clarendon Road gap on Dec 10 to protect West Sharp Park. No newer city update has been found since the Dec 12 reports; the barrier cannot stop extreme conditions.",
+     "title": "King tides Dec 22/23-25; Beach Blvd wave barrier under construction",
+     "detail": "The city began a $750,000 six-foot barrier at the Clarendon Road gap to protect West Sharp Park; Beach Blvd is residents-only during construction. No completion report has been found since Dec 12, and the barrier cannot stop extreme conditions.",
      "trend": "steady",
      "confidence": "confirmed",
      "topic": "environment",
@@ -153,8 +152,8 @@
        "url": "https://localnewsmatters.org/2026/12/12/pacifica-begins-emergency-construction-of-wave-barrier-ahead-of-king-tides/"
       },
       {
-       "name": "KRON4",
-       "url": "https://www.kron4.com/news/bay-area/pacifica-begins-emergency-construction-of-wave-barrier-against-king-tides/"
+       "name": "NBC Bay Area",
+       "url": "https://www.nbcbayarea.com/news/local/pacifica-king-tides-coastal-flooding-barriers-pier-damage/4182932/"
       }
      ],
      "when": "Tides Dec 22/23-25",
@@ -168,16 +167,16 @@
   },
   {
    "id": "utilities",
-   "status": "watch",
-   "summary": "No Pacifica outage or PSPS found; DreamHost MySQL maintenance ongoing.",
+   "status": "clear",
+   "summary": "No Pacifica outage or PSPS found; DreamHost maintenance resolved.",
    "items": [
     {
      "id": "util-dreamhost",
-     "tag": "WATCH",
+     "tag": "INFO",
      "severity": "low",
-     "title": "DreamHost emergency MySQL maintenance under way",
-     "detail": "DreamHost reports a partial disruption to database hosting since 1:45 PM PT Monday; each database server is down only a few minutes while it restarts, last update 10:32 PM PST. Sites using DreamHost MySQL (thetins.com, recipes, game subdomains) may briefly show database connection errors.",
-     "trend": "new",
+     "title": "DreamHost MySQL emergency maintenance resolved",
+     "detail": "DreamHost marked the incident resolved at 5:10 AM PST Tuesday, saying all systems were verified stable. Database-backed sites (thetins.com, recipes, game subdomains) should be back to normal.",
+     "trend": "easing",
      "confidence": "confirmed",
      "topic": "infrastructure",
      "sources": [
@@ -186,12 +185,11 @@
        "url": "https://www.dreamhoststatus.com/"
       }
      ],
-     "when": "Started Mon Dec 14, 1:45 PM PT; ongoing",
+     "when": "Dec 14 1:45 PM – Dec 15 5:10 AM PST",
      "where": "DreamHost shared hosting",
      "lat": 37.77,
      "lon": -122.42,
-     "area": 1,
-     "action": "If a site shows connection errors for more than a few minutes, contact DreamHost support."
+     "area": 1
     }
    ]
   },
@@ -204,8 +202,8 @@
      "id": "roads-hwy1",
      "tag": "INFO",
      "severity": "low",
-     "title": "Hwy 1 clear locally; one-way slide repair near Pescadero through Friday",
-     "detail": "Caltrans lists no lane work inside Pacifica or at the Tom Lantos tunnels. One-way traffic near Pescadero runs through Dec 18 and Half Moon Bay paving through Dec 19, so allow extra time if you head south.",
+     "title": "Hwy 1 clear locally; work near Pescadero and Half Moon Bay this week",
+     "detail": "Caltrans lists no lane work inside Pacifica or at the Tom Lantos tunnels. One-way traffic near Pescadero runs through Dec 18 and paving near Half Moon Bay through Dec 19, so allow extra time if you head south.",
      "trend": "steady",
      "confidence": "confirmed",
      "topic": "infrastructure",
@@ -215,7 +213,7 @@
        "url": "https://quickmap.dot.ca.gov/"
       }
      ],
-     "when": "Dec 15-19",
+     "when": "Dec 16-19",
      "where": "Hwy 1, Pescadero to Half Moon Bay",
      "lat": 37.4,
      "lon": -122.4,
@@ -226,28 +224,28 @@
   {
    "id": "health",
    "status": "clear",
-   "summary": "Air quality moderate (AQI 59), peaking near 69 Wednesday morning.",
+   "summary": "No local health advisories found; air-quality feed was down today.",
    "items": [
     {
-     "id": "health-air",
+     "id": "health-mushroom",
      "tag": "INFO",
      "severity": "hazard",
-     "title": "Air quality moderate, peaking near 69 early Wednesday",
-     "detail": "US AQI is 59 now (PM2.5 12). Only unusually sensitive people need to limit long outdoor exertion; skies are mostly sunny and dry through Thursday.",
-     "trend": "steady",
-     "confidence": "confirmed",
+     "title": "Wet El Niño season may bring death cap mushrooms",
+     "detail": "KQED reports experts warn that heavy rain can prompt a surge of deadly death cap mushrooms; their advice is 'when in doubt, throw it out.' Do not eat wild mushrooms, and keep dogs away from them.",
+     "trend": "new",
+     "confidence": "likely",
      "topic": "health",
      "sources": [
       {
-       "name": "Open-Meteo air quality",
-       "url": "https://open-meteo.com/en/docs/air-quality-api"
+       "name": "KQED",
+       "url": "https://www.kqed.org/news/"
       }
      ],
-     "when": "Today – Wed",
-     "where": "Pacifica",
-     "lat": 37.61,
-     "lon": -122.49,
-     "area": 2
+     "when": "Winter season",
+     "where": "Bay Area",
+     "lat": 37.7,
+     "lon": -122.3,
+     "area": 3
     }
    ]
   },
@@ -262,7 +260,7 @@
      "severity": "low",
      "title": "FDA recall: Rize of Hope chocolate bars (undeclared milk)",
      "detail": "The Calabasas, California company is recalling three chocolate bar flavors; the FDA posted the notice Dec 14. Anyone with a milk allergy should check lot numbers before eating them.",
-     "trend": "new",
+     "trend": "steady",
      "confidence": "confirmed",
      "topic": "health",
      "sources": [
@@ -282,7 +280,7 @@
      "tag": "INFO",
      "severity": "low",
      "title": "FDA recall still in effect: San Francisco Herb Co. Yellow Dock Root (Salmonella)",
-     "detail": "The FDA notice posted Dec 11 covers 226 one-pound packages; no newer update has been published. Check any bulk herbs bought from this company.",
+     "detail": "The notice posted Dec 11 covers 226 one-pound packages. Check any bulk herbs bought from this company. No newer update found.",
      "trend": "steady",
      "confidence": "confirmed",
      "topic": "health",
@@ -303,8 +301,8 @@
  ],
  "readiness": {
   "default": {
-   "task": "Pack or refresh your go-bag and pick a route away from the shoreline.",
-   "why": "King tides on Dec 23-25 could flood Beach Blvd again, and the checklist takes ten minutes now."
+   "task": "Check the car's fuel level and plan a route inland from the shoreline.",
+   "why": "Surf builds Thursday and king tides follow Dec 22-25, so flooded streets near Beach Blvd are possible."
   },
   "3d": {
    "task": "Confirm three days of drinking water, about 1 gallon per person per day.",
@@ -323,39 +321,35 @@
   },
   {
    "level": "california",
-   "summary": "Quiet weather; state Supreme Court blocks some death-penalty commutations.",
+   "summary": "No state warnings; flood worry in Marin, SF shooting protests.",
    "items": [
     {
-     "id": "ca-commute",
+     "id": "ca-marin",
      "tag": "INFO",
-     "severity": "low",
-     "title": "California Supreme Court hands Newsom a setback on death-penalty commutations",
-     "detail": "CalMatters and KQED report the court halted part of the governor's commutations, which now face further review. No immediate effect on residents.",
+     "severity": "hazard",
+     "title": "El Niño flood fears in San Rafael's Canal neighborhood",
+     "detail": "CalMatters reports residents of a working-class Marin County neighborhood face flood risk this historic El Niño season with little chance of disaster aid. No active flood warning for the Bay Area was in today's NWS feed.",
      "trend": "new",
      "confidence": "confirmed",
-     "topic": "political",
+     "topic": "environment",
      "sources": [
       {
        "name": "CalMatters",
        "url": "https://calmatters.org/"
-      },
-      {
-       "name": "KQED",
-       "url": "https://www.kqed.org/news/"
       }
      ],
-     "when": "Mon Dec 14",
-     "where": "Sacramento",
-     "lat": 38.58,
-     "lon": -121.49,
-     "area": 3
+     "when": "Reported Dec 15",
+     "where": "San Rafael, CA",
+     "lat": 37.97,
+     "lon": -122.51,
+     "area": 2
     },
     {
      "id": "ca-sfshoot",
      "tag": "INFO",
      "severity": "low",
-     "title": "SF educators demand answers in fatal shooting of Lowell teacher",
-     "detail": "KQED reports teachers want details on the Dec 11 shooting by an off-duty federal officer; police have called it a road-rage incident and the investigation is open.",
+     "title": "SF educators demand independent probe of Lowell teacher's shooting",
+     "detail": "KQED reports a teachers union and officials rallied for the state attorney general to take over the investigation of the Dec 11 shooting of Olivia Kim Quinn.",
      "trend": "steady",
      "confidence": "confirmed",
      "topic": "public-safety",
@@ -365,54 +359,96 @@
        "url": "https://www.kqed.org/news/"
       }
      ],
-     "when": "Reported Dec 14-15",
+     "when": "Reported Dec 16",
      "where": "San Francisco",
      "lat": 37.77,
      "lon": -122.42,
      "area": 1
+    },
+    {
+     "id": "ca-deathrow",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "California Supreme Court weighs Newsom's death-row commutations",
+     "detail": "CalMatters reports justices seemed troubled by the governor's move to empty death row. No immediate effect on residents.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "political",
+     "sources": [
+      {
+       "name": "CalMatters",
+       "url": "https://calmatters.org/"
+      }
+     ],
+     "when": "Dec 14-15",
+     "where": "Sacramento",
+     "lat": 38.58,
+     "lon": -121.49,
+     "area": 3
     }
    ]
   },
   {
    "level": "usa",
-   "summary": "G20 in Florida: Putin by video, trade deals signed, Trump-Xi meeting.",
+   "summary": "G20 ends with Ukraine divisions; markets slightly stressed.",
    "items": [
     {
      "id": "us-g20",
      "tag": "INFO",
      "severity": "low",
-     "title": "G20 at Doral: Putin addresses by video; US signs trade deals with Vietnam and India",
-     "detail": "Trump said 'it takes two to tango' on ending the Ukraine war after European leaders criticised Putin's address. Trump and Xi meet later today; the US-China trade truce expires Jan 10.",
+     "title": "G20 closes: Trump says Putin wants a deal, Zelensky does not",
+     "detail": "BBC reports Ukraine dominated the Miami-area summit, with little progress on AI regulation and visible rifts between Trump and allies. Trump and Xi also met; the trade truce expires Jan 10.",
      "trend": "new",
      "confidence": "confirmed",
      "topic": "political",
      "sources": [
       {
        "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o"
+       "url": "https://www.bbc.co.uk/news/world"
       },
       {
-       "name": "NPR",
-       "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer"
+       "name": "SFGate / AP",
+       "url": "https://www.sfgate.com/news/world/"
       }
      ],
-     "when": "Mon–Tue Dec 14-15",
+     "when": "Dec 15-16",
      "where": "Doral, Florida",
      "lat": 25.81,
      "lon": -80.33,
      "area": 3
     },
     {
+     "id": "us-pretti",
+     "tag": "INFO",
+     "severity": "watch",
+     "title": "Border Patrol agent charged with murder in Alex Pretti killing",
+     "detail": "BBC reports agent Jesus Ochoa faces two murder counts over the shooting of Pretti, a US citizen. Immigration enforcement remains a source of local tension; KQED separately reports the SF ICE chief testifies in federal court over arrests.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "public-safety",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/world"
+      },
+      {
+       "name": "KQED",
+       "url": "https://www.kqed.org/news/"
+      }
+     ],
+     "when": "Reported Dec 16",
+     "where": "United States",
+     "lat": 40.0,
+     "lon": -95.0,
+     "area": 4
+    },
+    {
      "id": "us-markets",
      "tag": "INFO",
      "severity": "low",
-     "title": "Stocks slip; no stress signals",
-     "detail": "The S&P 500 fell 1.15% and is down 3.3% over five days; the VIX is 24, just under the 25 stress line. Oil fell about 9% in five days, which eases fuel-price risk.",
-     "trend": "new",
+     "title": "Stocks fall; VIX just under the stress line",
+     "detail": "The S&P 500 fell 1.15% and is down 3.3% over five days; the VIX is 24.6 against the 25 stress line, and the dollar index is up 1.5% in five days. Oil is down about 6-8% in five days, which eases fuel-price risk.",
+     "trend": "steady",
      "confidence": "confirmed",
      "topic": "economy",
      "sources": [
@@ -431,103 +467,86 @@
   },
   {
    "level": "west",
-   "summary": "Largest Russia-Ukraine prisoner swap prepared; Israel's new government.",
+   "summary": "Largest prisoner swap continues; UK blames Russia for energy hack.",
    "items": [
     {
      "id": "west-swap",
-     "tag": "INFO",
-     "severity": "low",
-     "title": "Largest prisoner swap of the Russia-Ukraine war expected in Belarus",
-     "detail": "AP reports Ukrainian prisoners have been flown to Belarus and a Russian delegation has arrived; the exchange is expected to be the biggest of the nearly five-year war. Peace efforts remain stalled.",
-     "trend": "new",
+     "tag": "WATCH",
+     "severity": "watch",
+     "title": "Largest Russia-Ukraine prisoner swap in second day; US envoys attend",
+     "detail": "The exchange of more than 3,000 prisoners over two days began Tuesday with 500 from each side, and Kushner and Witkoff are in Belarus. Russia struck Ukraine with deadly attacks as it proceeded, and peace talks remain stalled.",
+     "trend": "rising",
      "confidence": "confirmed",
      "topic": "conflict",
      "sources": [
       {
-       "name": "SFGate / AP",
-       "url": "https://www.sfgate.com/news/article/russian-delegation-arrives-in-belarus-for-pow-22581680.php"
-      }
-     ],
-     "when": "Expected Dec 15",
-     "where": "Belarus-Ukraine border",
-     "lat": 52.1,
-     "lon": 23.7,
-     "area": 4
-    },
-    {
-     "id": "west-israel",
-     "tag": "INFO",
-     "severity": "low",
-     "title": "Eisenkot government takes office; EU's top diplomat visits Israel",
-     "detail": "The new government has opened a state inquiry into the Oct 7 attack, and the EU foreign-policy chief said it can help reset relations. Netanyahu is mobilising supporters against it.",
-     "trend": "steady",
-     "confidence": "confirmed",
-     "topic": "political",
-     "sources": [
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/world"
+      },
       {
-       "name": "SFGate / AP",
-       "url": "https://www.sfgate.com/news/world/"
+       "name": "NPR",
+       "url": "https://www.npr.org/sections/world/"
       },
       {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/15/netanyahu-mobilises-supporters-against-israels-new-eisenkot-government"
+       "url": "https://www.aljazeera.com/news/"
       }
      ],
-     "when": "Mon–Tue Dec 14-15",
-     "where": "Jerusalem, Israel",
-     "lat": 31.77,
-     "lon": 35.21,
-     "area": 3
+     "when": "Dec 15-16",
+     "where": "Belarus-Ukraine border",
+     "lat": 52.1,
+     "lon": 23.7,
+     "area": 4,
+     "action": "Nothing for the household."
     },
     {
-     "id": "west-serbia",
-     "tag": "WATCH",
-     "severity": "elevated",
-     "title": "Serbia blast: 14 dead; EU Commission president to visit",
-     "detail": "Serbia's toll from the Baric explosives-plant blast stands at 14 dead and over 1,700 injured; the cause is unknown and prosecutors are investigating. Ursula von der Leyen is to visit.",
-     "trend": "steady",
+     "id": "west-uk-cyber",
+     "tag": "INFO",
+     "severity": "watch",
+     "title": "UK blames Russia's FSB for June cyberattack on energy sector",
+     "detail": "Prime Minister Burnham said the UK is 'almost certain' the FSB was responsible and sanctioned its Centre 16 unit, with Poland. Officials say the impact was limited and supply was not threatened.",
+     "trend": "new",
      "confidence": "confirmed",
-     "topic": "public-safety",
+     "topic": "cyber",
      "sources": [
       {
-       "name": "SFGate / AP",
-       "url": "https://www.sfgate.com/news/world/"
+       "name": "ITV News",
+       "url": "https://www.itv.com/news/2026-12-14/british-leader-andy-burnham-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june"
       },
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/world"
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/"
       }
      ],
-     "when": "Sat Dec 12; ongoing",
-     "where": "Baric, Serbia",
-     "lat": 44.65,
-     "lon": 20.3,
-     "area": 2,
-     "action": "Nothing for the household."
+     "when": "Announced Dec 14",
+     "where": "United Kingdom",
+     "lat": 51.5,
+     "lon": -0.12,
+     "area": 4
     }
    ]
   },
   {
    "level": "asia",
-   "summary": "50+ miners trapped in India; China quake survivors face cold; Trump-Xi meet.",
+   "summary": "India mine rescue ongoing; yen near 40-year low.",
    "items": [
     {
      "id": "asia-mine",
      "tag": "WATCH",
      "severity": "critical",
-     "title": "50+ miners still trapped 36 hours after West Bengal coal mine blast",
-     "detail": "A methane explosion at the Eastern Coalfields mine near Asansol on Sunday trapped over 50 workers; poisonous gas, debris and depth are slowing rescue and no rescue outcome has been confirmed.",
-     "trend": "rising",
+     "title": "About 50 miners still trapped after Asansol coal mine blast",
+     "detail": "Reports through Dec 15 say toxic gas and debris are slowing rescue at the Chinakuri colliery; two deaths are confirmed, and two employees of the operator were arrested. No rescue outcome has been confirmed in reports found today.",
+     "trend": "steady",
      "confidence": "confirmed",
      "topic": "public-safety",
      "sources": [
       {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast"
+       "name": "NPR",
+       "url": "https://www.npr.org/sections/world/"
       },
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o"
+       "name": "Khaleej Times",
+       "url": "https://www.khaleejtimes.com/asia/india-coal-mine-blast-rescuers-struggling-to-reach-58-trapped-workers"
       }
      ],
      "when": "Since Sun Dec 13",
@@ -538,117 +557,66 @@
      "action": "Nothing for the household."
     },
     {
-     "id": "asia-gansu",
+     "id": "asia-yen",
      "tag": "INFO",
-     "severity": "hazard",
-     "title": "Gansu quake: thousands displaced in extreme cold",
-     "detail": "Al Jazeera reports thousands are homeless in freezing weather; NPR said rescuers had largely completed their search after at least 62 deaths. No newer toll has been found.",
-     "trend": "easing",
-     "confidence": "confirmed",
-     "topic": "public-safety",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/gallery/2026/12/15/photos-deadly-quake-in-china-leaves-thousands-homeless-in-freezing-cold"
-      },
-      {
-       "name": "NPR",
-       "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
-      }
-     ],
-     "when": "Mon Dec 14",
-     "where": "Gansu, China",
-     "lat": 35.7,
-     "lon": 103.2,
-     "area": 3
-    },
-    {
-     "id": "asia-trumpxi",
-     "tag": "INFO",
-     "severity": "low",
-     "title": "Trump and Xi meet for the fourth time this year",
-     "detail": "Analysts say regular meetings keep the trade war at bay but the underlying disputes are not solved; Trump says the truce expiring Jan 10 will be extended.",
+     "severity": "watch",
+     "title": "Yen slides below 162 per dollar, near the level that drew intervention",
+     "detail": "Al Jazeera reports the currency is close to its 40-year low that triggered a joint US-Japanese response. India and the US also announced a $500bn trade deal with details unclear.",
      "trend": "new",
-     "confidence": "likely",
-     "topic": "political",
+     "confidence": "confirmed",
+     "topic": "economy",
      "sources": [
       {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer"
+       "url": "https://www.aljazeera.com/news/"
       },
       {
        "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o"
+       "url": "https://www.bbc.co.uk/news/world"
       }
      ],
-     "when": "Tue Dec 15",
-     "where": "Doral, Florida",
-     "lat": 25.81,
-     "lon": -80.33,
-     "area": 4
+     "when": "Dec 16",
+     "where": "Japan",
+     "lat": 35.68,
+     "lon": 139.69,
+     "area": 3
     }
    ]
   },
   {
    "level": "world",
-   "summary": "Gulf and Yemen strikes continue; Woolworths cyberattack hits Australian food supply.",
+   "summary": "Houthi fire at Riyadh, Haiti offensive, Woolworths cyber crisis.",
    "items": [
-    {
-     "id": "w-kuwait",
-     "tag": "WATCH",
-     "severity": "elevated",
-     "title": "Iran claimed strike on Kuwait's Ali al Salem base; no new strikes reported since Dec 14",
-     "detail": "The Revolutionary Guard claimed drone and missile strikes on a US-used air base; Kuwait condemned it and damage is unconfirmed. No new tanker incidents or further strikes found in today's reporting.",
-     "trend": "steady",
-     "confidence": "confirmed",
-     "topic": "conflict",
-     "sources": [
-      {
-       "name": "SFGate / AP",
-       "url": "https://www.sfgate.com/news/article/iran-claims-drone-attack-on-air-base-in-kuwait-22579784.php"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/"
-      }
-     ],
-     "when": "Mon Dec 14",
-     "where": "Kuwait / Gulf",
-     "lat": 29.35,
-     "lon": 47.52,
-     "area": 5,
-     "action": "Nothing for the household; if fuel prices jump, top off the tank."
-    },
     {
      "id": "w-houthi",
      "tag": "WATCH",
      "severity": "elevated",
-     "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh",
-     "detail": "Saudi Arabia says it destroyed a missile and three drones on Tuesday, hours after residents reported explosions in Riyadh on Monday; the Houthis say an airstrike killed four people in Yemen. Claims are not independently verified.",
-     "trend": "rising",
+     "title": "Saudi Arabia intercepts Houthi cruise missile fired at Riyadh",
+     "detail": "Saudi Arabia says it intercepted another missile on Wednesday after Tuesday's missile and drone attempt. Claims are not independently verified; oil and shipping prices are the likely spillover.",
+     "trend": "steady",
      "confidence": "likely",
      "topic": "conflict",
      "sources": [
       {
        "name": "SFGate / AP",
-       "url": "https://www.sfgate.com/news/article/saudi-arabia-intercepts-a-houthi-missile-headed-22581670.php"
+       "url": "https://www.sfgate.com/news/world/"
       }
      ],
-     "when": "Mon–Tue Dec 14-15",
+     "when": "Dec 14-16",
      "where": "Riyadh, Saudi Arabia / Yemen",
      "lat": 24.71,
      "lon": 46.68,
      "area": 4,
-     "action": "Nothing for the household; oil and shipping prices are the likely spillover."
+     "action": "Nothing for the household; if fuel prices jump, top off the tank."
     },
     {
      "id": "w-woolworths",
      "tag": "WATCH",
      "severity": "elevated",
-     "title": "Cyberattack empties shelves and halts online shopping at Australia's Woolworths",
-     "detail": "NPR reports cyberattacks exposed customer data and disrupted food distribution; Woolworths has no restoration timeline and has asked suppliers to cut deliveries. Stores remain open with gaps in fresh goods.",
-     "trend": "new",
-     "confidence": "confirmed",
+     "title": "Woolworths cyber crisis: online shopping still closed, supplier deliveries cut",
+     "detail": "The company told the ASX on Dec 14 that a customer database of 14 million was breached, and reports put lost sales near A$180 million with no restart date. Stores are trading with fresh-food gaps, mainly in regional areas.",
+     "trend": "steady",
+     "confidence": "likely",
      "topic": "cyber",
      "sources": [
       {
@@ -656,8 +624,8 @@
        "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store"
       },
       {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount"
+       "name": "SBS News",
+       "url": "https://www.sbs.com.au/news/article/woolworths-warns-grocery-shortages-cyber-attack-disrupts-services/3hmma05a1"
       }
      ],
      "when": "Since about Dec 9; ongoing",
@@ -665,7 +633,54 @@
      "lat": -33.87,
      "lon": 151.21,
      "area": 4,
-     "action": "Nothing for the household; use unique passwords if you have a Woolworths account abroad."
+     "action": "Nothing for the household; use unique passwords on any Woolworths account."
+    },
+    {
+     "id": "w-haiti",
+     "tag": "WATCH",
+     "severity": "elevated",
+     "title": "Haiti: nearly 300 reported killed in Carrefour operation against gangs",
+     "detail": "The Guardian reports the UN rights chief says the toll raises questions about conduct of an operation by Haitian police and Salvadoran forces; thousands were evacuated and relief is described as insufficient. State Dept lists Haiti at Level 4, Do Not Travel.",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs"
+      }
+     ],
+     "when": "Since Dec 2; ongoing",
+     "where": "Carrefour, Haiti",
+     "lat": 18.54,
+     "lon": -72.4,
+     "area": 3,
+     "action": "Nothing for the household."
+    },
+    {
+     "id": "w-venezuela",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Venezuela announces pardon for about 1,200 political prisoners",
+     "detail": "Interim leader Delcy Rodríguez announced the pardon and Marco Rubio welcomed the releases, per the Guardian.",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "political",
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world"
+      }
+     ],
+     "when": "Dec 15",
+     "where": "Venezuela",
+     "lat": 10.49,
+     "lon": -66.9,
+     "area": 3
     }
    ]
   }
@@ -710,10 +725,6 @@
   {
    "name": "SFGate / AP",
    "url": "https://www.sfgate.com/news/world/"
-  },
-  {
-   "name": "Local News Matters",
-   "url": "https://localnewsmatters.org/"
   },
   {
    "name": "FDA recalls",
