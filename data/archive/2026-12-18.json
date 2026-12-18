@@ -1,0 +1,812 @@
+{
+ "schema": 1,
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T05:20:00-08:00",
+ "overall": {
+  "level": "serious",
+  "headline": "Coastal flood advisory starts Sunday for Pacifica; Iran's tanker strikes hit a wartime record.",
+  "bluf": "At home, NWS has issued a Coastal Flood Advisory for the Peninsula coast from 4 AM Sunday to Dec 26 3 PM, on top of high surf through Saturday and rain Sunday, on a coast already damaged by November's king tides. Nothing else local needs action: no FEMA alerts, outages or Highway 1 problems in town. Abroad, Iran struck at least eight oil tankers in a day, the most since the war began, while Congress overrode Trump's veto on the Epstein files."
+ },
+ "status": {
+  "local": {
+   "level": "strained",
+   "note": "Coastal flood advisory Sun-Dec 26; high surf now."
+  },
+  "regional": {
+   "level": "steady",
+   "note": "Sierra winter storm watches Sunday; nothing else."
+  },
+  "world": {
+   "level": "serious",
+   "note": "Record tanker strikes near Hormuz; Ukraine, Gaza."
+  }
+ },
+ "changes": [
+  "New: NWS issued a Coastal Flood Advisory for the Peninsula coast, Sun Dec 20 4 AM to Dec 26 3 PM (NWS).",
+  "Update: High Surf Advisory now runs to Dec 20 midnight; surf forecast near 4.6 m Sunday with rain (NWS, Open-Meteo).",
+  "New: Iran struck at least eight tankers in one day, a wartime record; tanker Lilac sank off Djibouti with seven missing (Al Jazeera).",
+  "Update: India coal-mine death toll rose to 42 and rescue was halted after ventilation damage (SFGate/AP).",
+  "New: Congress overrode Trump's Epstein files veto (BBC, SFGate/AP).",
+  "New: Ukraine hit the Kerch Bridge again (BBC, Al Jazeera). S&P 500 closed up about 3.2% Thursday; cause not confirmed.",
+  "Resolved: DreamHost web panel incident (Thu) and network maintenance (Thu evening) are complete.",
+  "Dropped for lack of new reporting: Cuba pardons, Nigeria blackout, ICC Venezuela warrants, Woolworths, Canada-Iran, SF ICE and teacher stories, one herb recall."
+ ],
+ "coming_up": [
+  {
+   "when": "Now – Sun midnight (Dec 20)",
+   "date": "2026-12-18",
+   "level": "pacifica",
+   "title": "High Surf Advisory, Peninsula coast",
+   "detail": "Waves about 3.5 m today and 3.7 m Saturday; stay off rocks, jetties and the damaged pier.",
+   "sources": [
+    {
+     "name": "NWS alerts, Pacifica",
+     "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+    },
+    {
+     "name": "NWS San Francisco",
+     "url": "https://www.weather.gov/mtr"
+    }
+   ]
+  },
+  {
+   "when": "Sun Dec 20",
+   "date": "2026-12-20",
+   "level": "pacifica",
+   "title": "Rain returns; surf peaks near 4.6 m",
+   "detail": "NWS gives 100% chance of rain, a tenth to a quarter inch.",
+   "sources": [
+    {
+     "name": "NWS San Francisco",
+     "url": "https://www.weather.gov/mtr"
+    }
+   ]
+  },
+  {
+   "when": "Sun 4 AM – Dec 26 3 PM",
+   "date": "2026-12-20",
+   "level": "pacifica",
+   "title": "Coastal Flood Advisory (king tides)",
+   "detail": "Some roads may close near the shore; the city's Beach Blvd wave barrier was still under construction as of Dec 12.",
+   "sources": [
+    {
+     "name": "NWS alerts, Pacifica",
+     "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+    },
+    {
+     "name": "Local News Matters",
+     "url": "https://localnewsmatters.org/2026/12/12/pacifica-begins-emergency-construction-of-wave-barrier-ahead-of-king-tides/"
+    }
+   ]
+  },
+  {
+   "when": "Dec 20-22",
+   "date": "2026-12-20",
+   "level": "california",
+   "title": "Winter Storm Watches and High Wind Warnings in the Sierra and eastern California",
+   "detail": "Mountain travel will be difficult; no Bay Area warnings.",
+   "sources": [
+    {
+     "name": "NWS alerts, California",
+     "url": "https://alerts.weather.gov/"
+    }
+   ]
+  },
+  {
+   "when": "Dec 21-22",
+   "date": "2026-12-21",
+   "level": "pacifica",
+   "title": "Hwy 1 one-way traffic near Pescadero",
+   "detail": "Slide repair; nothing listed inside Pacifica.",
+   "sources": [
+    {
+     "name": "Caltrans QuickMap",
+     "url": "https://quickmap.dot.ca.gov/"
+    }
+   ]
+  },
+  {
+   "when": "Jan 1, 2027",
+   "date": "2027-01-01",
+   "level": "world",
+   "title": "Iran's announced Hormuz ban on ships calling at Israeli ports",
+   "detail": "Announced Dec 11 for up to 24 months.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
+    }
+   ]
+  }
+ ],
+ "home_front": [
+  {
+   "id": "alerts",
+   "status": "action",
+   "summary": "Coastal Flood Advisory Sun to Dec 26; high surf now; no IPAWS alerts.",
+   "items": [
+    {
+     "id": "alerts-coastalflood",
+     "tag": "ACTION",
+     "severity": "hazard",
+     "title": "Coastal Flood Advisory for Pacifica coast, Sunday through Dec 26",
+     "detail": "NWS San Francisco issued the advisory Thursday evening for the San Francisco Peninsula Coast, effective 4 AM Sunday to 3 PM Dec 26, with king tides. Some roads near the shore may close. No FEMA IPAWS alert covers Pacifica.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "NWS alerts, Pacifica",
+       "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+      },
+      {
+       "name": "NWS San Francisco",
+       "url": "https://www.weather.gov/mtr"
+      },
+      {
+       "name": "FEMA IPAWS archive",
+       "url": "https://www.fema.gov/openfema-data-page/ipaws-archived-alerts-v1"
+      }
+     ],
+     "when": "Sun Dec 20 4 AM – Sat Dec 26 3 PM",
+     "where": "West Sharp Park / Beach Blvd, Pacifica coast",
+     "lat": 37.6,
+     "lon": -122.5,
+     "area": 2,
+     "action": "Before Sunday: move cars and valuables away from Beach Blvd and low shoreline streets, pick a route inland, and charge phones. Do not drive through water; check SMC Alert for closures."
+    },
+    {
+     "id": "alerts-surf",
+     "tag": "WATCH",
+     "severity": "hazard",
+     "title": "High Surf Advisory through Saturday night",
+     "detail": "NWS extended the advisory to Dec 20 at midnight. Surf forecast is about 3.5 m today, 3.7 m Saturday and 4.6 m Sunday; swimmers should stay out of the water.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "NWS alerts, Pacifica",
+       "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+      },
+      {
+       "name": "Open-Meteo marine",
+       "url": "https://open-meteo.com/en/docs/marine-weather-api"
+      }
+     ],
+     "when": "Now – Sun Dec 20 midnight",
+     "where": "Pacifica coast",
+     "lat": 37.61,
+     "lon": -122.5,
+     "area": 2,
+     "action": "If surf reaches streets near Beach Blvd, check SMC Alert and move cars inland."
+    }
+   ]
+  },
+  {
+   "id": "utilities",
+   "status": "clear",
+   "summary": "No Pacifica outage or PSPS found; DreamHost issues resolved.",
+   "items": [
+    {
+     "id": "util-dreamhost",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "DreamHost web panel incident and network maintenance both resolved",
+     "detail": "DreamHost resolved a web panel disruption at 6:01 AM PST Thursday, and a scheduled network maintenance ran 7:02-7:39 PM PST Thursday and completed. DreamHost asks for no customer action.",
+     "trend": "easing",
+     "confidence": "confirmed",
+     "topic": "infrastructure",
+     "sources": [
+      {
+       "name": "DreamHost status",
+       "url": "https://www.dreamhoststatus.com/"
+      }
+     ],
+     "when": "Thu Dec 17",
+     "where": "DreamHost",
+     "lat": 37.77,
+     "lon": -122.42,
+     "area": 1
+    }
+   ]
+  },
+  {
+   "id": "roads",
+   "status": "clear",
+   "summary": "Hwy 1 clear in Pacifica; lane work near Pescadero and Half Moon Bay.",
+   "items": [
+    {
+     "id": "roads-hwy1",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Hwy 1 clear locally; work near Pescadero and Half Moon Bay",
+     "detail": "Caltrans lists no work inside Pacifica. One-way traffic near Pescadero today and again Dec 21-22; paving near Half Moon Bay through tomorrow. A web search found no Hwy 1 incident today.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "infrastructure",
+     "sources": [
+      {
+       "name": "Caltrans QuickMap",
+       "url": "https://quickmap.dot.ca.gov/"
+      }
+     ],
+     "when": "Dec 18-22",
+     "where": "Hwy 1, Pescadero to Half Moon Bay",
+     "lat": 37.4,
+     "lon": -122.4,
+     "area": 2
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "status": "clear",
+   "summary": "Air quality moderate (AQI 60), peaking near 74 Saturday night.",
+   "items": [
+    {
+     "id": "health-air",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Air quality moderate, AQI 60",
+     "detail": "Open-Meteo shows AQI 60 at 4 AM (PM2.5 10.6), rising to about 74 Saturday evening. Unusually sensitive people may want to limit long outdoor exertion.",
+     "trend": "rising",
+     "confidence": "likely",
+     "topic": "health",
+     "sources": [
+      {
+       "name": "Open-Meteo air quality",
+       "url": "https://open-meteo.com/en/docs/air-quality-api"
+      }
+     ],
+     "when": "Today – Sat",
+     "where": "Pacifica",
+     "lat": 37.61,
+     "lon": -122.49,
+     "area": 2
+    }
+   ]
+  },
+  {
+   "id": "supplies",
+   "status": "clear",
+   "summary": "No local disruptions; two FDA recalls with California ties.",
+   "items": [
+    {
+     "id": "supply-amys",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "FDA recall: Amy's Kitchen Gluten Free Breakfast Tofu Scramble Wrap (undeclared milk)",
+     "detail": "The Petaluma company is recalling 341 cases, lot 30I1626J. Anyone with a milk allergy should not eat them.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "health",
+     "sources": [
+      {
+       "name": "FDA recalls",
+       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk"
+      }
+     ],
+     "when": "Posted Dec 15",
+     "where": "Petaluma, California",
+     "lat": 38.23,
+     "lon": -122.64,
+     "area": 2
+    },
+    {
+     "id": "supply-chocolate",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "FDA recall: Rize of Hope chocolate bars (undeclared milk, wheat, soy)",
+     "detail": "The Calabasas company's notice, updated Dec 16, covers three flavors. Check lot numbers if anyone has these allergies. No newer update.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "health",
+     "sources": [
+      {
+       "name": "FDA recalls",
+       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy"
+      }
+     ],
+     "when": "Updated Dec 16",
+     "where": "California",
+     "lat": 34.15,
+     "lon": -118.65,
+     "area": 3
+    }
+   ]
+  }
+ ],
+ "readiness": {
+  "default": {
+   "task": "Move the car off low shoreline streets and fill the tank before Sunday.",
+   "why": "A coastal flood advisory runs Sunday to Dec 26 and gas stations lose power in floods."
+  },
+  "3d": {
+   "task": "Confirm three days of drinking water, about 1 gallon per person per day.",
+   "why": "Flooding or a quake can interrupt water service."
+  },
+  "3w": {
+   "task": "Keep the car above half a tank.",
+   "why": "Tanker attacks near Hormuz keep fuel prices exposed and floods can close stations."
+  }
+ },
+ "ladder": [
+  {
+   "level": "pacifica",
+   "summary": "Quiet beyond surf and king-tide preparations.",
+   "items": []
+  },
+  {
+   "level": "california",
+   "summary": "Sierra storm watches Sunday; new engineered-stone ban.",
+   "items": [
+    {
+     "id": "ca-wind",
+     "tag": "WATCH",
+     "severity": "hazard",
+     "title": "Winter Storm Watches and High Wind Warnings for the Sierra and eastern California, Dec 20-22",
+     "detail": "NWS offices in Hanford, Reno and Medford issued watches and warnings from Sunday for the southern Sierra, Lake Tahoe, Mono County and Siskiyou. Mountain travel will be hazardous.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "NWS alerts, California",
+       "url": "https://alerts.weather.gov/"
+      }
+     ],
+     "when": "Dec 20-22",
+     "where": "Sierra Nevada / Siskiyou",
+     "lat": 38.5,
+     "lon": -119.8,
+     "area": 3,
+     "action": "If you plan to cross the Sierra this weekend, check Caltrans and carry chains or delay."
+    },
+    {
+     "id": "ca-stone",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "California regulators approve nation's first engineered-stone ban",
+     "detail": "KQED reports the decision comes as hundreds of stoneworkers have contracted silicosis. No effect on household decisions.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "health",
+     "sources": [
+      {
+       "name": "KQED",
+       "url": "https://www.kqed.org/news"
+      }
+     ],
+     "when": "Dec 17-18",
+     "where": "California",
+     "lat": 38.58,
+     "lon": -121.49,
+     "area": 3
+    },
+    {
+     "id": "ca-deathrow",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Newsom asks Supreme Court to add two temporary justices on death-penalty commutations",
+     "detail": "CalMatters reports the stalemate affects 548 condemned prisoners; no effect on residents.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "political",
+     "sources": [
+      {
+       "name": "CalMatters",
+       "url": "https://calmatters.org/"
+      }
+     ],
+     "when": "Dec 17",
+     "where": "Sacramento",
+     "lat": 38.58,
+     "lon": -121.49,
+     "area": 3
+    }
+   ]
+  },
+  {
+   "level": "usa",
+   "summary": "Epstein veto overridden; cyber surge; stocks jump.",
+   "items": [
+    {
+     "id": "us-epstein",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Congress overrides Trump's veto of the Epstein files bill",
+     "detail": "Both chambers voted overwhelmingly to override within hours; Trump says he has 'nothing to hide'.",
+     "trend": "rising",
+     "confidence": "confirmed",
+     "topic": "political",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
+      },
+      {
+       "name": "SFGate / AP",
+       "url": "https://www.sfgate.com/news/politics/article/a-strong-rebuke-of-trump-s-epstein-veto-is-a-22587194.php"
+      }
+     ],
+     "when": "Dec 17-18",
+     "where": "Washington, DC",
+     "lat": 38.9,
+     "lon": -77.04,
+     "area": 3
+    },
+    {
+     "id": "us-cyber",
+     "tag": "WATCH",
+     "severity": "watch",
+     "title": "Hacking surge hits services and big brands; CISA adds new exploited bugs",
+     "detail": "The BBC reports 'an explosion in hacking' over the last two months. CISA added Barracuda Email Security Gateway, Drupal Core and PingAM flaws to its exploited list Dec 17.",
+     "trend": "rising",
+     "confidence": "confirmed",
+     "topic": "cyber",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/world"
+      },
+      {
+       "name": "CISA KEV",
+       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      }
+     ],
+     "when": "Dec 17-18",
+     "where": "United States",
+     "lat": 38.9,
+     "lon": -77.04,
+     "area": 4,
+     "action": "Install pending phone, browser and router updates and use unique passwords with two-step sign-in."
+    },
+    {
+     "id": "us-mosque",
+     "tag": "INFO",
+     "severity": "watch",
+     "title": "Muslim leaders seek more mosque security after Milwaukee attack",
+     "detail": "AP reports leaders say grant requests are being turned down. The Dec 11 attack, in which a 19-year-old gunman killed one person, was called targeted by police.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "public-safety",
+     "sources": [
+      {
+       "name": "SFGate / AP",
+       "url": "https://www.sfgate.com/news/"
+      }
+     ],
+     "when": "Dec 11-18",
+     "where": "Milwaukee, Wisconsin",
+     "lat": 43.04,
+     "lon": -87.91,
+     "area": 3
+    },
+    {
+     "id": "us-markets",
+     "tag": "INFO",
+     "severity": "watch",
+     "title": "S&P 500 jumps about 3.2% in a day to 7,197",
+     "detail": "Market feed shows the gain; reports found did not state a cause. VIX is 20.8, below stress levels, and WTI crude is $80, down 1.6%.",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "economy",
+     "sources": [
+      {
+       "name": "Market feed (Yahoo Finance)",
+       "url": "https://finance.yahoo.com/"
+      }
+     ],
+     "when": "Thu Dec 17",
+     "where": "US markets",
+     "lat": 40.71,
+     "lon": -74.01,
+     "area": 4
+    }
+   ]
+  },
+  {
+   "level": "west",
+   "summary": "Ukraine hits Kerch Bridge; EU talks widen.",
+   "items": [
+    {
+     "id": "west-kerch",
+     "tag": "WATCH",
+     "severity": "elevated",
+     "title": "Ukraine strikes Kerch Bridge to Crimea again",
+     "detail": "A Russia-installed official says train service was briefly suspended; damage is unclear. Russia says it downed 341 Ukrainian drones overnight.",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/world"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/"
+      }
+     ],
+     "when": "Dec 18",
+     "where": "Kerch Strait, Crimea",
+     "lat": 45.31,
+     "lon": 36.51,
+     "area": 4,
+     "action": "Nothing for the household."
+    },
+    {
+     "id": "west-euacc",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Ukraine opens EU talks on environment, transport, energy and farm policy",
+     "detail": "SFGate/AP calls it a symbolic step toward membership.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "political",
+     "sources": [
+      {
+       "name": "SFGate / AP",
+       "url": "https://www.sfgate.com/news/world/article/ukraine-broadens-its-eu-negotiations-in-a-major-22587309.php"
+      }
+     ],
+     "when": "Dec 18",
+     "where": "Brussels / Kyiv",
+     "lat": 50.85,
+     "lon": 4.35,
+     "area": 4
+    }
+   ]
+  },
+  {
+   "level": "asia",
+   "summary": "India mine toll 42; Duterte accepts removal; BoJ hikes.",
+   "items": [
+    {
+     "id": "asia-mine",
+     "tag": "WATCH",
+     "severity": "critical",
+     "title": "Asansol coal-mine blast: toll rises to 42, rescue halted",
+     "detail": "AP says nine more bodies were found and rescue was stopped after the ventilation system was further damaged.",
+     "trend": "rising",
+     "confidence": "confirmed",
+     "topic": "public-safety",
+     "sources": [
+      {
+       "name": "SFGate / AP",
+       "url": "https://www.sfgate.com/news/world/article/death-toll-at-explosion-hit-coal-mine-in-eastern-22587248.php"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/"
+      }
+     ],
+     "when": "Since Dec 13",
+     "where": "Asansol, West Bengal",
+     "lat": 23.68,
+     "lon": 86.95,
+     "area": 2,
+     "action": "Nothing for the household."
+    },
+    {
+     "id": "asia-duterte",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Sara Duterte accepts removal and asks followers not to protest",
+     "detail": "She says she will comply with the Senate verdict that bars her from office.",
+     "trend": "easing",
+     "confidence": "confirmed",
+     "topic": "political",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/world"
+      },
+      {
+       "name": "SFGate / AP",
+       "url": "https://www.sfgate.com/news/world/article/ex-philippine-vice-president-accepts-her-removal-22587257.php"
+      }
+     ],
+     "when": "Dec 18",
+     "where": "Manila",
+     "lat": 14.6,
+     "lon": 120.98,
+     "area": 3
+    },
+    {
+     "id": "asia-boj",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Bank of Japan raises rates a third time this year",
+     "detail": "BBC reports the most hikes in a year since 1989.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "economy",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/world"
+      }
+     ],
+     "when": "Dec 18",
+     "where": "Tokyo",
+     "lat": 35.68,
+     "lon": 139.69,
+     "area": 3
+    }
+   ]
+  },
+  {
+   "level": "world",
+   "summary": "Record tanker strikes near Hormuz; Gaza police deal; Ebola.",
+   "items": [
+    {
+     "id": "w-hormuz",
+     "tag": "WATCH",
+     "severity": "critical",
+     "title": "Iran strikes at least eight tankers in one day, a record for the war",
+     "detail": "Al Jazeera and Reuters report ships hit off Fujairah, near Basra and in the Strait; the US blockade of Iranian oil continues and Trump says he is no longer seeking a deal. Qatar says mediation continues; Iran's foreign minister says it will not back down. Gulf-to-Asia oil supply remains exposed.",
+     "trend": "rising",
+     "confidence": "confirmed",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+      },
+      {
+       "name": "Al Jazeera analysis",
+       "url": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says"
+      }
+     ],
+     "when": "Dec 16-18",
+     "where": "Strait of Hormuz / Gulf",
+     "lat": 26.5,
+     "lon": 56.3,
+     "area": 5,
+     "action": "Nothing required today; if California gasoline prices jump, keep the tank above half."
+    },
+    {
+     "id": "w-lilac",
+     "tag": "WATCH",
+     "severity": "elevated",
+     "title": "Tanker Lilac sank off Djibouti; seven still missing",
+     "detail": "Reuters cites sources suggesting Houthi involvement; the Houthis have not claimed it. Nineteen of 26 aboard were rescued.",
+     "trend": "rising",
+     "confidence": "likely",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+      }
+     ],
+     "when": "Dec 17",
+     "where": "Gulf of Aden",
+     "lat": 11.9,
+     "lon": 43.4,
+     "area": 3,
+     "action": "Nothing for the household."
+    },
+    {
+     "id": "w-iraq",
+     "tag": "INFO",
+     "severity": "watch",
+     "title": "Iraqi forces take former Kataib Hezbollah stronghold",
+     "detail": "Al Jazeera reports the prime minister is visiting Jurf al-Sakhar after a crackdown on the militia.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/"
+      }
+     ],
+     "when": "Dec 18",
+     "where": "Jurf al-Sakhar, Iraq",
+     "lat": 32.9,
+     "lon": 44.2,
+     "area": 3
+    },
+    {
+     "id": "w-gaza",
+     "tag": "INFO",
+     "severity": "watch",
+     "title": "Egypt to train new Gaza police force under Board of Peace deal",
+     "detail": "The agreement is a step toward replacing Hamas rule. Separately, Al Jazeera reports a one-month-old died of cold in Gaza.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/world"
+      }
+     ],
+     "when": "Dec 17-18",
+     "where": "Gaza / Cairo",
+     "lat": 31.5,
+     "lon": 34.47,
+     "area": 3
+    },
+    {
+     "id": "w-ebola",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "WHO chief in Congo to push truce as Ebola response is disrupted",
+     "detail": "AP says the outbreak has killed half of more than 13,000 infected; the Bundibugyo strain has no approved vaccine. No US or California cases were reported.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "health",
+     "sources": [
+      {
+       "name": "SFGate / AP",
+       "url": "https://www.sfgate.com/news/world/"
+      }
+     ],
+     "when": "Dec 18",
+     "where": "Eastern Congo",
+     "lat": -1.67,
+     "lon": 29.22,
+     "area": 4
+    }
+   ]
+  }
+ ],
+ "sources_used": [
+  {
+   "name": "NWS San Francisco",
+   "url": "https://www.weather.gov/mtr"
+  },
+  {
+   "name": "USGS",
+   "url": "https://earthquake.usgs.gov/"
+  },
+  {
+   "name": "Caltrans QuickMap",
+   "url": "https://quickmap.dot.ca.gov/"
+  },
+  {
+   "name": "FEMA IPAWS archive",
+   "url": "https://www.fema.gov/openfema-data-page/ipaws-archived-alerts-v1"
+  },
+  {
+   "name": "DreamHost status",
+   "url": "https://www.dreamhoststatus.com/"
+  },
+  {
+   "name": "BBC",
+   "url": "https://www.bbc.co.uk/news/world"
+  },
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/"
+  },
+  {
+   "name": "KQED",
+   "url": "https://www.kqed.org/news"
+  },
+  {
+   "name": "CalMatters",
+   "url": "https://calmatters.org/"
+  },
+  {
+   "name": "SFGate / AP",
+   "url": "https://www.sfgate.com/news/world/"
+  },
+  {
+   "name": "FDA recalls",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+  },
+  {
+   "name": "CISA KEV",
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+  }
+ ]
+}
