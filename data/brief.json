@@ -1,43 +1,43 @@
 {
  "schema": 1,
- "date": "2026-12-19",
- "generated_at": "2026-12-19T04:25:00-08:00",
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T04:50:00-08:00",
  "overall": {
   "level": "strained",
-  "headline": "Coastal flood advisory begins tomorrow in Pacifica; Israel widens its West Bank operation.",
-  "bluf": "At home, the Coastal Flood Advisory for the Peninsula coast starts at 4 AM Sunday and runs to Dec 26, with a Wind Advisory and rain also arriving Sunday; KQED reports an 'extreme' flood watch for the Bay Area next week as king tides peak around Christmas. There are no FEMA alerts, outages or Highway 1 problems in town. Abroad, Israel has launched a large operation in the West Bank, and a magnitude 7.1 quake struck east of Hokkaido yesterday."
+  "headline": "Flood and wind advisories are in effect on the Pacifica coast today; Israel's streets and the Black Sea are the world's hot spots.",
+  "bluf": "Today the Coastal Flood Advisory is in effect (to Dec 26), a Wind Advisory runs 1-10 PM with rain after noon, and a High Surf Advisory starts at 9 PM; KQED says king tides could peak Dec 24. There are no FEMA alerts, outages or Highway 1 problems in town. Abroad, Israel's largest anti-government protest turned violent, Romania blames Russia for drone strikes on three ships, and a Houthi drone hit a Jeddah gas facility."
  },
  "status": {
   "local": {
    "level": "strained",
-   "note": "Flood advisory Sun-Dec 26; wind and rain Sunday."
+   "note": "Flood, wind and surf advisories today; king tides next week."
   },
   "regional": {
    "level": "steady",
-   "note": "Sierra winter storm warnings Sunday; nothing else."
+   "note": "Sierra winter storm warnings; big storm heads east Dec 23."
   },
   "world": {
    "level": "serious",
-   "note": "Israel's West Bank push; Hormuz war; M7.1 off Japan."
+   "note": "Israel unrest, Black Sea drones, Houthi-Saudi strikes."
   }
  },
  "changes": [
-  "New: NWS Wind Advisory for the Peninsula coast, Sun Dec 20 1 PM to 10 PM, gusts to about 37 mph (NWS).",
-  "Update: KQED reports an 'extreme' Bay Area flood watch next week as king tides peak around Christmas, up to 2.8 ft above normal (KQED).",
-  "New: Israel launched a large-scale operation in the occupied West Bank and closed roads; a $7bn US arms sale to Israel is advancing (Al Jazeera, AP).",
-  "New: USGS recorded a magnitude 7.1 quake east of Hokkaido on Dec 18; the tsunami center posted a message for the Kuril Islands area (USGS, NTWC).",
-  "Update: Japan approved a large defence spending boost; Iraq is dismantling Kataib Hezbollah weapons stocks (BBC, Al Jazeera).",
-  "Update: Hormuz tanker strikes and the Lilac sinking date to Dec 16; no newer reporting found, so they are marked steady.",
-  "Update: S&P 500 rose another 1.5% and VIX fell to 17.4; no market stress.",
-  "Dropped for lack of new reporting: India coal-mine toll, Epstein veto override, BoJ hike, Duterte, Ukraine EU talks, Egypt Gaza police deal, Ebola, FDA recalls (Amy's, Rize of Hope), mosque security, Sierra storm watch (now warnings)."
+  "Update: the Coastal Flood Advisory is now in effect (since 4 AM) and runs to 3 PM Dec 26; a new High Surf Advisory runs 9 PM today to 9 PM Mon (NWS).",
+  "Update: the Wind Advisory (1-10 PM today) stays; the forecast now says 0.25-0.5 in of rain today and tonight, with Monday rain and sun on Tuesday (NWS).",
+  "Update: air quality worsened to moderate, AQI 77 at 4 AM, from 68 yesterday (Open-Meteo).",
+  "New: Israel's largest anti-government rally since PM Eisenkot took office blocked Tel Aviv's main highway and turned violent (BBC, NPR, AP).",
+  "New: Romania's president blames Russia for drone attacks on three commercial ships in the Black Sea; Romanian F-16s shot down a drone Saturday (BBC, AP).",
+  "New: Coalition says a Houthi drone hit a Jeddah gas facility; Kyiv hit the Kerch Bridge for the second time in three days (Al Jazeera, AP).",
+  "New: seven dead in Bangladesh clashes over ex-leader Hasina; Pakistan and India summoned each other's diplomats over a border killing (AP, Al Jazeera).",
+  "Dropped for lack of new reporting: Hokkaido M7.1 quake (no damage reports), Japan defence budget, Somali refugee plan, Peru landslide, Lilac sinking, Iraq militia, Mangione, Epstein files."
  ],
  "coming_up": [
   {
-   "when": "Now – Sat midnight (to Dec 20 12 AM)",
-   "date": "2026-12-19",
+   "when": "Today 1 PM – 10 PM",
+   "date": "2026-12-20",
    "level": "pacifica",
-   "title": "High Surf Advisory, Peninsula coast",
-   "detail": "Waves near 3.7 m; stay off rocks, jetties and the damaged pier.",
+   "title": "Wind Advisory, Peninsula coast",
+   "detail": "Gusts to about 33-37 mph with rain after noon (0.25-0.5 in by tonight).",
    "sources": [
     {
      "name": "NWS alerts, Pacifica",
@@ -46,11 +46,24 @@
    ]
   },
   {
-   "when": "Sun 4 AM – Dec 26 3 PM",
+   "when": "Today 9 PM – Mon 9 PM",
+   "date": "2026-12-20",
+   "level": "pacifica",
+   "title": "High Surf Advisory, Peninsula coast",
+   "detail": "Marine model shows waves near 4-4.5 m; stay off rocks, jetties and the damaged pier.",
+   "sources": [
+    {
+     "name": "NWS alerts, Pacifica",
+     "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+    }
+   ]
+  },
+  {
+   "when": "Now – Sat Dec 26, 3 PM",
    "date": "2026-12-20",
    "level": "pacifica",
    "title": "Coastal Flood Advisory (king tides)",
-   "detail": "Some shoreline roads may close; KQED says an 'extreme' flood watch covers the Bay Area next week.",
+   "detail": "Some shoreline roads may close; KQED says flooding could be 'extreme' around Dec 24.",
    "sources": [
     {
      "name": "NWS alerts, Pacifica",
@@ -58,37 +71,20 @@
     },
     {
      "name": "KQED",
-     "url": "https://ww2.kqed.org/news/2026/12/18/bay-area-under-extreme-flood-watch-next-week-as-king-tides-return/"
+     "url": "https://www.kqed.org/news/12114920/bay-area-under-extreme-flood-watch-next-week-as-king-tides-return"
     }
    ]
   },
   {
-   "when": "Sun 1 PM – 10 PM",
-   "date": "2026-12-20",
+   "when": "Mon Dec 21",
+   "date": "2026-12-21",
    "level": "pacifica",
-   "title": "Wind Advisory, Peninsula coast",
-   "detail": "Southwest winds to 28 mph, gusts to about 37 mph with rain after noon (0.1-0.25 in; up to half an inch Sunday night).",
+   "title": "More rain, northwest wind gusts to 28 mph",
+   "detail": "Tenth to quarter inch; clearing, with Tuesday sunny.",
    "sources": [
-    {
-     "name": "NWS alerts, Pacifica",
-     "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
-    },
     {
      "name": "NWS San Francisco",
      "url": "https://www.weather.gov/mtr"
-    }
-   ]
-  },
-  {
-   "when": "Sun–Tue Dec 20-22",
-   "date": "2026-12-20",
-   "level": "california",
-   "title": "Winter Storm Warnings in the Sierra, Tahoe, Mono and Siskiyou",
-   "detail": "Mountain travel will be difficult; no Bay Area warnings.",
-   "sources": [
-    {
-     "name": "NWS alerts, California",
-     "url": "https://alerts.weather.gov/"
     }
    ]
   },
@@ -106,15 +102,28 @@
    ]
   },
   {
-   "when": "Around Christmas",
-   "date": "2026-12-25",
+   "when": "Thu Dec 24",
+   "date": "2026-12-24",
    "level": "pacifica",
    "title": "Peak king tides",
-   "detail": "KQED reports Bay Area water levels could rise 2.8 ft above normal.",
+   "detail": "KQED: Bay Area water levels could reach 2.8 ft above normal.",
    "sources": [
     {
      "name": "KQED",
-     "url": "https://ww2.kqed.org/news/2026/12/18/bay-area-under-extreme-flood-watch-next-week-as-king-tides-return/"
+     "url": "https://www.kqed.org/news/12114920/bay-area-under-extreme-flood-watch-next-week-as-king-tides-return"
+    }
+   ]
+  },
+  {
+   "when": "Wed Dec 23 – Thu Dec 24",
+   "date": "2026-12-23",
+   "level": "usa",
+   "title": "Big storm hits the eastern US during holiday travel peak",
+   "detail": "Snow, thunderstorms and wind; Al Jazeera cites 49,000 flights on Wednesday.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know"
     }
    ]
   },
@@ -136,14 +145,14 @@
   {
    "id": "alerts",
    "status": "action",
-   "summary": "Flood advisory starts Sunday; wind and rain Sunday; high surf now; no IPAWS alerts.",
+   "summary": "Flood advisory in effect; wind and rain this afternoon; surf advisory tonight; no IPAWS alerts.",
    "items": [
     {
      "id": "alerts-coastalflood",
      "tag": "ACTION",
      "severity": "hazard",
-     "title": "Coastal Flood Advisory for the Pacifica coast, Sunday to Dec 26",
-     "detail": "NWS San Francisco's advisory takes effect at 4 AM Sunday and runs to 3 PM Dec 26; KQED adds that the Bay Area is under an 'extreme' flood watch next week with king tides possibly 2.8 ft above normal around Christmas. Some roads near the shore may close, and this coast was already damaged in November.",
+     "title": "Coastal Flood Advisory in effect on the Pacifica coast through Dec 26",
+     "detail": "NWS San Francisco's advisory began at 4 AM today and runs to 3 PM Dec 26. KQED adds that king tides could reach 2.8 ft above normal around Dec 24, with impacts like or worse than November's, when this coast was damaged.",
      "trend": "rising",
      "confidence": "confirmed",
      "topic": "environment",
@@ -154,11 +163,11 @@
       },
       {
        "name": "KQED",
-       "url": "https://ww2.kqed.org/news/2026/12/18/bay-area-under-extreme-flood-watch-next-week-as-king-tides-return/"
+       "url": "https://www.kqed.org/news/12114920/bay-area-under-extreme-flood-watch-next-week-as-king-tides-return"
       }
      ],
-     "action": "Move cars and valuables away from low shoreline streets and the Beach Blvd area before Sunday; plan trips around possible road closures and never drive through standing water.",
-     "when": "Sun 4 AM – Dec 26 3 PM",
+     "action": "Move cars and valuables off low shoreline streets today, plan trips around possible road closures near the beach, and never drive through standing water.",
+     "when": "Now – Dec 26 3 PM",
      "where": "Pacifica coast",
      "lat": 37.61,
      "lon": -122.5,
@@ -168,9 +177,9 @@
      "id": "alerts-wind",
      "tag": "WATCH",
      "severity": "hazard",
-     "title": "Wind Advisory Sunday afternoon",
-     "detail": "NWS expects southwest winds to 28 mph with gusts near 37 mph from 1 PM to 10 PM Sunday, with rain after noon. High-profile vehicles will have a harder time on Highway 1.",
-     "trend": "new",
+     "title": "Wind Advisory and rain this afternoon",
+     "detail": "NWS expects southwest wind with gusts near 33-37 mph from 1 PM to 10 PM, and 0.25-0.5 in of rain by tonight. Outages are possible on a storm-weakened coast; none are reported now.",
+     "trend": "steady",
      "confidence": "confirmed",
      "topic": "environment",
      "sources": [
@@ -183,8 +192,8 @@
        "url": "https://www.weather.gov/mtr"
       }
      ],
-     "action": "If power goes out, have flashlights and charged phones ready; secure patio furniture and bins Saturday night.",
-     "when": "Sun 1 PM – 10 PM",
+     "action": "If power goes out, use flashlights, keep phones charged, and check PG&E's outage map; secure patio furniture and bins this morning.",
+     "when": "Today 1 PM – 10 PM",
      "where": "Peninsula coast",
      "lat": 37.61,
      "lon": -122.49,
@@ -194,9 +203,9 @@
      "id": "alerts-surf",
      "tag": "WATCH",
      "severity": "hazard",
-     "title": "High Surf Advisory ends tonight",
-     "detail": "The advisory runs to midnight tonight (Dec 20 12 AM); waves are near 3.7 m (Open-Meteo, NWS). Swimmers should stay out of the water and off rocks and jetties.",
-     "trend": "steady",
+     "title": "High Surf Advisory starts tonight; Beach Hazards Statement until 9 PM",
+     "detail": "The surf advisory runs 9 PM today to 9 PM Monday; the Open-Meteo marine model shows waves of about 4.1 m today and 4.6 m Monday. Swimmers should stay out of the water and off rocks, jetties and piers.",
+     "trend": "rising",
      "confidence": "confirmed",
      "topic": "environment",
      "sources": [
@@ -209,8 +218,8 @@
        "url": "https://open-meteo.com/en/docs/marine-weather-api"
       }
      ],
-     "action": "Keep children and pets away from the water's edge and the damaged pier until the surf drops.",
-     "when": "Now – midnight tonight",
+     "action": "Keep children and pets away from the water's edge, and never turn your back on the ocean.",
+     "when": "Today – Mon 9 PM",
      "where": "Pacifica beaches",
      "lat": 37.6,
      "lon": -122.51,
@@ -221,7 +230,7 @@
   {
    "id": "utilities",
    "status": "clear",
-   "summary": "No Pacifica outage or PSPS found; no new DreamHost incident.",
+   "summary": "No Pacifica outage or PSPS found; no current DreamHost incident.",
    "items": []
   },
   {
@@ -234,7 +243,7 @@
      "tag": "INFO",
      "severity": "low",
      "title": "Hwy 1 clear locally; slide repair near Pescadero Dec 21-22",
-     "detail": "Caltrans lists no work inside Pacifica; paving near Half Moon Bay ends today. Sunday's rain and wind may slow Highway 1 traffic.",
+     "detail": "Caltrans lists no work inside Pacifica. Today's wind and rain, and any high waves at the shoreline, could slow traffic on Highway 1 and Sharp Park Rd.",
      "trend": "steady",
      "confidence": "confirmed",
      "topic": "infrastructure",
@@ -255,15 +264,15 @@
   {
    "id": "health",
    "status": "watch",
-   "summary": "Air quality moderate (AQI 68), peaking near 74 this afternoon.",
+   "summary": "Air quality moderate, AQI 77.",
    "items": [
     {
      "id": "health-air",
      "tag": "INFO",
      "severity": "hazard",
-     "title": "Air quality moderate, AQI 68",
-     "detail": "Open-Meteo shows AQI 68 at 4 AM (PM2.5 19), peaking near 74 around 5 PM today. Unusually sensitive people may want to limit long outdoor exertion.",
-     "trend": "steady",
+     "title": "Air quality moderate, AQI 77",
+     "detail": "Open-Meteo shows AQI 77 (PM2.5 24) at 4 AM, up from 68 yesterday. Unusually sensitive people may want to limit long outdoor exertion until rain clears the air.",
+     "trend": "rising",
      "confidence": "likely",
      "topic": "health",
      "sources": [
@@ -289,31 +298,52 @@
  ],
  "readiness": {
   "default": {
-   "task": "Charge phones and battery packs and check flashlight batteries before Sunday's wind and rain.",
-   "why": "A Wind Advisory and heavy rain arrive Sunday, and outages are possible on a storm-damaged coast."
+   "task": "Charge phones and battery packs and set out flashlights before this afternoon's wind and rain.",
+   "why": "A Wind Advisory runs 1-10 PM and a storm-weakened coast can lose power."
   },
   "3d": {
-   "task": "Fill your car's tank and top up drinking water before Sunday.",
-   "why": "King-tide road closures and storm winds could interrupt trips and utilities next week."
+   "task": "Fill your car's tank and top up drinking water before king-tide week.",
+   "why": "Shoreline road closures and storm winds could interrupt trips and utilities through Dec 26."
   }
  },
  "ladder": [
   {
    "level": "pacifica",
-   "summary": "King-tide preparations are the local story.",
-   "items": []
+   "summary": "King-tide preparations are the local story; a Daly City gas leak is mostly resolved.",
+   "items": [
+    {
+     "id": "pac-dalygas",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Gas service restored for most of a Daly City mobile home park",
+     "detail": "KQED reports a gas leak left hundreds of residents without hot water and heat for nearly three weeks; as of early Saturday a couple of households were still without service. No Pacifica effect reported.",
+     "trend": "easing",
+     "confidence": "confirmed",
+     "topic": "infrastructure",
+     "sources": [
+      {
+       "name": "KQED",
+       "url": "https://ww2.kqed.org/news/2026/12/19/gas-service-restored-for-most-in-daly-city-mobile-home-park/"
+      }
+     ],
+     "where": "Daly City",
+     "lat": 37.69,
+     "lon": -122.47,
+     "area": 1
+    }
+   ]
   },
   {
    "level": "california",
-   "summary": "Sierra storm warnings from Sunday; SF shooting case continues.",
+   "summary": "Sierra storm warnings today; SF shooting case continues.",
    "items": [
     {
      "id": "ca-sierra",
      "tag": "INFO",
      "severity": "hazard",
-     "title": "Winter Storm Warnings for the Sierra, Tahoe, Mono and Siskiyou, Dec 20-22",
-     "detail": "NWS has upgraded many watches to warnings; ends run Dec 21-22. Mountain travel will be difficult; no Bay Area warnings.",
-     "trend": "rising",
+     "title": "Winter Storm Warnings for the Sierra, Tahoe, Mono and Siskiyou through Dec 22",
+     "detail": "NWS warnings began this morning in the southern Sierra and run through Dec 21-22 elsewhere; a Red Flag Warning covers Mono County today and a Coastal Flood Warning covers San Luis Obispo and Santa Barbara beaches Monday morning. Mountain travel will be difficult.",
+     "trend": "steady",
      "confidence": "confirmed",
      "topic": "environment",
      "sources": [
@@ -332,8 +362,8 @@
      "id": "ca-quinn",
      "tag": "INFO",
      "severity": "low",
-     "title": "SF police release new details in fatal shooting by CBP officer",
-     "detail": "KQED reports SFPD described new dashboard-camera analysis in the Dec 12 shooting of Olivia Kim Quinn; her family has hired attorney John Burris. No effect on household decisions.",
+     "title": "Lowell High School honors Olivia Kim Quinn a week after fatal CBP shooting",
+     "detail": "KQED reports the school's tribute on Dec 19; SFPD released new dashcam analysis Dec 18 and the family has hired attorney John Burris. No effect on household decisions.",
      "trend": "steady",
      "confidence": "likely",
      "topic": "public-safety",
@@ -352,61 +382,43 @@
   },
   {
    "level": "usa",
-   "summary": "Mangione sentenced; Somali refugee deportation plan.",
+   "summary": "Holiday storm builds for the East; Senate stalls defense bill.",
    "items": [
     {
-     "id": "us-somali",
-     "tag": "INFO",
-     "severity": "low",
-     "title": "State Department says thousands of Somali refugees could be deported",
-     "detail": "BBC reports the department calls Somali refugees a 'persistent terrorist threat'; Al Jazeera covers the plans. No local effect reported.",
+     "id": "us-eaststorm",
+     "tag": "WATCH",
+     "severity": "hazard",
+     "title": "Large storm to disrupt eastern US travel Dec 23-24",
+     "detail": "Al Jazeera reports snow, thunderstorms, possible tornadoes and coastal flooding from Wednesday through Christmas Eve, with 49,000 flights scheduled Wednesday. Power outages could extend into Christmas Day.",
      "trend": "new",
      "confidence": "likely",
-     "topic": "political",
+     "topic": "environment",
      "sources": [
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo"
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know"
       }
      ],
-     "where": "United States",
-     "lat": 38.9,
-     "lon": -77.0,
-     "area": 3
+     "action": "If you or family are flying or driving east Dec 23-24, check airline notices and consider moving travel earlier.",
+     "when": "Dec 23-24",
+     "where": "Eastern US",
+     "lat": 38.0,
+     "lon": -80.0,
+     "area": 5
     },
     {
-     "id": "us-mangione",
+     "id": "us-ndaa",
      "tag": "INFO",
      "severity": "low",
-     "title": "Luigi Mangione sentenced to more than 35 years",
-     "detail": "A federal judge sentenced him Thursday for the 2024 killing of a healthcare CEO, after tearful family testimony.",
+     "title": "Senate fails to advance the annual defense bill",
+     "detail": "AP says the early-Sunday vote failed on the roughly $1 trillion NDAA, breaking a six-decade streak of passage; lawmakers were trying a last-minute revival. No household effect.",
      "trend": "new",
      "confidence": "confirmed",
-     "topic": "public-safety",
-     "sources": [
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo"
-      }
-     ],
-     "where": "New York",
-     "lat": 40.71,
-     "lon": -74.0,
-     "area": 1
-    },
-    {
-     "id": "us-epstein",
-     "tag": "INFO",
-     "severity": "low",
-     "title": "Release of new Epstein files faces uncertain path",
-     "detail": "BBC reports legal experts say the administration has threatened a legal fight despite Congress's veto override.",
-     "trend": "steady",
-     "confidence": "likely",
      "topic": "political",
      "sources": [
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo"
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/politics/article/defense-bill-fails-to-advance-despite-a-22590116.php"
       }
      ],
      "where": "Washington",
@@ -418,239 +430,294 @@
   },
   {
    "level": "west",
-   "summary": "Israel widens West Bank operation; Ukraine hits Kerch Bridge.",
+   "summary": "Israel's streets, Black Sea drone strikes, Kerch Bridge, Australian cyberattacks.",
    "items": [
     {
-     "id": "west-westbank",
+     "id": "west-israel",
      "tag": "WATCH",
      "severity": "elevated",
-     "title": "Israel launches large-scale operation across the West Bank",
-     "detail": "Al Jazeera reports the army has shut roads and tightened restrictions, and AP says it is ramping up forces there. A Gaza strike killed two more people today.",
+     "title": "Israel's largest anti-government protest turns violent",
+     "detail": "Thousands blocked a Tel Aviv highway, lit fires and clashed with police Saturday night at the biggest rally since PM Eisenkot took office; BBC says it followed calls from Netanyahu, and Eisenkot said the government 'will not surrender.' NPR notes authorities warned against protest violence targeting Arab citizens, and AP reports three killed in Israeli strikes in Gaza today.",
      "trend": "new",
      "confidence": "confirmed",
-     "topic": "conflict",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank"
-      },
-      {
-       "name": "SFGate/AP",
-       "url": "https://www.sfgate.com/business/article/israeli-strike-kills-2-in-gaza-as-army-ramps-up-22588982.php"
-      }
-     ],
-     "action": "If you have family or travel plans in Israel or the West Bank, check the State Department advisory and airline notices.",
-     "where": "West Bank",
-     "lat": 32.0,
-     "lon": 35.25,
-     "area": 3
-    },
-    {
-     "id": "west-arms",
-     "tag": "INFO",
-     "severity": "watch",
-     "title": "US pushes ahead with proposed $7bn weapons sale to Israel",
-     "detail": "Al Jazeera says the sales move forward days before Trump is due to host Israel's leader.",
-     "trend": "new",
-     "confidence": "likely",
      "topic": "political",
      "sources": [
       {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel"
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o"
       }
      ],
-     "where": "Washington",
-     "lat": 38.9,
-     "lon": -77.0,
+     "action": "If you have family or travel in Israel, check the State Department advisory and avoid protest areas.",
+     "where": "Tel Aviv",
+     "lat": 32.08,
+     "lon": 34.78,
      "area": 3
+    },
+    {
+     "id": "west-romania",
+     "tag": "WATCH",
+     "severity": "elevated",
+     "title": "Romania blames Russia for drone strikes on three ships in the Black Sea",
+     "detail": "President Nicusor Dan says Russia is responsible; Romanian F-16s shot down a drone Saturday (AP, BBC). Concern is growing about Russian escalation against Ukraine's backers; no NATO response has been reported yet.",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/article/romanian-president-blames-russia-for-drone-22589077.php"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo"
+      }
+     ],
+     "action": "Nothing to do now; grain and fuel price effects would be the thing to watch.",
+     "where": "Black Sea, off Romania",
+     "lat": 44.0,
+     "lon": 29.5,
+     "area": 4
     },
     {
      "id": "west-kerch",
      "tag": "WATCH",
      "severity": "elevated",
-     "title": "Ukraine strikes Kerch Bridge to Crimea",
-     "detail": "Russia's transport ministry says trains were briefly suspended; the extent of damage is unclear. SFGate/AP also reports Ukraine charged a suspect in a Kyiv car bomb that killed a military commander.",
+     "title": "Ukraine hits the Kerch Bridge for the second time in three days",
+     "detail": "AP reports Kyiv attacked the Crimea bridge with about 200 drones and missiles, while Russian attacks killed four people in Ukraine's southeast. The front line remains at a stalemate; damage to the bridge was not stated.",
      "trend": "steady",
      "confidence": "confirmed",
      "topic": "conflict",
      "sources": [
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro"
-      },
-      {
        "name": "SFGate/AP",
-       "url": "https://www.sfgate.com/news/world/article/ukraine-charges-suspect-in-kyiv-car-bomb-that-22588999.php"
+       "url": "https://www.sfgate.com/news/world/article/russia-kills-4-in-ukraine-as-kyiv-attacks-22590143.php"
       }
      ],
-     "action": "Nothing now; fuel and grain price effects would be the thing to watch.",
+     "action": "Nothing now.",
      "where": "Kerch Strait",
      "lat": 45.31,
      "lon": 36.51,
      "area": 4
     },
     {
-     "id": "west-france",
+     "id": "west-serbia",
      "tag": "INFO",
-     "severity": "low",
-     "title": "Fire contained at an aviation and defense plant in eastern France",
-     "detail": "AP says firefighters extinguished it; the cause was not stated.",
-     "trend": "new",
-     "confidence": "likely",
-     "topic": "public-safety",
+     "severity": "watch",
+     "title": "Serbia seeks international help on deadly factory explosion",
+     "detail": "BBC says Serbia is not ruling out any cause for the blast, which it puts at 16 dead (earlier AP reports said 13), and that US officials are alleged to blame Russian spies. That attribution is unconfirmed.",
+     "trend": "steady",
+     "confidence": "unconfirmed",
+     "topic": "conflict",
      "sources": [
       {
-       "name": "SFGate/AP",
-       "url": "https://www.sfgate.com/news/world/article/fire-contained-at-a-major-aviation-and-defense-22589025.php"
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo"
       }
      ],
-     "where": "Eastern France",
-     "lat": 47.5,
-     "lon": 6.5,
-     "area": 2
+     "where": "Serbia",
+     "lat": 44.8,
+     "lon": 20.5,
+     "area": 3
+    },
+    {
+     "id": "west-aus",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Australia's Home Affairs Department hit in the latest wave of cyberattacks",
+     "detail": "The department took some non-core online forms offline as a precaution; Al Jazeera cites a firm's count of more than 90 Australian organisations hit this month. Whether data was taken has not been stated.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "cyber",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department"
+      }
+     ],
+     "where": "Australia",
+     "lat": -35.3,
+     "lon": 149.1,
+     "area": 4
     }
    ]
   },
   {
    "level": "asia",
-   "summary": "M7.1 quake off Hokkaido; Japan boosts defence spending.",
+   "summary": "Bangladesh unrest; India-Pakistan border row.",
    "items": [
     {
-     "id": "asia-quake",
+     "id": "asia-bangladesh",
      "tag": "WATCH",
-     "severity": "hazard",
-     "title": "Magnitude 7.1 quake east of Hokkaido",
-     "detail": "USGS recorded the quake Dec 18 at 12:54 UTC with a tsunami flag, and the tsunami center posted a message for the Kuril Islands area. No damage reports found; the feeds show no West Coast threat.",
-     "trend": "new",
-     "confidence": "confirmed",
-     "topic": "environment",
-     "sources": [
-      {
-       "name": "USGS",
-       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727"
-      },
-      {
-       "name": "NTWC",
-       "url": "https://www.tsunami.gov/"
-      }
-     ],
-     "action": "Check tsunami.gov only if you have travel to Japan or Hawaii this week.",
-     "where": "East of Hokkaido",
-     "lat": 44.03,
-     "lon": 147.61,
-     "area": 3
-    },
-    {
-     "id": "asia-japandef",
-     "tag": "INFO",
-     "severity": "watch",
-     "title": "Japan approves a major defence spending boost",
-     "detail": "BBC says the plan calls China Japan's 'greatest strategic challenge'; Beijing objected.",
+     "severity": "elevated",
+     "title": "Seven killed as Bangladesh forces clash with Hasina supporters",
+     "detail": "AP reports at least seven dead and 61 injured Saturday in central Bangladesh as tensions rise over the ousted leader's possible return; protesters blocked highways.",
      "trend": "new",
      "confidence": "confirmed",
      "topic": "political",
      "sources": [
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko"
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/article/5-killed-scores-hurt-after-bangladesh-security-22589092.php"
       }
      ],
-     "where": "Japan",
-     "lat": 35.68,
-     "lon": 139.69,
+     "action": "If you have family or travel there, follow State Department advisories.",
+     "where": "Central Bangladesh",
+     "lat": 23.8,
+     "lon": 90.4,
+     "area": 3
+    },
+    {
+     "id": "asia-indopak",
+     "tag": "WATCH",
+     "severity": "watch",
+     "title": "India and Pakistan summon each other's diplomats over a border killing",
+     "detail": "Islamabad says Indian guards shot an unarmed farmer; New Delhi says the man was an armed intruder carrying narcotics (Al Jazeera, AP). No military moves reported.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident"
+      }
+     ],
+     "action": "Watch for any troop moves or airspace closures; nothing needed now.",
+     "where": "India-Pakistan border",
+     "lat": 32.0,
+     "lon": 74.5,
      "area": 3
     }
    ]
   },
   {
    "level": "world",
-   "summary": "Hormuz war steady; Iraq disarms militia; El Niño floods.",
+   "summary": "Houthi-Saudi strikes widen; Beirut rally; Hormuz quiet in the news.",
    "items": [
     {
-     "id": "w-hormuz",
+     "id": "w-houthi",
      "tag": "WATCH",
      "severity": "elevated",
-     "title": "Iran's tanker strikes and the US blockade continue",
-     "detail": "Iran struck at least eight tankers in one day around Dec 16, the most since the war began (Reuters via Al-Monitor). No newer count found; the US blockade of Iranian oil continues.",
-     "trend": "steady",
+     "title": "Houthi drone hits a Jeddah gas facility",
+     "detail": "The Saudi-led coalition says the Khazeen LPG facility was hit hours after the Houthis threatened Saudi Red Sea ports; damage was not described. A Houthi strike on a Jazan power station caused a brief outage Friday, and a four-year truce collapsed in July.",
+     "trend": "rising",
      "confidence": "confirmed",
      "topic": "conflict",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility"
+      }
+     ],
+     "action": "Red Sea shipping and oil prices are the things to watch; Brent is 87.8, down 2% on the day.",
+     "where": "Jeddah, Saudi Arabia",
+     "lat": 21.5,
+     "lon": 39.2,
+     "area": 4
+    },
+    {
+     "id": "w-lebanon",
+     "tag": "WATCH",
+     "severity": "watch",
+     "title": "Hezbollah supporters rally in Beirut in their biggest anti-government protest in weeks",
+     "detail": "AP and Al Jazeera report crowds gathered near government buildings before a televised address by Hezbollah's Naim Qassem, amid a power struggle with PM Nawaf Salam's government.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "political",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
+      }
+     ],
+     "action": "Nothing now; check advisories if you have plans in Lebanon.",
+     "where": "Beirut",
+     "lat": 33.89,
+     "lon": 35.5,
+     "area": 3
+    },
+    {
+     "id": "w-jordan",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Jordan executes nine, including three over a church shooting",
+     "detail": "BBC says it is the country's biggest mass execution in nearly a decade; the executions took place Sunday morning.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "public-safety",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo"
+      }
+     ],
+     "where": "Jordan",
+     "lat": 31.95,
+     "lon": 35.93,
+     "area": 2
+    },
+    {
+     "id": "w-turkey",
+     "tag": "INFO",
+     "severity": "hazard",
+     "title": "Magnitude 5.8 quake in eastern Turkey",
+     "detail": "USGS and GDACS recorded the quake near Ercis on Dec 19 with an orange alert for population exposure; no damage reports found.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "USGS",
+       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn"
+      }
+     ],
+     "where": "Near Ercis, Turkey",
+     "lat": 38.91,
+     "lon": 43.73,
+     "area": 3
+    },
+    {
+     "id": "w-ecuador",
+     "tag": "INFO",
+     "severity": "hazard",
+     "title": "El Nino rains kill at least 12 in Ecuador",
+     "detail": "The Guardian reports catastrophic rain and flooding in Ecuador on top of a Peru landslide that killed 21.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino"
+      }
+     ],
+     "where": "Ecuador",
+     "lat": -1.8,
+     "lon": -78.2,
+     "area": 4
+    },
+    {
+     "id": "w-hormuz",
+     "tag": "INFO",
+     "severity": "watch",
+     "title": "Hormuz conflict: no new reports found",
+     "detail": "No new tanker-strike reports found since Dec 16. Markets show no stress: Brent 87.8 (+3.6% in five days), S&P 500 up 1.5%, VIX 17.4.",
+     "trend": "steady",
+     "confidence": "likely",
+     "topic": "energy",
      "sources": [
       {
        "name": "Al-Monitor/Reuters",
        "url": "https://al-monitor.com/originals/2026/12/iran-hits-least-eight-oil-tankers-day-sources-say"
       }
      ],
-     "action": "Watch gasoline prices; Brent is up about 6% over five days.",
      "where": "Strait of Hormuz",
      "lat": 26.5,
      "lon": 56.3,
      "area": 5
-    },
-    {
-     "id": "w-lilac",
-     "tag": "INFO",
-     "severity": "elevated",
-     "title": "Tanker Lilac sank off Djibouti on Dec 16; crew missing",
-     "detail": "Al Jazeera says four crew were missing; Houthi involvement is suspected but not claimed. No newer report found since Dec 16.",
-     "trend": "steady",
-     "confidence": "likely",
-     "topic": "conflict",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti"
-      }
-     ],
-     "where": "Off Djibouti",
-     "lat": 12.0,
-     "lon": 43.5,
-     "area": 3
-    },
-    {
-     "id": "w-iraq",
-     "tag": "INFO",
-     "severity": "watch",
-     "title": "Iraq seizes Kataib Hezbollah weapons, dissolves three brigades",
-     "detail": "Al Jazeera says the prime minister dissolved three PMF brigades tied to the Iran-aligned group.",
-     "trend": "steady",
-     "confidence": "confirmed",
-     "topic": "political",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups"
-      }
-     ],
-     "where": "Iraq",
-     "lat": 33.3,
-     "lon": 44.4,
-     "area": 3
-    },
-    {
-     "id": "w-elnino",
-     "tag": "INFO",
-     "severity": "hazard",
-     "title": "El Niño floods kill 21 in Peru and 11 in Ecuador",
-     "detail": "A Peru landslide killed 21; Ecuador's flooding displaced thousands and more people are missing.",
-     "trend": "new",
-     "confidence": "confirmed",
-     "topic": "environment",
-     "sources": [
-      {
-       "name": "Guardian",
-       "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador"
-      }
-     ],
-     "where": "Peru and Ecuador",
-     "lat": -5.0,
-     "lon": -79.0,
-     "area": 4
     }
    ]
   }
@@ -687,6 +754,10 @@
   {
    "name": "Al Jazeera",
    "url": "https://www.aljazeera.com/"
+  },
+  {
+   "name": "NPR",
+   "url": "https://www.npr.org/sections/world/"
   },
   {
    "name": "SFGate/AP",
