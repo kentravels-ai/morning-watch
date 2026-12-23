@@ -1,60 +1,43 @@
 {
  "schema": 1,
- "date": "2026-12-22",
- "generated_at": "2026-12-22T04:07:58-08:00",
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T04:30:00-08:00",
  "overall": {
   "level": "serious",
-  "headline": "King-tide peak is two days out on the Pacifica coast; Iran is again firing at US sites in Kuwait.",
-  "bluf": "The Coastal Flood Advisory for the Peninsula coast runs to 3 PM Dec 26 with the peak around Thursday, and Pacifica says tides will top November's, so one household step is flagged today. No FEMA alerts, outages or Highway 1 closures were found locally. Abroad, the IRGC says it hit a US Patriot site in Kuwait, a US drone strike in Iraq is blamed for four deaths, and a Seattle snowstorm is spreading east into peak holiday travel."
+  "headline": "King tides peak tomorrow on the Pacifica coast, with rain arriving Thursday afternoon; Iran-US tension continues but Trump sees no immediate new strikes.",
+  "bluf": "The Coastal Flood Advisory for the Peninsula coast runs to 3 PM Dec 26, and the forecast now adds a quarter to half an inch of rain from Thursday afternoon and up to an inch Thursday night, so today is the day to finish tide preparations. No FEMA alerts, outages or Pacifica road closures were found. Abroad, Trump said after meeting Israel's new prime minister that there is no immediate plan for further military action in Iran, while Russian strikes killed at least 10 in Ukraine the day before a Christmas pause."
  },
  "status": {
   "local": {
    "level": "strained",
-   "note": "King tides peak about Dec 24; flood advisory to Dec 26."
+   "note": "King tides peak Dec 24; rain Thursday afternoon."
   },
   "regional": {
    "level": "strained",
-   "note": "Coastal flood warnings for SF and Bay shore; Central Valley freeze."
+   "note": "Bay flood warnings; wet storm pattern near New Year's."
   },
   "world": {
    "level": "serious",
-   "note": "Iran fires on Kuwait base; Hormuz blockade and Iraq strike."
+   "note": "Iran war tension; Ukraine strikes before truce."
   }
  },
  "changes": [
-  "Update: the High Surf Advisory has ended; a Beach Hazards Statement now runs to 3 AM Dec 24 and the Coastal Flood Advisory still runs to 3 PM Dec 26 (NWS). Today is sunny; rain returns Thursday.",
-  "New: Pacifica finished a 6-ft, 1,000-ft temporary berm near the pier and says this week's king tides are forecast higher than November's (NBC Bay Area, Dec 20-21).",
-  "New: NWS issued Coastal Flood Warnings for San Francisco and the Bay shoreline from noon Dec 23; Fort Point and Presidio coastal roads close Dec 22-26 (NWS, KQED).",
-  "New: the IRGC says it fired missiles at a US Patriot site at Ali Al Salem in Kuwait; Kuwait confirms an attack and condemns it (Al Jazeera, Dec 22).",
-  "New: a drone strike in southern Iraq killed four, including three Iranians; Iran blames the US, which has not claimed it (Al Jazeera, Dec 22).",
-  "New: a Seattle snowstorm left about 350,000 without power and is moving east into holiday travel; Congress passed AI-chip export limits; Serbia's blast toll rose to 20.",
-  "Dropped for lack of new reporting: Kerch Bridge, Hezbollah rally and Macron visit, Tehran car blast follow-up, China MERS, Thai trafficking, Storm Diane, Sierra storm warnings, Hwy 1 slide work beyond Dec 23.",
-  "Not checked today: market feed was rate-limited (HTTP 429) and no verified Dec 21 market close was found."
+  "Update: the forecast for Thursday Dec 24 is now rain after 3 PM (quarter to half inch), then 0.75 to 1 inch Thursday night, with gusts to 32 mph, on top of the peak king tide (NWS forecast, Dec 23). Yesterday's text said rain after 10 AM.",
+  "Update: NWS Coastal Flood Warnings for San Francisco and the Bay shoreline now run to 3 PM Dec 26; the Peninsula coast near Pacifica stays at the lower Advisory (NWS, Dec 23).",
+  "New: KQED reports El Niño-fueled storms could bring major flooding around New Year's Eve, with NWS putting the chance of heavy precipitation Dec 29-31 at 60% or higher (KQED, Dec 22).",
+  "New: Trump says there is 'no immediate plan' for further military action against Iran after meeting Israeli PM Eisenkot; Al Jazeera notes a US blockade and sanctions are the main pressure (Dec 22-23).",
+  "New: Russian strikes killed at least 10 in Ukraine, including a mother and two daughters in Zaporizhzhia, the day before the Dec 24 Christmas pause (BBC, Dec 23).",
+  "New: China is reportedly weighing rare-earth export limits, up to a ban, in response to US AI-chip curbs (Guardian, Dec 23); Finnish jets shot down a suspected drone over central Finland (AP).",
+  "New: about 25,000 Kaiser nurses at 22 California sites struck for 48 hours from Dec 21; Kaiser says hospitals stay open (KTVU, CBS). It ends Wednesday morning.",
+  "Dropped for lack of new reporting: Cuba pressure, Serbia blast toll, Yemen/Taiz, UN interim chief, Barrick Pakistan mine, Hwy 1 Pescadero work (ended Dec 23 per Caltrans)."
  ],
  "coming_up": [
   {
-   "when": "Today – Sat Dec 26",
-   "date": "2026-12-22",
-   "level": "california",
-   "title": "Presidio, Fort Point and Marine Drive closed for king tides",
-   "detail": "San Francisco's northern shoreline closes Dec 22-26; Golden Gate Bridge traffic is not affected.",
-   "sources": [
-    {
-     "name": "KQED",
-     "url": "https://www.kqed.org/news/12114920/bay-area-under-extreme-flood-watch-next-week-as-king-tides-return"
-    },
-    {
-     "name": "KQED, Presidio closures",
-     "url": "https://www.kqed.org/news/12115376/san-franciscos-fort-point-and-presidios-coastal-roads-to-close-for-king-tides"
-    }
-   ]
-  },
-  {
-   "when": "Wed Dec 23, noon – Sat Dec 26, 3 PM",
+   "when": "Today – Sat Dec 26, 3 PM",
    "date": "2026-12-23",
    "level": "california",
-   "title": "Coastal Flood Warning, San Francisco and Bay shoreline",
-   "detail": "Higher tides and El Niño-raised water; Pacifica remains under the lower-level advisory.",
+   "title": "Coastal Flood Warnings for SF and the Bay shoreline",
+   "detail": "Fort Point and Presidio coastal roads are closed through Dec 26; Pacifica remains under the lower-level Advisory.",
    "sources": [
     {
      "name": "NWS alerts, California",
@@ -63,32 +46,15 @@
    ]
   },
   {
-   "when": "Thu Dec 24",
+   "when": "Thu Dec 24, rain after 3 PM",
    "date": "2026-12-24",
    "level": "pacifica",
-   "title": "Peak king tide, then rain after 10 AM",
-   "detail": "NWS forecasts an 80% chance of rain, a tenth to a quarter inch, with a high near 60; Pacifica expects impacts at or above November's.",
+   "title": "Peak king tide, then steady rain",
+   "detail": "NWS forecasts 90% chance of rain Thursday afternoon, 100% Thursday night with 0.75 to 1 inch and gusts to 32 mph.",
    "sources": [
     {
      "name": "NWS alerts, Pacifica",
      "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
-    },
-    {
-     "name": "Local report, Dec 21",
-     "url": "https://1001rss.com/article/4677397-pacifica-puts-coastal-reinforcements-to-the-test-as-king-tides-return"
-    }
-   ]
-  },
-  {
-   "when": "Tue Dec 23 – Wed Dec 24",
-   "date": "2026-12-23",
-   "level": "usa",
-   "title": "Storm moves from Rockies to Midwest and East; record holiday air travel",
-   "detail": "The FAA expects almost 50,000 flights on Wednesday; wind delays are possible at eastern hubs.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us"
     }
    ]
   },
@@ -96,12 +62,42 @@
    "when": "Dec 24 – Dec 26",
    "date": "2026-12-24",
    "level": "west",
-   "title": "Russia's announced Christmas pause in fighting in Ukraine",
-   "detail": "Moscow says it will observe it from 00:01 Dec 24 to 00:01 Dec 26 and will respond to violations; earlier truces were widely broken.",
+   "title": "Russia's announced Christmas pause in Ukraine",
+   "detail": "Moscow says it will pause strikes and warns of a response to violations; Russian attacks killed at least 10 on Dec 22-23.",
    "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo"
+    },
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
+    }
+   ]
+  },
+  {
+   "when": "Dec 24 – Dec 25",
+   "date": "2026-12-24",
+   "level": "california",
+   "title": "Winter Storm Watches for Lake Tahoe and the Eastern Sierra",
+   "detail": "Watches run from Thursday afternoon to Friday morning for Lake Tahoe, Lassen and Eastern Plumas counties; check chain controls before mountain trips.",
+   "sources": [
+    {
+     "name": "NWS alerts, California",
+     "url": "https://alerts.weather.gov/"
+    }
+   ]
+  },
+  {
+   "when": "Tue Dec 29 – Thu Dec 31",
+   "date": "2026-12-29",
+   "level": "california",
+   "title": "Possible heavy storms and flooding",
+   "detail": "NWS puts the chance of heavy precipitation at 60% or higher; a major statewide storm is possible around New Year's Eve.",
+   "sources": [
+    {
+     "name": "KQED",
+     "url": "https://www.kqed.org/news/12115382/el-nino-fueled-storms-could-cause-major-flooding-in-california-around-new-years-eve"
     }
    ]
   },
@@ -123,14 +119,14 @@
   {
    "id": "alerts",
    "status": "action",
-   "summary": "King-tide flooding peaks around Dec 24; no FEMA IPAWS alerts.",
+   "summary": "King tides peak Dec 24 with rain behind them; no FEMA IPAWS alerts.",
    "items": [
     {
      "id": "alerts-kingtide",
      "tag": "ACTION",
      "severity": "hazard",
-     "title": "King-tide flooding peaks around Dec 24; Coastal Flood Advisory to Dec 26",
-     "detail": "NWS keeps a Coastal Flood Advisory for the Peninsula coast to 3 PM Dec 26 plus a Beach Hazards Statement to 3 AM Dec 24, warning some roads may close. Pacifica says the tides will be higher than November's, when the pier collapsed and 14 homes were evacuated; officials urged residents with mobility limits to plan ahead or stay elsewhere this week.",
+     "title": "King-tide peak Thursday, then rain; Coastal Flood Advisory to Dec 26",
+     "detail": "NWS keeps a Coastal Flood Advisory for the Peninsula coast to 3 PM Dec 26 and a Beach Hazards Statement to 3 AM Dec 24. Thursday's forecast now adds rain from 3 PM, up to an inch overnight, which could slow drainage on low streets just as the tide peaks. Pacifica has said this week's tides could exceed November's, when 14 homes were evacuated.",
      "trend": "rising",
      "confidence": "confirmed",
      "topic": "environment",
@@ -144,36 +140,58 @@
        "url": "https://www.nbcbayarea.com/news/local/pacifica-builds-temporary-berm-kings-tides/4193733/"
       },
       {
-       "name": "Local report, Dec 21",
-       "url": "https://1001rss.com/article/4677397-pacifica-puts-coastal-reinforcements-to-the-test-as-king-tides-return"
+       "name": "Patch",
+       "url": "https://patch.com/california/pacifica/temporary-barrier-built-protect-pacifica-homes-ahead-dangerous-surf-king-tides"
       }
      ],
-     "action": "By Wednesday night move cars and valuables off low streets near Beach Blvd and Sharp Park, check the city website for sandbag pickup, line up where you would go if asked to leave, and stay off the beach, seawall and berm. Never drive through standing water.",
-     "when": "Now – Sat Dec 26, 3 PM; peak about Thu Dec 24",
      "where": "Pacifica coast, Beach Blvd and Sharp Park",
      "lat": 37.61,
      "lon": -122.5,
-     "area": 2
+     "area": 2,
+     "when": "Now – Sat Dec 26, 3 PM; peak Thu Dec 24",
+     "action": "Today: move cars and valuables off low streets near Beach Blvd and Sharp Park, pick up sandbags if you are in a flood-prone spot, charge phones, and decide where you would go if asked to leave. Stay off the beach, seawall and berm, and never drive through standing water."
     }
    ]
   },
   {
    "id": "utilities",
    "status": "clear",
-   "summary": "No Pacifica outage or PSPS found; no DreamHost incident in the last 36 hours.",
-   "items": []
+   "summary": "No Pacifica outage or PSPS found; DreamHost reboot resolved Dec 22.",
+   "items": [
+    {
+     "id": "util-dreamhost",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "DreamHost emergency reboot of shared servers is complete",
+     "detail": "DreamHost restarted select Shared Hosting servers on Dec 22 and posted at 3:15 PM PST that all are back online and sites should load normally. No action needed unless a site still fails; then contact DreamHost support.",
+     "trend": "easing",
+     "confidence": "confirmed",
+     "topic": "infrastructure",
+     "sources": [
+      {
+       "name": "DreamHost status",
+       "url": "https://www.dreamhoststatus.com/"
+      }
+     ],
+     "where": "DreamHost",
+     "lat": 33.78,
+     "lon": -118.19,
+     "area": 1,
+     "when": "Dec 22"
+    }
+   ]
   },
   {
    "id": "roads",
    "status": "watch",
-   "summary": "Hwy 1 clear in Pacifica per Caltrans; shoreline streets may close in the tides.",
+   "summary": "Hwy 1 clear in Pacifica; shoreline streets may close in tides and rain.",
    "items": [
     {
      "id": "roads-hwy1",
      "tag": "INFO",
      "severity": "low",
-     "title": "Hwy 1 clear in Pacifica; one-way slide repair near Pescadero through Dec 23",
-     "detail": "Caltrans lists no work inside Pacifica. NWS says some coastal roads may close during the tides, so allow extra time near Beach Blvd.",
+     "title": "No Caltrans work listed on Hwy 1 in Pacifica; shoreline streets may close",
+     "detail": "Caltrans lists no Pacifica work today; the one-way slide repair near Pescadero ended Dec 23. NWS says some coastal roads may close during the tides, so allow extra time near Beach Blvd and use Hwy 1 or Skyline Blvd (Hwy 35) as alternates.",
      "trend": "steady",
      "confidence": "confirmed",
      "topic": "infrastructure",
@@ -187,39 +205,64 @@
        "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
       }
      ],
-     "when": "Through Dec 23",
-     "where": "Hwy 1 near Pescadero",
-     "lat": 37.25,
-     "lon": -122.38,
-     "area": 1
+     "where": "Hwy 1, Pacifica",
+     "lat": 37.61,
+     "lon": -122.49,
+     "area": 1,
+     "when": "Dec 23-26"
     }
    ]
   },
   {
    "id": "health",
    "status": "watch",
-   "summary": "Air quality good (AQI 33); one Calif.-made salad recall.",
+   "summary": "Air quality good (AQI 35); two California-made food recalls; Kaiser nurse strike ends today.",
    "items": [
     {
-     "id": "health-spring-mix",
+     "id": "health-recalls",
      "tag": "INFO",
      "severity": "low",
-     "title": "organicgirl 16-oz Baby Spring Mix recalled for possible Listeria",
-     "detail": "The Salinas company is recalling 400 cases. Check any organicgirl baby spring mix at home and throw out or return suspect packages.",
+     "title": "Allergen recalls: Church Brothers salad kit (egg), California Snax hummus (sesame)",
+     "detail": "Church Brothers Farms of Salinas is recalling 295 cases of Little Gems Salad Kit, Champagne for undeclared egg, and California Snax is recalling four hummus flavors for undeclared sesame. Check your fridge if anyone has egg or sesame allergies.",
      "trend": "new",
      "confidence": "confirmed",
      "topic": "health",
      "sources": [
       {
        "name": "FDA recalls",
-       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk"
+       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
       }
      ],
-     "when": "Announced Dec 19",
      "where": "California",
      "lat": 36.68,
      "lon": -121.66,
-     "area": 3
+     "area": 3,
+     "when": "Announced Dec 22"
+    },
+    {
+     "id": "health-kaiser",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Kaiser nurses' 48-hour strike ends Wednesday morning",
+     "detail": "About 25,000 nurses at 22 California Kaiser sites began striking Dec 21; Kaiser says hospitals and offices stay open. If you have a Kaiser appointment, confirm it before you go.",
+     "trend": "easing",
+     "confidence": "confirmed",
+     "topic": "health",
+     "sources": [
+      {
+       "name": "KTVU",
+       "url": "https://www.ktvu.com/news/25k-kaiser-nurses-strike-over-unsafe-use-ai"
+      },
+      {
+       "name": "KQED",
+       "url": "https://ww2.kqed.org/news/2026/12/22/thousands-of-california-nurses-on-strike-over-ai-concerns-staffing/"
+      }
+     ],
+     "where": "Kaiser sites, California",
+     "lat": 37.78,
+     "lon": -122.4,
+     "area": 3,
+     "when": "Dec 21-23"
     }
    ]
   },
@@ -232,30 +275,30 @@
  ],
  "readiness": {
   "default": {
-   "task": "Charge phones and battery packs and put the flashlight and weather radio by the door before Wednesday night.",
-   "why": "King-tide flooding peaks Thursday and could close shoreline roads or prompt evacuations."
+   "task": "Charge phones and battery packs and put the flashlight and weather radio by the door tonight.",
+   "why": "The king tide peaks Thursday and heavy rain follows that night, so shoreline roads could close or power could flicker."
   },
   "3d": {
-   "task": "Fill the car's fuel tank and top up drinking water before Wednesday.",
-   "why": "Shoreline road closures are possible through Dec 26."
+   "task": "Fill the car's fuel tank and top up drinking water today.",
+   "why": "Road closures near the shore are possible through Dec 26, and a larger storm is possible Dec 29-31."
   },
   "3w": {
-   "task": "Check that your go-bag has medications, copies of ID and a phone charger.",
+   "task": "Check that the go-bag has medications, copies of ID and a phone charger.",
    "why": "Pacifica evacuated homes after the November tides."
   }
  },
  "ladder": [
   {
    "level": "pacifica",
-   "summary": "City built a berm; pier remains closed.",
+   "summary": "City berm in place; pier remains closed.",
    "items": [
     {
      "id": "pac-berm",
      "tag": "INFO",
      "severity": "hazard",
-     "title": "Pacifica finishes 6-ft temporary berm; pier stays closed",
-     "detail": "The 1,000-ft berm of boulders, sandbags and sand sits just south of the pier. The city says it cannot stop all flooding and waves, and one resident worries about the area north of the pier.",
-     "trend": "new",
+     "title": "Pacifica's 6-ft temporary berm and sandbag sites are the main defence this week",
+     "detail": "The 1,000-ft berm sits south of the pier at the Beach Blvd and Clarendon Rd gap. The city says it cannot stop all flooding and waves; sandbag distribution is available. No new reports since Dec 21 on the area north of the pier.",
+     "trend": "steady",
      "confidence": "confirmed",
      "topic": "infrastructure",
      "sources": [
@@ -264,29 +307,29 @@
        "url": "https://www.nbcbayarea.com/news/local/pacifica-builds-temporary-berm-kings-tides/4193733/"
       },
       {
-       "name": "Local report, Dec 21",
-       "url": "https://1001rss.com/article/4677397-pacifica-puts-coastal-reinforcements-to-the-test-as-king-tides-return"
+       "name": "Patch",
+       "url": "https://patch.com/california/pacifica/temporary-barrier-built-protect-pacifica-homes-ahead-dangerous-surf-king-tides"
       }
      ],
-     "when": "This week",
      "where": "Beach Blvd, Pacifica Pier",
      "lat": 37.595,
      "lon": -122.502,
-     "area": 1
+     "area": 1,
+     "when": "This week"
     }
    ]
   },
   {
    "level": "california",
-   "summary": "Bay coast flood warnings and a Central Valley freeze.",
+   "summary": "Bay flood warnings, Sierra watches, a stormy pattern building.",
    "items": [
     {
      "id": "ca-kingtide",
      "tag": "WATCH",
      "severity": "hazard",
-     "title": "Coastal Flood Warnings for San Francisco, the Bay shoreline, Monterey Bay and Southern California",
-     "detail": "NWS warnings start noon Dec 23 for SF and the Bay shoreline (to Dec 26) and run to Dec 25 for Orange and San Diego coasts. Fort Point and the Presidio's coastal roads close Dec 22-26.",
-     "trend": "rising",
+     "title": "Coastal Flood Warnings for San Francisco, the Bay, Monterey Bay and Southern California",
+     "detail": "NWS warnings for SF and the Bay shoreline now run to 3 PM Dec 26; Orange and San Diego coasts to Dec 25. Fort Point and the Presidio's coastal roads are closed through Dec 26.",
+     "trend": "steady",
      "confidence": "confirmed",
      "topic": "environment",
      "sources": [
@@ -295,23 +338,45 @@
        "url": "https://alerts.weather.gov/"
       },
       {
-       "name": "KQED, Presidio closures",
+       "name": "KQED",
        "url": "https://www.kqed.org/news/12115376/san-franciscos-fort-point-and-presidios-coastal-roads-to-close-for-king-tides"
       }
      ],
-     "action": "If you plan to drive or walk the SF waterfront Dec 23-26, check road and park closures first.",
-     "when": "Dec 23-26",
      "where": "SF Bay shore and CA coast",
      "lat": 37.8,
      "lon": -122.47,
-     "area": 3
+     "area": 3,
+     "when": "Dec 23-26",
+     "action": "If you plan to drive or walk the SF waterfront through Dec 26, check road and park closures first."
     },
     {
-     "id": "ca-freeze",
+     "id": "ca-nye-storms",
+     "tag": "WATCH",
+     "severity": "hazard",
+     "title": "El Niño storms could bring major flooding around New Year's Eve",
+     "detail": "KQED says the storm door opens late this week; NWS gives a 60% or higher chance of heavy precipitation Dec 29-31 and a second strong storm could follow within about a day. Concerns are urban and flash flooding and some wind damage.",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "KQED",
+       "url": "https://www.kqed.org/news/12115382/el-nino-fueled-storms-could-cause-major-flooding-in-california-around-new-years-eve"
+      }
+     ],
+     "where": "Northern California",
+     "lat": 38.0,
+     "lon": -122.5,
+     "area": 4,
+     "when": "Dec 29-31",
+     "action": "If it firms up, check drains and gutters, restock water and batteries, and avoid travel on storm days."
+    },
+    {
+     "id": "ca-sierra",
      "tag": "INFO",
      "severity": "hazard",
-     "title": "Freezing nights for the Central Valley and Southern California",
-     "detail": "NWS has a Freeze Warning for parts of the Merced-Madera area to Dec 23, an Extreme Cold Watch for the southern Salinas Valley tonight, and Freeze Warnings for the Imperial Valley through Dec 25.",
+     "title": "Winter Storm Watches for Tahoe and the Eastern Sierra; Siskiyou and Trinity",
+     "detail": "NWS Reno has Winter Storm Watches from Thursday afternoon to Friday morning for Lake Tahoe and Eastern Plumas, and NWS has High Wind Watches for Del Norte and Siskiyou. Freeze and extreme-cold warnings ease this morning in the Central Valley and Salinas Valley.",
      "trend": "new",
      "confidence": "confirmed",
      "topic": "environment",
@@ -321,313 +386,343 @@
        "url": "https://alerts.weather.gov/"
       }
      ],
-     "where": "Central Valley, Salinas Valley",
-     "lat": 36.7,
-     "lon": -120.4,
-     "area": 3
+     "where": "Sierra Nevada and North State",
+     "lat": 39.1,
+     "lon": -120.2,
+     "area": 3,
+     "when": "Dec 24-25"
     }
    ]
   },
   {
    "level": "usa",
-   "summary": "Seattle snowstorm heads east; Cuba tension.",
+   "summary": "Holiday storms; Eisenkot-Trump talks; chip-curb fallout.",
    "items": [
     {
      "id": "us-storm",
      "tag": "WATCH",
      "severity": "hazard",
-     "title": "Seattle snowstorm leaves 350,000 without power and moves east into peak holiday travel",
-     "detail": "About 5 inches of snow closed Seattle's roads and airport lanes; the storm reaches the Rockies and Plains Dec 23, then the Midwest and East. The FAA expects almost 50,000 flights Wednesday.",
-     "trend": "rising",
+     "title": "Winter storms threaten peak holiday travel",
+     "detail": "BBC reports powerful storms bringing heavy rain and snow across much of the US this week. The FAA expects almost 50,000 flights Wednesday, and delays are likely at eastern hubs.",
+     "trend": "steady",
      "confidence": "confirmed",
      "topic": "environment",
      "sources": [
       {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us"
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o"
       },
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo"
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us"
       }
      ],
-     "action": "If you or family fly or drive through the Pacific Northwest, Midwest or East Dec 22-25, check airline notices and consider travelling earlier.",
-     "when": "Dec 22-25",
-     "where": "Seattle to the East Coast",
-     "lat": 42.0,
+     "where": "Rockies to the East Coast",
+     "lat": 41.0,
      "lon": -95.0,
-     "area": 5
+     "area": 5,
+     "when": "Dec 22-25",
+     "action": "If you or family fly or drive east, check airline and road status the evening before and consider leaving earlier."
     },
     {
-     "id": "us-cuba",
-     "tag": "WATCH",
-     "severity": "elevated",
-     "title": "US pressure on Cuba keeps building; a senior Democrat warns against invasion",
-     "detail": "The Guardian reports hundreds of US troops sent for training and new sanctions, and BBC quotes the incoming Senate Armed Services chair calling a possible invasion an 'invitation to disaster'. No decision has been announced.",
-     "trend": "steady",
-     "confidence": "likely",
+     "id": "us-somali",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "DHS orders Somali refugees to leave by Feb 15 or face deportation",
+     "detail": "Homeland Security Secretary Markwayne Mullin announced the deadline on Tuesday. The effect is on Somali refugees and their communities; no household action is needed.",
+     "trend": "new",
+     "confidence": "confirmed",
      "topic": "political",
      "sources": [
       {
        "name": "Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo"
+       "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported"
       }
      ],
-     "action": "Nothing now; if you have travel to Cuba, check the State Department advisory.",
-     "when": "Ongoing",
-     "where": "Cuba",
-     "lat": 21.5,
-     "lon": -79.0,
-     "area": 4
+     "where": "United States",
+     "lat": 39.8,
+     "lon": -98.6,
+     "area": 5,
+     "when": "Dec 22"
     }
    ]
   },
   {
    "level": "west",
-   "summary": "Gaza strikes, a holiday pause in Ukraine, Serbia toll up.",
+   "summary": "Ukraine strikes before truce; Gaza strikes; Finland drone.",
    "items": [
     {
-     "id": "west-gaza",
+     "id": "west-ukraine",
      "tag": "WATCH",
-     "severity": "watch",
-     "title": "Israeli strikes in Gaza kill seven after Eisenkot meets the Board of Peace",
-     "detail": "Israel says it targeted Hamas fighters; one strike killed a child sheltering in a UN building. Hamas has called Eisenkot's vow to keep troops in Gaza a disregard of the agreed plan.",
-     "trend": "steady",
+     "severity": "elevated",
+     "title": "Russian strikes kill at least 10 in Ukraine the day before the Christmas pause",
+     "detail": "The dead include a mother and her two daughters in Zaporizhzhia, and a sustained attack on Kyiv cut power to thousands. Russia says its pause runs Dec 24-26 and warns of a response to violations; earlier truces were widely broken.",
+     "trend": "new",
      "confidence": "confirmed",
      "topic": "conflict",
      "sources": [
       {
        "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
+       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo"
       },
       {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats"
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/article/russian-missile-barrages-kill-civilians-in-22594802.php"
       }
      ],
-     "action": "Nothing now; watch for a breakdown of the ceasefire.",
-     "when": "Dec 21",
-     "where": "Gaza",
-     "lat": 31.45,
-     "lon": 34.4,
-     "area": 3
+     "where": "Zaporizhzhia and Kyiv, Ukraine",
+     "lat": 48.0,
+     "lon": 34.0,
+     "area": 4,
+     "when": "Dec 22-23",
+     "action": "Nothing now; watch whether the Dec 24 pause holds."
     },
     {
-     "id": "west-ukraine",
+     "id": "west-finland",
      "tag": "INFO",
      "severity": "watch",
-     "title": "Russia says it will pause fighting in Ukraine Dec 24-26",
-     "detail": "The Defence Ministry announced the pause, saying any Ukrainian violation will get a proportional response. Ukraine's General Staff counted more than 10,700 Russian violations of an earlier spring truce.",
-     "trend": "steady",
+     "title": "Finnish jets shoot down a suspected drone over central Finland",
+     "detail": "The air force says it tracked the drone until it could be downed over an area with little risk to civilians. Its origin is not stated.",
+     "trend": "new",
      "confidence": "likely",
      "topic": "conflict",
      "sources": [
       {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/article/finnish-fighter-jets-shoot-down-suspected-drone-22594862.php"
       }
      ],
-     "when": "Dec 24-26",
-     "where": "Ukraine",
-     "lat": 48.4,
-     "lon": 31.2,
-     "area": 4
+     "where": "Central Finland",
+     "lat": 62.9,
+     "lon": 25.7,
+     "area": 3,
+     "when": "Dec 23"
     },
     {
-     "id": "west-serbia",
+     "id": "west-gaza",
      "tag": "INFO",
      "severity": "watch",
-     "title": "Death toll from Serbia's explosives factory blasts rises to 20",
-     "detail": "Serbian authorities say 20 died in the Dec 12 blasts near Belgrade; Eurojust is helping compare the case with suspected sabotage elsewhere. The cause is not established.",
-     "trend": "rising",
+     "title": "Israeli strikes kill at least five in Gaza as Trump backs Israel's line on Hamas",
+     "detail": "Al Jazeera reports at least five killed Wednesday. After meeting Eisenkot, Trump backed Israel on disarming Hamas; the ceasefire framework remains strained.",
+     "trend": "steady",
      "confidence": "confirmed",
-     "topic": "public-safety",
+     "topic": "conflict",
      "sources": [
       {
-       "name": "SFGate/AP",
-       "url": "https://www.sfgate.com/news/world/article/death-toll-from-serbia-s-explosives-factory-22593010.php"
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza"
       },
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
+       "name": "Al Jazeera, Trump-Eisenkot takeaways",
+       "url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting"
       }
      ],
-     "where": "Serbia",
-     "lat": 44.8,
-     "lon": 20.5,
-     "area": 3
+     "where": "Gaza",
+     "lat": 31.45,
+     "lon": 34.4,
+     "area": 3,
+     "when": "Dec 22-23"
     }
    ]
   },
   {
    "level": "asia",
-   "summary": "US passes AI-chip curbs; China warns of countermeasures.",
+   "summary": "China weighs rare-earth curbs; Pakistan strike in Afghanistan; Kim nuclear call.",
    "items": [
     {
-     "id": "asia-chips",
+     "id": "asia-rare",
      "tag": "WATCH",
      "severity": "watch",
-     "title": "Congress passes AI-chip export limits; Beijing threatens countermeasures",
-     "detail": "China's Commerce Ministry and the European Commission criticised the bill. The effect for households would be on tech prices and trade, not safety.",
-     "trend": "new",
-     "confidence": "confirmed",
+     "title": "China reportedly weighs rare-earth export ban in response to US AI-chip curbs",
+     "detail": "The Guardian reports Beijing is considering new restrictions, up to a ban; this is a report, not an announcement. China warned of countermeasures if the US enacts the chip rules; any effect on households would be on electronics and EV prices over months.",
+     "trend": "rising",
+     "confidence": "likely",
      "topic": "economy",
      "sources": [
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+       "name": "Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-con"
       }
      ],
-     "action": "Nothing now; watch for Chinese trade retaliation.",
-     "when": "Dec 22",
      "where": "China, US",
      "lat": 35.0,
      "lon": 105.0,
-     "area": 4
+     "area": 4,
+     "when": "Dec 22-23",
+     "action": "Nothing now; watch for a formal Chinese announcement."
     },
     {
-     "id": "asia-pakistan",
-     "tag": "INFO",
+     "id": "asia-pak",
+     "tag": "WATCH",
      "severity": "watch",
-     "title": "Barrick suspends a Pakistan mine after a deadly attack",
-     "detail": "The Canadian miner declared force majeure; Pakistan says it has evidence against India and Afghanistan, which those countries are not confirmed to have answered.",
+     "title": "Taliban say a Pakistani attack in Afghanistan killed 12, mostly women and children",
+     "detail": "Reported by Al Jazeera citing the Taliban government; Pakistan's account was not in the report. It follows Pakistan's accusations after a deadly attack on a mine last week.",
      "trend": "new",
      "confidence": "likely",
      "topic": "conflict",
      "sources": [
       {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack?traffic_source=rss"
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-ta"
       }
      ],
-     "where": "Pakistan",
-     "lat": 29.0,
-     "lon": 65.0,
-     "area": 3
+     "where": "Afghanistan–Pakistan border",
+     "lat": 33.5,
+     "lon": 69.0,
+     "area": 3,
+     "when": "Dec 23",
+     "action": "Nothing now."
+    },
+    {
+     "id": "asia-nk",
+     "tag": "INFO",
+     "severity": "watch",
+     "title": "Kim calls for further expansion of North Korea's nuclear forces in 2027",
+     "detail": "The call came at the year-end party meeting after a year of intermediate-range missile tests meant to overwhelm South Korean and Japanese defences.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forc"
+      }
+     ],
+     "where": "North Korea",
+     "lat": 39.9,
+     "lon": 127.0,
+     "area": 4,
+     "when": "Dec 22"
     }
    ]
   },
   {
    "level": "world",
-   "summary": "Iran strikes at Kuwait, Iraq drone strike, Hormuz.",
+   "summary": "Iran: no immediate new strikes, but Gulf tension persists; Lebanon unrest.",
    "items": [
     {
-     "id": "w-kuwait",
+     "id": "w-iran",
      "tag": "WATCH",
      "severity": "critical",
-     "title": "Iran says it hit a US Patriot site in Kuwait; Kuwait confirms attack and condemns it",
-     "detail": "The IRGC says missiles hit Ali Al Salem air base after a failed US attack near Jask; sirens sounded across Kuwait and no casualties are reported. It is the fourth attack on Kuwait since mid-November, and a US official called the IRGC's Dec 14 damage claims false.",
-     "trend": "rising",
-     "confidence": "likely",
-     "topic": "conflict",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss"
-      }
-     ],
-     "action": "Nothing now; if you have family or travel plans in the Gulf, check State Department advisories.",
-     "when": "Dec 22",
-     "where": "Ali Al Salem, Kuwait",
-     "lat": 29.35,
-     "lon": 47.52,
-     "area": 4
-    },
-    {
-     "id": "w-iraq",
-     "tag": "WATCH",
-     "severity": "elevated",
-     "title": "Drone strike in southern Iraq kills four; Iran blames the US",
-     "detail": "Axios cites US officials saying US forces did it; no on-record US statement. Iran called it terrorism and Iraq's prime minister ordered an investigation, after a chemist's death near Tehran a day earlier.",
+     "title": "Trump: 'no immediate plan' for new Iran strikes; blockade and sanctions continue",
+     "detail": "After meeting Israeli PM Eisenkot at Mar-a-Lago, Trump said no action is planned now but the US could act unless Tehran effectively surrenders. Al Jazeera says Washington and Israel appear to be shifting to blockade, sanctions and covert pressure; Iran shut state offices a third time this month over an energy shortage.",
      "trend": "new",
-     "confidence": "likely",
+     "confidence": "confirmed",
      "topic": "conflict",
      "sources": [
       {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi"
+       "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran"
       },
       {
-       "name": "SFGate/AP",
-       "url": "https://www.sfgate.com/news/world/article/iran-blames-us-for-a-rare-drone-strike-in-iraq-22592998.php"
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
       }
      ],
-     "action": "Nothing now; watch for Iranian retaliation.",
-     "when": "Dec 21",
-     "where": "Dhi Qar, Iraq",
-     "lat": 31.0,
-     "lon": 46.3,
-     "area": 3
+     "where": "Iran and the Gulf",
+     "lat": 29.5,
+     "lon": 52.0,
+     "area": 5,
+     "when": "Dec 22-23",
+     "action": "Nothing now; if you have Gulf travel, check State Department advisories."
     },
     {
      "id": "w-hormuz",
      "tag": "WATCH",
      "severity": "elevated",
-     "title": "US blockade of Iranian ports and attacks on Hormuz shipping continue",
-     "detail": "Al Jazeera reports Iran says it is breaking the US blockade in stages while attacks on ships near the strait intensify; Iran's offices closed a third time this month to save energy. I could not confirm a December oil price today.",
+     "title": "Tanker attacks near Hormuz and Basra continue",
+     "detail": "UKMTO reports an unidentified projectile hit a tanker near Iraq's Basra Oil Terminal, and a separate incident was reported in the Gulf of Oman on Tuesday. Today's oil prices could not be retrieved (market feed rate-limited).",
      "trend": "steady",
      "confidence": "likely",
      "topic": "energy",
      "sources": [
       {
        "name": "Al Jazeera",
-       "url": "https://aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade"
-      },
-      {
-       "name": "Al Jazeera, Kuwait report",
-       "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss"
+       "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran"
       }
      ],
-     "action": "Nothing now; if gasoline prices jump, top up the tank early.",
-     "when": "Ongoing",
-     "where": "Strait of Hormuz",
+     "where": "Strait of Hormuz, Basra",
      "lat": 26.5,
      "lon": 56.3,
-     "area": 4
+     "area": 4,
+     "when": "Dec 22",
+     "action": "Nothing now; if California gasoline prices jump, top up the tank early."
     },
     {
-     "id": "w-yemen",
-     "tag": "INFO",
-     "severity": "elevated",
-     "title": "Saudi-led coalition strikes Houthi targets as the UN warns of famine in Taiz",
-     "detail": "Fighting is intensifying around the besieged city; UNICEF says 12.2 million children need aid.",
-     "trend": "new",
-     "confidence": "confirmed",
-     "topic": "conflict",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss"
-      }
-     ],
-     "where": "Taiz, Yemen",
-     "lat": 13.58,
-     "lon": 44.02,
-     "area": 3
-    },
-    {
-     "id": "w-un",
-     "tag": "INFO",
-     "severity": "low",
-     "title": "UN Security Council backs an interim secretary-general, Catherine Pollard",
-     "detail": "Deadlock among major powers has left the UN without a permanent chief.",
-     "trend": "new",
+     "id": "w-lebanon",
+     "tag": "WATCH",
+     "severity": "watch",
+     "title": "Hezbollah supporters block roads in Beirut; Christmas tree burned",
+     "detail": "Protests have run over three weeks since a Cabinet decision to send a Hezbollah explosives case to the top security court; Hezbollah denies involvement in the tree fire. Lebanon's second international airport opened to commercial flights Wednesday.",
+     "trend": "rising",
      "confidence": "confirmed",
      "topic": "political",
      "sources": [
       {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/article/a-beirut-christmas-tree-was-torched-as-hezbollah-22594854.php"
+      },
+      {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss"
+       "url": "https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon"
       }
      ],
-     "where": "United Nations",
-     "lat": 40.75,
-     "lon": -73.97,
-     "area": 1
+     "where": "Beirut, Lebanon",
+     "lat": 33.89,
+     "lon": 35.5,
+     "area": 3,
+     "when": "Dec 23",
+     "action": "Nothing now; if you have travel to Lebanon, check the State Department advisory."
+    },
+    {
+     "id": "w-peru",
+     "tag": "INFO",
+     "severity": "hazard",
+     "title": "Second deadly mudslide in a week kills dozens in Peru",
+     "detail": "BBC links the rain to this year's strongest-ever El Niño; the same pattern is behind California's wet outlook.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo"
+      }
+     ],
+     "where": "Peru",
+     "lat": -12.0,
+     "lon": -75.0,
+     "area": 3,
+     "when": "Dec 23"
+    },
+    {
+     "id": "w-ebola",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Kenya declares itself Ebola-free after 42 days with no new cases",
+     "detail": "Kenya had nine cases and two deaths. The outbreak continues in Congo, where about half of over 13,000 infected since May have died.",
+     "trend": "easing",
+     "confidence": "confirmed",
+     "topic": "health",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o"
+      },
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/"
+      }
+     ],
+     "where": "Kenya, Congo",
+     "lat": -0.02,
+     "lon": 37.9,
+     "area": 3,
+     "when": "Dec 23"
     }
    ]
   }
@@ -680,6 +775,10 @@
   {
    "name": "SFGate/AP",
    "url": "https://www.sfgate.com/news/world/"
+  },
+  {
+   "name": "NPR",
+   "url": "https://www.npr.org/sections/world/"
   }
  ]
 }
