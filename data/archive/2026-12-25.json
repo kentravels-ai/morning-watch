@@ -25,7 +25,7 @@
   "Update: NWS now lists a Wind Advisory for the Peninsula coast from 10 PM tonight to 1 PM Saturday, and gives lower rain totals than yesterday: a half to three-quarters of an inch tonight and three-quarters to 1 inch Saturday (NWS, Dec 24-25). Yesterday's text said up to 1 to 2 inches Saturday.",
   "Update: The Ukraine Christmas truce took effect Wednesday night and both sides say it is holding despite accusations of violations; at least 17 to 20 were killed in Russian strikes just before it began (Al Jazeera, NPR, SFGate/AP, Dec 24-25).",
   "New: Caltrans lists full closures for emergency work on I-280 at San Bruno from Dec 28 to Dec 31 (Caltrans, feed of Dec 25).",
-  "New: Israel says a soldier captive in Gaza was most likely killed by Israeli strikes (Al Jazeera, SFGate/AP, Dec 25).",
+  "New: An Israeli army probe finds its own forces most likely killed a soldier held captive in Gaza (Al Jazeera, Dec 25).",
   "New: Bangladesh is on alert for Sheikh Hasina's possible return between Friday and Sunday; an Awami League weekend lockdown has been called (Al Jazeera, Dec 25).",
   "New: Trump says he will sign the AI chip export curbs on China, after Beijing warned of countermeasures (NPR, Dec 25; PBS/AP, Dec 22).",
   "New: Canada's cash-and-cyber warning is driving demand for small bills at ATMs (BBC, CTV, Dec 23-24); US-Cuba tensions are in the news (BBC, Dec 24).",
@@ -317,7 +317,7 @@
      "sources": [
       {
        "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo"
+       "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o"
       }
      ],
      "where": "US Northeast and Northwest",
@@ -338,7 +338,7 @@
      "sources": [
       {
        "name": "NPR",
-       "url": "https://www.npr.org/2026/12/25/trump-chip-bill"
+       "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
       },
       {
        "name": "PBS/AP",
@@ -363,7 +363,7 @@
      "sources": [
       {
        "name": "BBC",
-       "url": "https://www.bbc.co.uk/news"
+       "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do"
       }
      ],
      "where": "Cuba",
@@ -393,12 +393,12 @@
        "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning"
       },
       {
-       "name": "NPR",
-       "url": "https://www.npr.org/sections/world/"
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo"
       },
       {
        "name": "SFGate/AP",
-       "url": "https://www.sfgate.com/news/world/"
+       "url": "https://www.sfgate.com/news/world/article/russian-attack-kills-2-as-moscow-and-kyiv-trade-22597263.php"
       }
      ],
      "where": "Ukraine",
@@ -418,6 +418,10 @@
      "confidence": "confirmed",
      "topic": "cyber",
      "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo"
+      },
       {
        "name": "BNN Bloomberg",
        "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/23/warnings-of-cyber-disruptions-spur-demand-for-small-bills-at-canadian-atms/"
@@ -441,7 +445,7 @@
      "sources": [
       {
        "name": "SFGate/AP",
-       "url": "https://www.sfgate.com/news/world/"
+       "url": "https://www.sfgate.com/news/article/trump-questions-suspected-russian-sabotage-behind-22597163.php"
       }
      ],
      "where": "Serbia",
@@ -454,19 +458,15 @@
      "id": "west-gaza",
      "tag": "INFO",
      "severity": "watch",
-     "title": "Israel says captive soldier was most likely killed by Israeli strikes",
-     "detail": "Al Jazeera and SFGate/AP report Israel's finding on Christmas morning; full details were not available. Gaza's Christians marked Christmas under the strained ceasefire.",
+     "title": "Israeli army probe: captive soldier most likely killed by Israeli fire",
+     "detail": "Al Jazeera reports an Israeli army probe found its own forces most likely killed the soldier; full details were not available. Gaza's Christians marked Christmas under the strained ceasefire.",
      "trend": "new",
      "confidence": "likely",
      "topic": "conflict",
      "sources": [
       {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/"
-      },
-      {
-       "name": "SFGate/AP",
-       "url": "https://www.sfgate.com/news/world/"
+       "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza"
       }
      ],
      "where": "Gaza",
@@ -496,8 +496,8 @@
        "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return"
       },
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news"
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return"
       }
      ],
      "where": "Bangladesh",
@@ -540,7 +540,7 @@
      "sources": [
       {
        "name": "SFGate/AP",
-       "url": "https://www.sfgate.com/news/world/"
+       "url": "https://www.sfgate.com/news/world/article/japan-approves-a-record-82-8b-defense-budget-22597239.php"
       }
      ],
      "where": "Japan",
@@ -567,7 +567,7 @@
      "sources": [
       {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/"
+       "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
       }
      ],
      "where": "Sudan-Ethiopia border",
