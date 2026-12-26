@@ -1,43 +1,60 @@
 {
  "schema": 1,
- "date": "2026-12-25",
- "generated_at": "2026-12-25T05:30:00-08:00",
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T04:20:00-08:00",
  "overall": {
   "level": "serious",
-  "headline": "Christmas Day is dry and sunny in Pacifica, but a windy, rainy storm arrives tonight and Saturday while king-tide advisories continue; the Ukraine truce is holding.",
-  "bluf": "NWS now forecasts rain from about 9 PM tonight with gusts to 41 mph, a Wind Advisory from 10 PM tonight to 1 PM Saturday, and rain all day Saturday (three-quarters to 1 inch, gusts to 44 mph), on top of the Coastal Flood Advisory to 3 PM Saturday. No FEMA alerts, PG&E shutoffs or Pacifica road closures were found. Abroad, Russia and Ukraine accuse each other of violations but both say the Christmas truce is holding, and Bangladesh is bracing for ousted leader Sheikh Hasina's possible return this weekend."
+  "headline": "A wet, gusty storm is over Pacifica this morning with up to 2 inches of rain forecast; the Ukraine truce has ended and Russia struck Kyiv overnight.",
+  "bluf": "A Wind Advisory runs until 1 PM today, and NWS now forecasts 1 to 2 inches of rain with thunderstorms and gusts to 43 mph on top of the Coastal Flood Advisory (to 3 PM) and a High Surf Advisory from 4 PM. No FEMA alerts, PG&E shutoffs or Pacifica road closures were found. Abroad, the two-day Ukraine truce ended and Russia hit Kyiv, cutting water to large parts of the city, and Bangladesh braces for Sheikh Hasina's return on Monday."
  },
  "status": {
-  "local": {"level": "strained", "note": "Dry today; wind, rain and king tides tonight to Saturday."},
-  "regional": {"level": "strained", "note": "Bay coastal flood warnings to Sat; Sierra winter storm warnings."},
-  "world": {"level": "serious", "note": "Ukraine truce holding; Pakistan, Gaza and Bangladesh tense."}
+  "local": {
+   "level": "strained",
+   "note": "Storm today: rain, gusts, king tide, then high surf."
+  },
+  "regional": {
+   "level": "strained",
+   "note": "Bay coastal flood warnings to 3 PM; Sierra snow."
+  },
+  "world": {
+   "level": "serious",
+   "note": "Ukraine truce over; Ebola, Sudan, Bangladesh, Cuba tense."
+  }
  },
  "changes": [
-  "Update: NWS now lists a Wind Advisory for the Peninsula coast from 10 PM tonight to 1 PM Saturday, and gives lower rain totals than yesterday: a half to three-quarters of an inch tonight and three-quarters to 1 inch Saturday (NWS, Dec 24-25). Yesterday's text said up to 1 to 2 inches Saturday.",
-  "Update: The Ukraine Christmas truce took effect Wednesday night and both sides say it is holding despite accusations of violations; at least 17 to 20 were killed in Russian strikes just before it began (Al Jazeera, NPR, SFGate/AP, Dec 24-25).",
-  "New: Caltrans lists full closures for emergency work on I-280 at San Bruno from Dec 28 to Dec 31 (Caltrans, feed of Dec 25).",
-  "New: An Israeli army probe finds its own forces most likely killed a soldier held captive in Gaza (Al Jazeera, Dec 25).",
-  "New: Bangladesh is on alert for Sheikh Hasina's possible return between Friday and Sunday; an Awami League weekend lockdown has been called (Al Jazeera, Dec 25).",
-  "New: Trump says he will sign the AI chip export curbs on China, after Beijing warned of countermeasures (NPR, Dec 25; PBS/AP, Dec 22).",
-  "New: Canada's cash-and-cyber warning is driving demand for small bills at ATMs (BBC, CTV, Dec 23-24); US-Cuba tensions are in the news (BBC, Dec 24).",
-  "Dropped for lack of new reporting: Stormy outlook for Dec 29-31, Finland drone, Iran standoff, Houthi claims, Turkey S-400, Somali refugee ruling, DreamHost reboot (resolved Dec 22), Peru landslide toll."
+  "Update: NWS raised today's rain total to 1 to 2 inches (was three-quarters to 1 inch) with possible thunderstorms 10 AM to 1 PM and gusts to 43 mph; more rain Sunday night and Monday (NWS forecast, Dec 26).",
+  "Update: The Ukraine Christmas truce ended Friday; Russian missiles hit Kyiv overnight, killing one, wounding over a dozen and cutting water to large parts of the city (NPR, BBC, SFGate/AP, Dec 26).",
+  "Update: Hasina's Awami League now says she will cross a land border into Bangladesh Monday; police say 15,000 supporters rallied today, some blocking highways and throwing Molotov cocktails (Al Jazeera, SFGate/AP, Dec 26).",
+  "New: Ebola deaths in DR Congo pass 7,000 (Al Jazeera, Dec 26). New: Boko Haram killed 56 Chadian soldiers (Guardian, BBC, Dec 26). New: Pakistan banned Al Jazeera (BBC, Dec 26). New: 14 died in a Brazil retirement-home fire (BBC, Dec 26).",
+  "Update: Sudan calls alleged Ethiopian-backed RSF attacks a 'declaration of war'; Ethiopia rejects it (Al Jazeera, Dec 26). Update: A US Navy ship was seen near Cuba; China told the US to stop threatening Cuba (Al Jazeera, Dec 26).",
+  "Dropped for lack of new reporting: Canada cash warning, Serbia blasts, Japan defense budget, Pakistan funeral bombing toll, Bolivia miners, I-280 detail beyond the Caltrans feed."
  ],
  "coming_up": [
   {
-   "when": "Fri 10 PM – Sat 1 PM",
-   "date": "2026-12-25",
+   "when": "Sat Dec 26, until 1 PM",
+   "date": "2026-12-26",
    "level": "pacifica",
-   "title": "Wind Advisory on the Peninsula coast",
-   "detail": "Rain showers likely from about 9 PM Friday with gusts to 41 mph; Saturday gusts to 44 mph.",
-   "sources": [{"name": "NWS alerts, Pacifica", "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"}]
+   "title": "Wind Advisory and heavy rain on the Peninsula coast",
+   "detail": "Rain before 10 AM, possible thunderstorms 10 AM to 1 PM, rain again 1 to 5 PM; 1 to 2 inches possible, gusts to 43 mph.",
+   "sources": [
+    {
+     "name": "NWS alerts, Pacifica",
+     "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+    }
+   ]
   },
   {
    "when": "Sat Dec 26, until 3 PM",
    "date": "2026-12-26",
    "level": "pacifica",
-   "title": "Coastal Flood Advisory and Beach Hazards Statement end; rain Saturday",
-   "detail": "Rain is 100% likely Saturday before 2 PM, three-quarters to 1 inch; clearing Saturday night, sunny Sunday.",
-   "sources": [{"name": "NWS alerts, Pacifica", "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"}]
+   "title": "Coastal Flood Advisory and Beach Hazards Statement",
+   "detail": "King-tide flooding of low coastal roads is possible through mid-afternoon.",
+   "sources": [
+    {
+     "name": "NWS alerts, Pacifica",
+     "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+    }
+   ]
   },
   {
    "when": "Sat Dec 26, 4 PM – Sun 4 PM",
@@ -45,101 +62,146 @@
    "level": "pacifica",
    "title": "High Surf Advisory",
    "detail": "Large waves on the Peninsula coast; stay off rocks, jetties and the pier.",
-   "sources": [{"name": "NWS alerts, Pacifica", "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"}]
+   "sources": [
+    {
+     "name": "NWS alerts, Pacifica",
+     "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+    }
+   ]
   },
   {
-   "when": "Dec 25 – Dec 27",
-   "date": "2026-12-26",
+   "when": "Sun night – Mon Dec 28",
+   "date": "2026-12-27",
+   "level": "pacifica",
+   "title": "More rain: a quarter inch Sunday night, three-quarters to 1 inch Monday",
+   "detail": "Sunday is mostly sunny with a high near 60 before rain returns after 4 AM Monday.",
+   "sources": [
+    {
+     "name": "NWS alerts, Pacifica",
+     "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+    }
+   ]
+  },
+  {
+   "when": "Mon Dec 28",
+   "date": "2026-12-28",
    "level": "asia",
-   "title": "Possible Hasina return to Bangladesh; Awami League weekend lockdown",
-   "detail": "She told supporters Friday to Sunday; her spokesperson says no date is official. Officials say she would be arrested on arrival.",
-   "sources": [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return"}]
+   "title": "Hasina says she will return to Bangladesh by land",
+   "detail": "Her party urged supporters to gather at the border crossing; authorities have said she faces arrest.",
+   "sources": [
+    {
+     "name": "SFGate/AP",
+     "url": "https://www.sfgate.com/news/world/article/bangladesh-s-ousted-leader-hasina-to-return-home-22597759.php"
+    }
+   ]
   },
   {
    "when": "Mon Dec 28 – Thu Dec 31",
    "date": "2026-12-28",
    "level": "pacifica",
    "title": "I-280 full closures at San Bruno for emergency work; Hwy 84 one-way at San Gregorio Dec 28-30",
-   "detail": "Caltrans lists I-280 full closures Dec 28 to 31 (hours not given in the feed). Allow extra time for trips toward SFO and the Peninsula.",
-   "sources": [{"name": "Caltrans QuickMap", "url": "https://quickmap.dot.ca.gov/"}]
+   "detail": "Caltrans lists full closures each day Dec 28 to 31 (hours not given in the feed). Allow extra time toward SFO and the Peninsula.",
+   "sources": [
+    {
+     "name": "Caltrans QuickMap",
+     "url": "https://quickmap.dot.ca.gov/"
+    }
+   ]
   }
  ],
  "home_front": [
   {
    "id": "alerts",
    "status": "action",
-   "summary": "Dry Christmas Day; wind, rain and king-tide advisories tonight to Saturday; no FEMA IPAWS alerts.",
+   "summary": "Storm and king tide today: wind to 1 PM, flood advisory to 3 PM, high surf from 4 PM; no FEMA alerts.",
    "items": [
     {
-     "id": "alerts-storm-kingtide",
+     "id": "alerts-storm-today",
      "tag": "ACTION",
      "severity": "hazard",
-     "title": "Windy, rainy storm tonight and Saturday on top of king-tide advisories",
-     "detail": "NWS has a Wind Advisory from 10 PM tonight to 1 PM Saturday, rain from about 9 PM (a half to three-quarters of an inch, gusts to 41 mph) and 100% rain Saturday (three-quarters to 1 inch, gusts to 44 mph). The Coastal Flood Advisory and Beach Hazards Statement run to Saturday afternoon, and a High Surf Advisory follows from 4 PM Saturday. Christmas Day itself is sunny with a high near 61. Pacifica's berm cannot stop all flooding.",
-     "trend": "steady",
+     "title": "Heavy rain, gusts and king-tide flooding today; high surf from 4 PM",
+     "detail": "NWS has a Wind Advisory until 1 PM, 100% rain with possible thunderstorms (1 to 2 inches, gusts to 43 mph), a Coastal Flood Advisory to 3 PM and a High Surf Advisory from 4 PM to Sunday 4 PM. The Peninsula coast, Beach Blvd and Sharp Park are most exposed; clearing tonight, mostly sunny Sunday.",
+     "trend": "rising",
      "confidence": "confirmed",
      "topic": "environment",
      "sources": [
-      {"name": "NWS alerts, Pacifica", "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"},
-      {"name": "Fox Weather", "url": "https://www.foxweather.com/weather-news/king-tides-return-west-coast-christmas-flood-travel"}
+      {
+       "name": "NWS alerts, Pacifica",
+       "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+      },
+      {
+       "name": "FEMA IPAWS (no active alerts)",
+       "url": "https://www.fema.gov/openfema-data-page/ipaws-archived-alerts-v1"
+      }
      ],
      "where": "Pacifica coast, Beach Blvd and Sharp Park",
      "lat": 37.61,
      "lon": -122.5,
      "area": 2,
-     "when": "Fri 9 PM – Sun Dec 27",
-     "action": "Before dark today: bring in or tie down patio items and trash bins, charge phones and battery packs, clear gutters and storm drains, and move cars off low streets near Beach Blvd and Sharp Park. Stay off the beach, seawall and pier, and never drive through standing water."
+     "when": "Now – Sun Dec 27, 4 PM",
+     "action": "Today: stay off the beach, seawall and pier, don't drive through standing water, keep phones charged, and move cars off low streets near Beach Blvd and Sharp Park until the 3 PM advisory ends."
     }
    ]
   },
   {
    "id": "utilities",
    "status": "clear",
-   "summary": "No Pacifica outage or PSPS found; no new DreamHost incidents.",
+   "summary": "No Pacifica outage or PSPS found; no current DreamHost incident.",
    "items": []
   },
   {
    "id": "roads",
    "status": "watch",
-   "summary": "No Hwy 1 work listed in Pacifica; windy, wet Saturday; I-280 closures Dec 28-31.",
+   "summary": "Wet, windy driving today; no Hwy 1 work listed in Pacifica; I-280 closures Dec 28-31.",
    "items": [
     {
-     "id": "roads-hwy1-280",
+     "id": "roads-wet-280",
      "tag": "WATCH",
      "severity": "low",
-     "title": "Wet, windy driving Saturday; I-280 full closures at San Bruno Dec 28-31",
-     "detail": "Caltrans lists no Pacifica work on Hwy 1, but NWS says some coastal roads may close in the advisory and strong wind can make driving difficult. Caltrans also lists emergency full closures on I-280 near San Bruno Dec 28-31 and one-way traffic on Hwy 84 at San Gregorio Dec 28-30.",
-     "trend": "new",
+     "title": "Wet, gusty roads today; I-280 full closures at San Bruno Dec 28-31",
+     "detail": "Caltrans lists no Pacifica work on Hwy 1, but NWS warns some coastal roads may close and gusts make high-profile driving difficult. Caltrans also lists emergency full closures on I-280 near San Bruno Dec 28-31 and one-way traffic on Hwy 84 at San Gregorio Dec 28-30.",
+     "trend": "steady",
      "confidence": "confirmed",
      "topic": "infrastructure",
      "sources": [
-      {"name": "Caltrans QuickMap", "url": "https://quickmap.dot.ca.gov/"},
-      {"name": "NWS alerts, Pacifica", "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"}
+      {
+       "name": "Caltrans QuickMap",
+       "url": "https://quickmap.dot.ca.gov/"
+      },
+      {
+       "name": "NWS alerts, Pacifica",
+       "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+      }
      ],
      "where": "Hwy 1 Pacifica; I-280 San Bruno",
      "lat": 37.63,
      "lon": -122.43,
      "area": 2,
-     "when": "Sat Dec 26; Dec 28-31",
-     "action": "If Beach Blvd or Hwy 1 floods, use Skyline Blvd (Hwy 35) and avoid high-profile-vehicle driving in the gusts; check QuickMap before any I-280 trip Dec 28-31."
+     "when": "Today; Dec 28-31",
+     "action": "If Beach Blvd or Hwy 1 floods, use Skyline Blvd (Hwy 35); check QuickMap before any I-280 trip Dec 28-31."
     }
    ]
   },
   {
    "id": "health",
    "status": "clear",
-   "summary": "Air quality good (AQI 40); two California allergen recalls still open.",
+   "summary": "Air quality good (AQI 36); no new California recalls found.",
    "items": [
     {
-     "id": "health-recalls",
+     "id": "health-recall-egg",
      "tag": "INFO",
      "severity": "low",
-     "title": "California recalls: Church Brothers salad kit (egg), California Snax hummus (sesame)",
-     "detail": "FDA notices posted Dec 22 remain open: Church Brothers Farms of Salinas recalled 295 cases of Little Gems Salad Kit, Champagne (undeclared egg), and California Snax recalled hummus flavors (undeclared sesame). Check the fridge if anyone has these allergies. No new California recall was posted in the last day.",
+     "title": "Church Brothers salad kit recall (undeclared egg) still open",
+     "detail": "FDA's Dec 22 notice for 295 cases of Little Gems Salad Kit, Champagne, from Salinas remains in effect. No new reports since Dec 22; check the fridge if anyone has an egg allergy.",
      "trend": "steady",
      "confidence": "confirmed",
      "topic": "health",
-     "sources": [{"name": "FDA recalls", "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"}],
+     "sources": [
+      {
+       "name": "FDA recalls",
+       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+      }
+     ],
      "where": "California",
      "lat": 36.68,
      "lon": -121.66,
@@ -157,330 +219,466 @@
  ],
  "readiness": {
   "default": {
-   "task": "Tie down or bring in patio items and charge phones and battery packs before dark.",
-   "why": "A Wind Advisory starts at 10 PM tonight with gusts to 41 to 44 mph and heavy rain Saturday."
+   "task": "Keep phones and battery packs charged and a flashlight handy before more rain Monday.",
+   "why": "Today's storm and Monday's rain could bring brief outages or flooded streets."
   },
   "3d": {
-   "task": "Fill the car's fuel tank and check that your drinking water is topped up.",
-   "why": "Coastal roads could close Saturday and more wet weather may follow."
+   "task": "Top off the car's fuel tank and check drinking water.",
+   "why": "Another storm Monday and I-280 closures Dec 28-31 could complicate trips."
   },
   "3w": {
-   "task": "Check that the go-bag has medications, copies of ID and a phone charger.",
-   "why": "The mayor has asked residents to keep go-bags ready during the king tides."
+   "task": "Check that the go-bag has medications, ID copies and a phone charger.",
+   "why": "King tides and heavy rain make a quick leave-the-house plan worth rehearsing."
   }
  },
  "ladder": [
   {
    "level": "pacifica",
-   "summary": "City berm in place; no new city notices found.",
+   "summary": "Storm day on the coast; no new city notices found.",
    "items": [
     {
-     "id": "pac-berm",
+     "id": "pac-bluff-surf",
      "tag": "INFO",
      "severity": "hazard",
-     "title": "Calm seas Wednesday, but Pacifica's berm and sandbags stay in place for the weekend peak",
-     "detail": "NBC Bay Area reported on Dec 23 that the ocean was unusually calm and waves rarely reached the seawall, and the mayor urged residents to keep go-bags ready. Fox Weather says the worst flooding is expected late Christmas night into Saturday. No Pacifica evacuation order or city notice was found today.",
+     "title": "Coastal exposure rises with today's king tide and storm surf",
+     "detail": "Fox Weather and NWS point to the highest water late Christmas night into Saturday afternoon, with surf building again from 4 PM. No Pacifica evacuation order or city notice was found this morning.",
      "trend": "steady",
      "confidence": "likely",
      "topic": "environment",
      "sources": [
-      {"name": "NBC Bay Area", "url": "https://www.nbcbayarea.com/news/local/pacifica-flood-concerns-king-tides/4195078/"},
-      {"name": "Fox Weather", "url": "https://www.foxweather.com/weather-news/king-tides-return-west-coast-christmas-flood-travel"}
+      {
+       "name": "Fox Weather",
+       "url": "https://www.foxweather.com/weather-news/king-tides-return-west-coast-christmas-flood-travel"
+      },
+      {
+       "name": "NWS alerts, Pacifica",
+       "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+      }
      ],
      "where": "Beach Blvd, Pacifica Pier",
      "lat": 37.595,
      "lon": -122.502,
      "area": 1,
-     "when": "Dec 25-26"
-    }
-   ]
-  },
-  {
-   "level": "california",
-   "summary": "Bay coastal flood warnings to Saturday; Sierra winter storm warnings.",
-   "items": [
-    {
-     "id": "ca-kingtide",
-     "tag": "WATCH",
-     "severity": "hazard",
-     "title": "Coastal Flood Warnings for San Francisco, the Bay shore and Monterey Bay to Dec 26",
-     "detail": "NWS warnings for San Francisco, the Bay shoreline and Southern Monterey Bay run to 3 PM Saturday. Warnings for Humboldt and for San Diego and Orange County coasts end at 3 PM today. Pacifica stays under the lower-level advisory.",
-     "trend": "steady",
-     "confidence": "confirmed",
-     "topic": "environment",
-     "sources": [{"name": "NWS alerts, California", "url": "https://alerts.weather.gov/"}],
-     "where": "SF Bay shore and CA coast",
-     "lat": 37.8,
-     "lon": -122.47,
-     "area": 3,
-     "when": "Through Sat Dec 26, 3 PM",
-     "action": "If you drive or walk the SF waterfront before Saturday afternoon, check road and park closures first."
-    },
-    {
-     "id": "ca-sierra",
-     "tag": "INFO",
-     "severity": "hazard",
-     "title": "Winter Storm Warnings for Tahoe, the Eastern Sierra and Siskiyou; High Wind Warning in Siskiyou",
-     "detail": "NWS Reno and Medford issued warnings Dec 25 that run into Saturday night (Tahoe to 10 PM Dec 26; Tehama-Butte Sierra to 10 AM Dec 27). Expect chain controls and delays on mountain passes.",
-     "trend": "rising",
-     "confidence": "confirmed",
-     "topic": "environment",
-     "sources": [{"name": "NWS alerts, California", "url": "https://alerts.weather.gov/"}],
-     "where": "Sierra Nevada and North State",
-     "lat": 39.1,
-     "lon": -120.2,
-     "area": 3,
      "when": "Dec 26-27"
     }
    ]
   },
   {
-   "level": "usa",
-   "summary": "Holiday storms disrupt flights; chip-curb bill and Cuba pressure in the news.",
+   "level": "california",
+   "summary": "Bay coastal flood warnings to 3 PM; Sierra and North State winter storms.",
    "items": [
     {
-     "id": "us-storm",
-     "tag": "INFO",
+     "id": "ca-coastflood",
+     "tag": "WATCH",
      "severity": "hazard",
-     "title": "Christmas Eve storms brought flight chaos and flood warnings",
-     "detail": "BBC reports delays and cancellations across the US and flood warnings after the Thursday storms. Check airline status if family is flying home.",
+     "title": "Coastal Flood Warnings for San Francisco, the Bay shore and Monterey Bay until 3 PM",
+     "detail": "NWS warnings cover San Francisco, the Bay shoreline and Southern Monterey Bay today; Humboldt's warning also ends at 3 PM.",
      "trend": "easing",
      "confidence": "confirmed",
      "topic": "environment",
-     "sources": [{"name": "BBC", "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o"}],
-     "where": "US Northeast and Northwest",
+     "sources": [
+      {
+       "name": "NWS alerts, California",
+       "url": "https://alerts.weather.gov/"
+      }
+     ],
+     "where": "SF Bay shore and CA coast",
+     "lat": 37.8,
+     "lon": -122.47,
+     "area": 3,
+     "when": "Until Sat 3 PM",
+     "action": "Check road and park closures before heading to the SF waterfront this morning."
+    },
+    {
+     "id": "ca-sierra-snow",
+     "tag": "INFO",
+     "severity": "hazard",
+     "title": "Winter Storm Warnings for Tahoe, Lassen, Shasta and Siskiyou through tonight",
+     "detail": "NWS Reno, Medford and Eureka warnings run to 10 PM today; High Wind Warnings in Siskiyou and Humboldt expire this morning. Expect chain controls and delays on mountain passes.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "NWS alerts, California",
+       "url": "https://alerts.weather.gov/"
+      }
+     ],
+     "where": "Sierra Nevada and North State",
+     "lat": 39.1,
+     "lon": -120.2,
+     "area": 3,
+     "when": "Until Sat 10 PM"
+    }
+   ]
+  },
+  {
+   "level": "usa",
+   "summary": "Holiday storm travel disruption; China chip law and Cuba pressure.",
+   "items": [
+    {
+     "id": "us-storm-ne",
+     "tag": "INFO",
+     "severity": "hazard",
+     "title": "Northeast storm leaves thousands without power and disrupts flights",
+     "detail": "BBC reports more than 2,700 flights delayed and 400 cancelled Christmas Day, with the Northeast hardest hit. Check airline status if family is traveling.",
+     "trend": "easing",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o"
+      }
+     ],
+     "where": "US Northeast",
      "lat": 41.0,
-     "lon": -80.0,
-     "area": 5,
-     "when": "Dec 24-25"
+     "lon": -75.0,
+     "area": 4,
+     "when": "Dec 25"
     },
     {
      "id": "us-chips",
-     "tag": "INFO",
+     "tag": "WATCH",
      "severity": "watch",
-     "title": "Trump says he will sign AI chip export curbs on China",
-     "detail": "Congress passed the bill unanimously in the Senate and 331-0 in the House; China's Foreign Ministry warned of \"resolute measures\" on Dec 22. It could strain the six-month trade truce agreed Dec 24.",
-     "trend": "new",
+     "title": "China warns of 'global economic chaos' over US chip law",
+     "detail": "BBC reports Trump acknowledged the law could 'likely cause a large-scale trade war'; a six-month US-China trade truce was extended Dec 24. Markets are calm (S&P 500 up 0.7%, VIX 14.8).",
+     "trend": "rising",
      "confidence": "confirmed",
      "topic": "economy",
      "sources": [
-      {"name": "NPR", "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"},
-      {"name": "PBS/AP", "url": "https://pbs.org/newshour/world/china-warns-of-countermeasures-if-u-s-proceeds-with-ai-export-controls"}
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+      }
      ],
      "where": "Washington and Beijing",
      "lat": 38.9,
      "lon": -77.0,
      "area": 4,
-     "when": "Dec 25"
+     "when": "Dec 25-26",
+     "action": "If tariffs or export bans are announced, watch for price rises on electronics."
     },
     {
      "id": "us-cuba",
-     "tag": "INFO",
+     "tag": "WATCH",
      "severity": "watch",
-     "title": "US-Cuba tensions: pressure on Havana continues",
-     "detail": "BBC and NPR describe fuel cutoffs, a White House threat memo and reports of US planning, though Washington has announced no decision to intervene. Nothing needs doing at home.",
-     "trend": "steady",
+     "title": "US warship seen near Cuba; China tells US to stop threatening Havana",
+     "detail": "Al Jazeera reports the USS Hershel Williams near Cuban waters after Trump's latest threat and reported drills near Guantanamo; Washington has announced no decision to act.",
+     "trend": "rising",
      "confidence": "likely",
      "topic": "political",
-     "sources": [{"name": "BBC", "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do"}],
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far"
+      },
+      {
+       "name": "Al Jazeera, China",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening"
+      }
+     ],
      "where": "Cuba",
      "lat": 22.0,
      "lon": -79.5,
      "area": 3,
-     "when": "Dec 24"
+     "when": "Dec 26",
+     "action": "Nothing to do; watch for any announced US action."
     }
    ]
   },
   {
    "level": "west",
-   "summary": "Ukraine truce holding amid accusations; Canada cyber warning; Serbia blasts.",
+   "summary": "Ukraine truce over; Russia hits Kyiv; Finland probes airspace breach.",
    "items": [
     {
      "id": "west-ukraine",
      "tag": "WATCH",
-     "severity": "elevated",
-     "title": "Ukraine Christmas truce holds so far; each side accuses the other of violations",
-     "detail": "The 48-hour pause began Wednesday night after Russian strikes that killed at least 17 to 20 (Al Jazeera, Korea Times). Russia and Ukraine say it is holding, and SFGate/AP reports a Russian attack killed two today amid the accusations. Allies have proposed extending it.",
-     "trend": "easing",
+     "severity": "critical",
+     "title": "Russia strikes Kyiv hours after Christmas truce ends",
+     "detail": "A missile strike killed one and wounded over a dozen, and cut water to large parts of Kyiv; attacks were also reported in Zaporizhzhia. The US-backed 48-hour truce ended Friday, and Finland is probing a suspected Russian airspace breach.",
+     "trend": "rising",
      "confidence": "confirmed",
      "topic": "conflict",
      "sources": [
-      {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning"},
-      {"name": "BBC", "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo"},
-      {"name": "SFGate/AP", "url": "https://www.sfgate.com/news/world/article/russian-attack-kills-2-as-moscow-and-kyiv-trade-22597263.php"}
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo"
+      },
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/article/russia-hits-kyiv-with-missiles-after-christmas-22597838.php"
+      }
      ],
-     "where": "Ukraine",
-     "lat": 48.0,
-     "lon": 34.0,
+     "where": "Kyiv, Ukraine",
+     "lat": 50.45,
+     "lon": 30.52,
      "area": 4,
-     "when": "Dec 24-26",
-     "action": "Nothing now; watch whether the pause holds past Saturday."
-    },
-    {
-     "id": "west-canada-cyber",
-     "tag": "INFO",
-     "severity": "low",
-     "title": "Canada's cyber-attack warning drives demand for small bills",
-     "detail": "Ottawa urged households to keep emergency cash and 72 hours of supplies; some branches ran short of $5 bills and the Bank of Canada says it has enough cash (BBC, CTV, Dec 23-24). It is a warning, not a reported attack.",
-     "trend": "new",
-     "confidence": "confirmed",
-     "topic": "cyber",
-     "sources": [
-      {"name": "BBC", "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo"},
-      {"name": "BNN Bloomberg", "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/23/warnings-of-cyber-disruptions-spur-demand-for-small-bills-at-canadian-atms/"}
-     ],
-     "where": "Canada",
-     "lat": 45.4,
-     "lon": -75.7,
-     "area": 4,
-     "when": "Dec 23-24"
-    },
-    {
-     "id": "west-serbia",
-     "tag": "INFO",
-     "severity": "watch",
-     "title": "Serbia's vote this weekend overshadowed by explosives-plant blasts; Trump questions Russian sabotage claim",
-     "detail": "Serbian officials have not ruled out sabotage at the Dec 12 plant explosions, and US intelligence reportedly points to Russia's GRU, which Belgrade has not confirmed (SFGate/AP, NYT via reports).",
-     "trend": "steady",
-     "confidence": "likely",
-     "topic": "conflict",
-     "sources": [{"name": "SFGate/AP", "url": "https://www.sfgate.com/news/article/trump-questions-suspected-russian-sabotage-behind-22597163.php"}],
-     "where": "Serbia",
-     "lat": 44.0,
-     "lon": 20.9,
-     "area": 3,
-     "when": "Dec 25-27"
+     "when": "Dec 26",
+     "action": "Nothing to do at home; watch for talk of further short truces."
     },
     {
      "id": "west-gaza",
      "tag": "INFO",
-     "severity": "watch",
-     "title": "Israeli army probe: captive soldier most likely killed by Israeli fire",
-     "detail": "Al Jazeera reports an Israeli army probe found its own forces most likely killed the soldier; full details were not available. Gaza's Christians marked Christmas under the strained ceasefire.",
-     "trend": "new",
+     "severity": "elevated",
+     "title": "Israeli fire kills at least four in Gaza under the strained ceasefire",
+     "detail": "Health officials say two men were shot in Beit Lahiya and two died in a strike on al-Shati camp; Israel says they were militants posing an immediate threat.",
+     "trend": "steady",
      "confidence": "likely",
      "topic": "conflict",
      "sources": [
-      {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza"}
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/article/israeli-fire-kills-at-least-four-people-in-gaza-22597866.php"
+      }
      ],
      "where": "Gaza",
-     "lat": 31.45,
-     "lon": 34.4,
+     "lat": 31.5,
+     "lon": 34.45,
      "area": 3,
-     "when": "Dec 25"
+     "when": "Dec 26"
     }
    ]
   },
   {
    "level": "asia",
-   "summary": "Bangladesh braces for Hasina's return; Japan record defense budget.",
+   "summary": "Hasina return set for Monday; Pakistan bans Al Jazeera; Seoul submarine plan.",
    "items": [
     {
      "id": "asia-bangladesh",
      "tag": "WATCH",
      "severity": "elevated",
-     "title": "Bangladesh on alert for Hasina's possible return; Awami League calls weekend lockdown",
-     "detail": "She reportedly told supporters she would return Friday to Sunday, though her spokesperson says no date is official; officials say she would be arrested. Security forces are deployed on the Indian border and political violence has killed several people since November.",
+     "title": "Thousands rally in Bangladesh as Hasina plans Monday return",
+     "detail": "Police say 15,000 of her supporters rallied today, some blocking highways and throwing Molotov cocktails; her party says she will cross a land border Monday, and officials say she faces arrest and a death sentence.",
      "trend": "rising",
      "confidence": "confirmed",
      "topic": "political",
      "sources": [
-      {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return"},
-      {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return"}
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return"
+      },
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/article/bangladesh-s-ousted-leader-hasina-to-return-home-22597759.php"
+      }
      ],
      "where": "Bangladesh",
      "lat": 23.8,
      "lon": 90.4,
      "area": 3,
-     "when": "Dec 25-27",
-     "action": "Nothing now; check State Department advisories before any travel to Bangladesh."
+     "when": "Dec 26-28",
+     "action": "Nothing now; check State Department advisories before any Bangladesh travel."
     },
     {
-     "id": "asia-pak",
+     "id": "asia-pak-aj",
      "tag": "INFO",
-     "severity": "elevated",
-     "title": "Pakistan funeral bombing toll reported at 19 to 27",
-     "detail": "BBC reported at least 19 killed and NPR reported 27 in the Dec 24 suicide bombing in the northwest. No new reports since Dec 24 on the Afghan claims.",
-     "trend": "steady",
-     "confidence": "confirmed",
-     "topic": "terrorism",
-     "sources": [{"name": "NPR", "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"}],
-     "where": "Northwestern Pakistan",
-     "lat": 34.0,
-     "lon": 71.5,
-     "area": 3,
-     "when": "Dec 24"
-    },
-    {
-     "id": "asia-japan",
-     "tag": "INFO",
-     "severity": "low",
-     "title": "Japan approves record defense budget and boosts US troop spending",
-     "detail": "Tokyo approved a record $82.8 billion defense budget with more drones and stealth strike capability, and raised five-year spending on US troops to $10.25 billion (SFGate/AP, Al Jazeera, Dec 25).",
+     "severity": "watch",
+     "title": "Pakistan bans Al Jazeera, citing in part its coverage of a militant attack",
+     "detail": "The network says the ban undermines press freedom (BBC, Dec 26).",
      "trend": "new",
      "confidence": "confirmed",
      "topic": "political",
-     "sources": [{"name": "SFGate/AP", "url": "https://www.sfgate.com/news/world/article/japan-approves-a-record-82-8b-defense-budget-22597239.php"}],
-     "where": "Japan",
-     "lat": 35.7,
-     "lon": 139.7,
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo"
+      }
+     ],
+     "where": "Pakistan",
+     "lat": 33.7,
+     "lon": 73.1,
      "area": 3,
-     "when": "Dec 25"
+     "when": "Dec 26"
+    },
+    {
+     "id": "asia-korea-sub",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "South Korea begins nuclear-submarine preparations; US fuel deal unresolved",
+     "detail": "President Lee says a budget is set, but securing nuclear fuel from the US remains open (SFGate/AP, Dec 26).",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "political",
+     "sources": [
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/article/south-korean-president-says-nuclear-submarine-22597853.php"
+      }
+     ],
+     "where": "South Korea",
+     "lat": 37.5,
+     "lon": 127.0,
+     "area": 3,
+     "when": "Dec 26"
     }
    ]
   },
   {
    "level": "world",
-   "summary": "Sudan border clashes; Bolivian miners rescued; markets calm.",
+   "summary": "Ebola past 7,000 deaths; Sudan-Ethiopia tension; Boko Haram hits Chad.",
    "items": [
     {
+     "id": "w-ebola",
+     "tag": "WATCH",
+     "severity": "hazard",
+     "title": "Ebola deaths in DR Congo pass 7,000; fighting hampers response",
+     "detail": "Al Jazeera reports a fatality ratio above 50 percent; ECDC counts 13,759 confirmed cases as of Dec 22, and Kenya was declared Ebola-free Dec 23. The strain (Bundibugyo) has no licensed vaccine; no US case has been reported in this feed.",
+     "trend": "rising",
+     "confidence": "confirmed",
+     "topic": "health",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
+      },
+      {
+       "name": "ECDC",
+       "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17"
+      }
+     ],
+     "where": "Eastern DR Congo",
+     "lat": -1.7,
+     "lon": 29.2,
+     "area": 4,
+     "when": "Dec 26",
+     "action": "Nothing now; if travel to Central Africa is planned, check CDC travel notices."
+    },
+    {
      "id": "w-sudan",
-     "tag": "INFO",
+     "tag": "WATCH",
      "severity": "elevated",
-     "title": "Sudan says its army is fighting RSF forces that crossed from Ethiopia",
-     "detail": "Al Jazeera reports the claim on Dec 25; Ethiopia has previously denied backing the RSF. Details are not independently confirmed.",
+     "title": "Sudan calls alleged Ethiopian-backed RSF attacks a 'declaration of war'",
+     "detail": "Addis Ababa rejects the attribution and calls for a ceasefire (Al Jazeera, Dec 26). The claims are not independently confirmed.",
      "trend": "rising",
      "confidence": "unconfirmed",
      "topic": "conflict",
-     "sources": [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"}],
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of"
+      },
+      {
+       "name": "Al Jazeera explainer",
+       "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border"
+      }
+     ],
      "where": "Sudan-Ethiopia border",
      "lat": 11.8,
      "lon": 34.4,
      "area": 3,
-     "when": "Dec 25"
+     "when": "Dec 26",
+     "action": "Nothing to do; watch for formal military moves."
     },
     {
-     "id": "w-bolivia",
+     "id": "w-chad",
      "tag": "INFO",
-     "severity": "low",
-     "title": "26 Bolivian miners rescued after El Niño floods; Paraguay declares disaster",
-     "detail": "The Guardian reports the rescue after two days underground. El Niño is the same pattern behind California's wet weather.",
-     "trend": "easing",
+     "severity": "elevated",
+     "title": "Boko Haram kills 56 Chadian soldiers near Lake Chad",
+     "detail": "Chad's army says it also killed over 200 fighters in the clash on a patrol, amid a wider jihadist surge in West Africa (Guardian, BBC, NPR, Dec 26).",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "terrorism",
+     "sources": [
+      {
+       "name": "Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
+      }
+     ],
+     "where": "Lake Chad region",
+     "lat": 13.3,
+     "lon": 14.2,
+     "area": 3,
+     "when": "Dec 25-26"
+    },
+    {
+     "id": "w-latam",
+     "tag": "INFO",
+     "severity": "hazard",
+     "title": "El Niño landslides kill 17 in Ecuador; Peru mudslide toll reaches 73; Brazil home fire kills 14",
+     "detail": "The Guardian reports the landslide tolls; BBC reports a Christmas Day retirement-home fire in Santa Catarina state, Brazil.",
+     "trend": "rising",
      "confidence": "confirmed",
      "topic": "environment",
-     "sources": [{"name": "Guardian", "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods"}],
-     "where": "Bolivia",
-     "lat": -17.8,
-     "lon": -63.2,
-     "area": 3,
-     "when": "Dec 24"
+     "sources": [
+      {
+       "name": "Guardian",
+       "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo"
+      }
+     ],
+     "where": "Ecuador, Peru, Brazil",
+     "lat": -2.0,
+     "lon": -78.5,
+     "area": 4,
+     "when": "Dec 25-26"
     }
    ]
   }
  ],
  "sources_used": [
-  {"name": "NWS San Francisco", "url": "https://www.weather.gov/mtr"},
-  {"name": "USGS", "url": "https://earthquake.usgs.gov/"},
-  {"name": "FEMA IPAWS", "url": "https://www.fema.gov/openfema-data-page/ipaws-archived-alerts-v1"},
-  {"name": "Caltrans QuickMap", "url": "https://quickmap.dot.ca.gov/"},
-  {"name": "DreamHost status", "url": "https://www.dreamhoststatus.com/"},
-  {"name": "FDA recalls", "url": "https://www.fda.gov/safety/recalls"},
-  {"name": "NBC Bay Area", "url": "https://www.nbcbayarea.com/"},
-  {"name": "Fox Weather", "url": "https://www.foxweather.com/"},
-  {"name": "BBC", "url": "https://www.bbc.co.uk/news"},
-  {"name": "Al Jazeera", "url": "https://www.aljazeera.com/"},
-  {"name": "Guardian", "url": "https://www.theguardian.com/world"},
-  {"name": "SFGate/AP", "url": "https://www.sfgate.com/news/world/"},
-  {"name": "NPR", "url": "https://www.npr.org/sections/world/"}
+  {
+   "name": "NWS San Francisco",
+   "url": "https://www.weather.gov/mtr"
+  },
+  {
+   "name": "FEMA IPAWS",
+   "url": "https://www.fema.gov/openfema-data-page/ipaws-archived-alerts-v1"
+  },
+  {
+   "name": "Caltrans QuickMap",
+   "url": "https://quickmap.dot.ca.gov/"
+  },
+  {
+   "name": "DreamHost status",
+   "url": "https://www.dreamhoststatus.com/"
+  },
+  {
+   "name": "FDA recalls",
+   "url": "https://www.fda.gov/safety/recalls"
+  },
+  {
+   "name": "USGS",
+   "url": "https://earthquake.usgs.gov/"
+  },
+  {
+   "name": "BBC",
+   "url": "https://www.bbc.co.uk/news"
+  },
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/"
+  },
+  {
+   "name": "Guardian",
+   "url": "https://www.theguardian.com/world"
+  },
+  {
+   "name": "SFGate/AP",
+   "url": "https://www.sfgate.com/news/world/"
+  },
+  {
+   "name": "NPR",
+   "url": "https://www.npr.org/sections/world/"
+  },
+  {
+   "name": "ECDC",
+   "url": "https://www.ecdc.europa.eu/"
+  }
  ]
 }
