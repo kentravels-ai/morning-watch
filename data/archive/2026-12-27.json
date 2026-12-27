@@ -1,0 +1,507 @@
+{
+ "schema": 1,
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T04:40:00-08:00",
+ "overall": {
+  "level": "serious",
+  "headline": "A calm Sunday on the coast before a wind and rain storm Monday–Tuesday; Israel killed Hezbollah's military chief and Russia keeps striking Ukraine.",
+  "bluf": "Nothing is needed today, but NWS has a High Wind Watch for Pacifica from Monday 1 PM to Tuesday 4 PM, with 1 to 2 inches of rain forecast Tuesday, so prepare for possible outages and falling branches. No FEMA alerts, PG&E shutoffs or Pacifica road closures were found. Abroad, Israel's killing of Hezbollah's top commander near Beirut raises Lebanon tension, and Russian strikes killed at least 10 in Ukraine."
+ },
+ "status": {
+  "local": {
+   "level": "strained",
+   "note": "Quiet today; High Wind Watch and heavy rain Mon–Tue."
+  },
+  "regional": {
+   "level": "strained",
+   "note": "High Wind Watches across Bay Area and Valley Mon–Tue."
+  },
+  "world": {
+   "level": "serious",
+   "note": "Lebanon escalation, Ukraine strikes, Cuba tension, Ebola."
+  }
+ },
+ "changes": [
+  "New: NWS issued a High Wind Watch for the San Francisco Peninsula coast, Mon Dec 28 1 PM to Tue Dec 29 4 PM (NWS, Dec 27). Rain forecast: 3/4 to 1 inch Monday, 1 to 2 inches Tuesday.",
+  "Update: Today's High Surf Advisory ends at 4 PM; a Beach Hazards Statement runs to Dec 31 (NWS, Dec 27). Yesterday's wind advisory and coastal flood advisory have ended.",
+  "New: Israel killed Hezbollah's chief of staff, Hajj Abu Issa, near Beirut Saturday and struck the Bekaa Valley Sunday; Hezbollah confirmed his death (Al Jazeera, BBC, Dec 27).",
+  "Update: Russian attacks killed at least 10 across Ukraine; several European countries report drone crashes and incursions (SFGate/AP, Dec 27). New: Finland reports a new suspected Russian airspace violation (BBC, Dec 26).",
+  "New: Israel's third weekend of anti-government protests turned violent in Tel Aviv; more than 100 arrested (SFGate/AP, NPR, Dec 27). Update: US ambassador Waltz calls Cuba's government 'shaky' amid speculation about US military action (BBC, Dec 27).",
+  "Dropped for lack of new reporting: Coastal Flood Warnings, Sierra snow warnings (ended), Pakistan Al Jazeera ban, Korea submarine plan, Brazil fire detail, China chip law, I-280 detail beyond Caltrans."
+ ],
+ "coming_up": [
+  {
+   "when": "Mon Dec 28, 1 PM – Tue Dec 29, 4 PM",
+   "date": "2026-12-28",
+   "level": "pacifica",
+   "title": "High Wind Watch on the Peninsula coast",
+   "detail": "Damaging gusts possible; high-profile vehicles at risk on exposed roads.",
+   "sources": [
+    {
+     "name": "NWS San Francisco alerts",
+     "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+    }
+   ]
+  },
+  {
+   "when": "Mon Dec 28",
+   "date": "2026-12-28",
+   "level": "pacifica",
+   "title": "Rain from early morning, thunderstorms 10 AM–1 PM",
+   "detail": "Three-quarters to 1 inch possible, gusts to 35 mph; another 1 to 2 inches Tuesday.",
+   "sources": [
+    {
+     "name": "NWS San Francisco alerts",
+     "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+    }
+   ]
+  },
+  {
+   "when": "Mon Dec 28 – Wed Dec 30",
+   "date": "2026-12-28",
+   "level": "california",
+   "title": "I-280 full closures at San Bruno",
+   "detail": "Caltrans lists emergency work with full closures each day; allow extra time to the airport and Daly City.",
+   "sources": [
+    {
+     "name": "Caltrans QuickMap",
+     "url": "https://quickmap.dot.ca.gov/"
+    }
+   ]
+  },
+  {
+   "when": "Mon Dec 28",
+   "date": "2026-12-28",
+   "level": "asia",
+   "title": "Sheikh Hasina's planned return to Bangladesh",
+   "detail": "Her party says she will cross a land border; officials say she faces arrest.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno"
+    }
+   ]
+  }
+ ],
+ "home_front": [
+  {
+   "id": "alerts",
+   "status": "action",
+   "summary": "Quiet today; High Wind Watch Mon 1 PM–Tue 4 PM. No FEMA alerts.",
+   "items": [
+    {
+     "id": "alerts-wind-watch",
+     "tag": "ACTION",
+     "severity": "hazard",
+     "title": "High Wind Watch and heavy rain Monday into Tuesday",
+     "detail": "NWS has a High Wind Watch for the San Francisco Peninsula coast from Monday 1 PM to Tuesday 4 PM. The forecast calls for gusts to 35 mph and 3/4 to 1 inch of rain Monday with possible thunderstorms, then 1 to 2 inches Tuesday. Power outages and downed branches are possible.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "NWS San Francisco alerts",
+       "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+      },
+      {
+       "name": "NWS San Francisco",
+       "url": "https://www.weather.gov/mtr"
+      },
+      {
+       "name": "FEMA IPAWS (no active alerts)",
+       "url": "https://www.fema.gov/openfema-data-page/ipaws-archived-alerts-v1"
+      }
+     ],
+     "action": "Today or tomorrow morning: charge phones and battery packs, find flashlights, secure patio furniture and trash bins, and park away from large trees.",
+     "when": "Mon Dec 28, 1 PM – Tue Dec 29, 4 PM",
+     "where": "Pacifica and Peninsula coast",
+     "lat": 37.61,
+     "lon": -122.5,
+     "area": 2
+    },
+    {
+     "id": "alerts-surf",
+     "tag": "INFO",
+     "severity": "hazard",
+     "title": "High Surf Advisory ends 4 PM; Beach Hazards Statement to Dec 31",
+     "detail": "Waves of about 4 to 5 feet at 12 seconds are forecast this week, building Tuesday. NWS says to stay off jetties, rocks and the pier and not turn your back on the ocean.",
+     "trend": "easing",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "NWS San Francisco alerts",
+       "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+      }
+     ],
+     "when": "Through Thu Dec 31",
+     "where": "Pacifica beaches and pier",
+     "lat": 37.63,
+     "lon": -122.5,
+     "area": 1
+    }
+   ]
+  },
+  {
+   "id": "utilities",
+   "status": "clear",
+   "summary": "No Pacifica outage or PSPS found; no current DreamHost incident.",
+   "items": []
+  },
+  {
+   "id": "roads",
+   "status": "watch",
+   "summary": "No Hwy 1 work listed in Pacifica; I-280 San Bruno closures Dec 28–30.",
+   "items": [
+    {
+     "id": "roads-280-sanbruno",
+     "tag": "WATCH",
+     "severity": "low",
+     "title": "I-280 emergency full closures at San Bruno, Dec 28–30",
+     "detail": "Caltrans lists full closures near San Bruno on three consecutive days plus a two-lane closure Dec 29–30. Wind and rain on Monday and Tuesday may add delays, and Hwy 1 north to Daly City and Skyline are the alternates.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "infrastructure",
+     "sources": [
+      {
+       "name": "Caltrans QuickMap",
+       "url": "https://quickmap.dot.ca.gov/"
+      }
+     ],
+     "action": "If you must reach SFO or the north Peninsula, check QuickMap before leaving and allow extra time.",
+     "when": "Mon Dec 28 – Wed Dec 30",
+     "where": "I-280, San Bruno",
+     "lat": 37.63,
+     "lon": -122.43,
+     "area": 2
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "status": "clear",
+   "summary": "Air quality good (AQI 46); no new California-specific recalls found.",
+   "items": []
+  },
+  {
+   "id": "supplies",
+   "status": "clear",
+   "summary": "No verified local supply disruptions; oil and markets calm.",
+   "items": []
+  }
+ ],
+ "readiness": {
+  "default": {
+   "task": "Charge phones and battery packs and set out flashlights before Monday's wind.",
+   "why": "A High Wind Watch runs Monday afternoon to Tuesday afternoon and outages are possible."
+  },
+  "3d": {
+   "task": "Fill drinking water containers and top off the car's fuel tank.",
+   "why": "Wind and 1 to 2 inches of rain could cause brief outages or slow roads Tuesday."
+  },
+  "3w": {
+   "task": "Check the go-bag for medications, ID copies and a charger.",
+   "why": "Back-to-back storms make a quick leave-the-house plan worth rehearsing."
+  }
+ },
+ "ladder": [
+  {
+   "level": "pacifica",
+   "summary": "Calm Sunday ahead of the Monday–Tuesday storm; no new city notices found.",
+   "items": [
+    {
+     "id": "pac-bluff-surf",
+     "tag": "INFO",
+     "severity": "hazard",
+     "title": "Coastal exposure rises again with Tuesday's heavy rain and surf",
+     "detail": "Saturated bluffs and surf of about 5 feet by Tuesday raise erosion and slide risk along Pacifica's coast. No city notice or evacuation order was found this morning.",
+     "trend": "steady",
+     "confidence": "likely",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "NWS San Francisco alerts",
+       "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+      }
+     ],
+     "where": "Pacifica coast",
+     "lat": 37.6,
+     "lon": -122.5,
+     "area": 1
+    }
+   ]
+  },
+  {
+   "level": "california",
+   "summary": "High Wind Watches across the Bay Area and Central Valley Mon–Tue.",
+   "items": [
+    {
+     "id": "ca-wind-watch",
+     "tag": "WATCH",
+     "severity": "hazard",
+     "title": "High Wind Watches for the Bay Area, Sacramento Valley and Central Valley, Dec 29–30",
+     "detail": "NWS offices list watches from Monday afternoon into Tuesday evening across the Bay Area, North Bay, Sacramento and Fresno areas, and a High Wind Warning for Central Siskiyou County starts Sunday 4 PM. Expect outages and travel delays.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "NWS San Francisco alerts",
+       "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+      }
+     ],
+     "action": "If the watch becomes a warning, avoid unnecessary driving and expect PG&E outages.",
+     "when": "Mon Dec 28 – Wed Dec 30",
+     "where": "Northern and Central California",
+     "lat": 38.3,
+     "lon": -121.8,
+     "area": 4
+    }
+   ]
+  },
+  {
+   "level": "usa",
+   "summary": "Cuba tension rises; no domestic security items needing action.",
+   "items": [
+    {
+     "id": "us-cuba",
+     "tag": "WATCH",
+     "severity": "watch",
+     "title": "US ambassador calls Cuba's regime 'shaky' as military activity draws attention",
+     "detail": "BBC reports speculation that the US is weighing military action; Washington has announced no decision. The Dominican Republic seized 70,000 gallons of diesel bound for Cuba (SFGate/AP, Dec 26).",
+     "trend": "rising",
+     "confidence": "likely",
+     "topic": "political",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo"
+      },
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/article/dominican-republic-seizes-70-000-gallons-of-22598308.php"
+      }
+     ],
+     "action": "No action; watch for an official announcement.",
+     "where": "Cuba",
+     "lat": 21.5,
+     "lon": -79.5,
+     "area": 3
+    }
+   ]
+  },
+  {
+   "level": "west",
+   "summary": "Russian strikes continue in Ukraine; drones and airspace violations in Europe; Israel protests turn violent.",
+   "items": [
+    {
+     "id": "west-ukraine",
+     "tag": "WATCH",
+     "severity": "critical",
+     "title": "Russian attacks kill at least 10 across Ukraine; drones cross into European airspace",
+     "detail": "Four died in Donetsk, four in Kharkiv, and one each in Zaporizhzhia and Ivano-Frankivsk. Several European countries report drone crashes and incursions, and Finland reports a new suspected airspace violation. Zelensky warned of 'massive' strikes before the next ceasefire.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/article/drone-that-crashed-in-southeastern-poland-was-22598566.php"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+      },
+      {
+       "name": "BBC, Finland",
+       "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo"
+      }
+     ],
+     "action": "No action; follow official NATO and national statements if incursions widen.",
+     "where": "Ukraine",
+     "lat": 49.0,
+     "lon": 32.0,
+     "area": 4
+    },
+    {
+     "id": "west-israel-protests",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Third weekend of Israeli anti-government protests turns violent",
+     "detail": "Police made more than 100 arrests and over 70 people were treated; Prime Minister Eisenkot vowed a 'firm hand'. Protesters broke through barricades onto Tel Aviv's main highway.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "political",
+     "sources": [
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/article/eisenkot-vows-a-firm-hand-after-violent-22598567.php"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
+      }
+     ],
+     "where": "Tel Aviv",
+     "lat": 32.08,
+     "lon": 34.78,
+     "area": 2
+    }
+   ]
+  },
+  {
+   "level": "asia",
+   "summary": "Hasina return Monday; Indonesia and Hokkaido incidents.",
+   "items": [
+    {
+     "id": "asia-bangladesh",
+     "tag": "WATCH",
+     "severity": "watch",
+     "title": "Unrest grows in Bangladesh border town ahead of Hasina's planned Monday return",
+     "detail": "Awami League activists have built barricades and police have raised security. Officials say she faces arrest and a death sentence.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "political",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno"
+      }
+     ],
+     "action": "If you have family or travel there, check embassy advisories.",
+     "when": "Mon Dec 28",
+     "where": "Bangladesh border",
+     "lat": 23.7,
+     "lon": 90.4,
+     "area": 3
+    },
+    {
+     "id": "asia-hokkaido-fire",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Residential fire in Iwanai, Hokkaido, leaves two dead and three missing",
+     "detail": "Five buildings burned Sunday, according to local fire officials.",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "public-safety",
+     "sources": [
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/article/fire-in-a-town-in-japan-s-hokkaido-leaves-two-22598520.php"
+      }
+     ],
+     "where": "Iwanai, Hokkaido",
+     "lat": 42.97,
+     "lon": 140.51,
+     "area": 1
+    }
+   ]
+  },
+  {
+   "level": "world",
+   "summary": "Israel kills Hezbollah military chief; Ebola continues; Boko Haram and El Niño disasters.",
+   "items": [
+    {
+     "id": "w-lebanon",
+     "tag": "WATCH",
+     "severity": "elevated",
+     "title": "Israel kills Hezbollah's chief of staff near Beirut and strikes the Bekaa",
+     "detail": "Hezbollah confirmed the death of Hajj Abu Issa, killed Saturday, and Israel then hit eastern Lebanon. President Aoun called it a dangerous escalation. Hezbollah suspended its blockade of the Beirut airport road; Middle East Airlines cancelled 36 flights Sunday.",
+     "trend": "rising",
+     "confidence": "confirmed",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o"
+      }
+     ],
+     "action": "No action; avoid travel to Lebanon and check flights if connecting through Beirut.",
+     "where": "Beirut and Bekaa Valley, Lebanon",
+     "lat": 33.85,
+     "lon": 35.9,
+     "area": 4
+    },
+    {
+     "id": "w-ebola",
+     "tag": "WATCH",
+     "severity": "hazard",
+     "title": "Ebola in DR Congo: clinic attacked as cases rise",
+     "detail": "Al Jazeera reports a nurse survived an attack on a clinic; earlier reports put deaths above 7,000. No US cases were reported in the feeds today.",
+     "trend": "steady",
+     "confidence": "likely",
+     "topic": "health",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar"
+      }
+     ],
+     "action": "No action; follow CDC travel notices if you plan travel to Central Africa.",
+     "where": "DR Congo",
+     "lat": -1.7,
+     "lon": 29.2,
+     "area": 4
+    },
+    {
+     "id": "w-cameroon-crush",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Nine killed in crush at Cameroon stadium before concert",
+     "detail": "BBC reports people were trampled at the entrance before a Tiakola concert.",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "public-safety",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news"
+      }
+     ],
+     "where": "Cameroon",
+     "lat": 3.85,
+     "lon": 11.5,
+     "area": 1
+    }
+   ]
+  }
+ ],
+ "sources_used": [
+  {
+   "name": "NWS San Francisco",
+   "url": "https://www.weather.gov/mtr"
+  },
+  {
+   "name": "FEMA IPAWS",
+   "url": "https://www.fema.gov/openfema-data-page/ipaws-archived-alerts-v1"
+  },
+  {
+   "name": "Caltrans QuickMap",
+   "url": "https://quickmap.dot.ca.gov/"
+  },
+  {
+   "name": "DreamHost status",
+   "url": "https://www.dreamhoststatus.com/"
+  },
+  {
+   "name": "BBC",
+   "url": "https://www.bbc.co.uk/news"
+  },
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/"
+  },
+  {
+   "name": "NPR",
+   "url": "https://www.npr.org/sections/world/"
+  },
+  {
+   "name": "SFGate/AP",
+   "url": "https://www.sfgate.com/news/world/"
+  }
+ ]
+}
