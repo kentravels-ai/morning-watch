@@ -1,0 +1,698 @@
+{
+ "schema": 1,
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T04:07:02-08:00",
+ "overall": {
+  "level": "serious",
+  "headline": "The US struck Havana overnight; at home, a wind and heavy-rain storm arrives Tuesday afternoon.",
+  "bluf": "One thing needs doing at home: NWS has a High Wind Watch for the Peninsula coast from Tuesday 1 PM to Wednesday 4 PM, with 1 to 2 inches of rain Tuesday, so charge devices and secure outdoor items today. No FEMA alerts, PG&E shutoffs or Pacifica road closures were found. Abroad, President Trump says the US struck a military facility and shipyard in Havana, drawing condemnation from Russia and others, and Bangladesh saw deadly violence when ex-PM Hasina tried to return."
+ },
+ "status": {
+  "local": {
+   "level": "strained",
+   "note": "Rain today; wind and flood watches from Tue 1 PM."
+  },
+  "regional": {
+   "level": "strained",
+   "note": "Storm series: wind, flood and Sierra snow watches."
+  },
+  "world": {
+   "level": "serious",
+   "note": "US strike on Cuba; Lebanon, Ukraine, Bangladesh unrest."
+  }
+ },
+ "changes": [
+  "New: Trump says the US struck a military facility and naval shipyard in Havana's port overnight; Cuba's response and casualty figures were not in the reports I read (NPR, Guardian, SFGate/AP, Dec 28).",
+  "Update: The High Wind Watch for the Peninsula coast now runs Tue Dec 29 1 PM to Wed Dec 30 4 PM (was Mon–Tue), and a Flood Watch runs Tue 1 PM to Jan 2 (NWS, Dec 28). Monday brings rain from about 7 AM, a half to three-quarters of an inch.",
+  "New: Hasina was blocked at the Bangladesh border; at least 7 died and about 50 were hospitalized, mostly with gunshot wounds, and she vows to try again (SFGate/AP, BBC, Dec 28).",
+  "Update: Russian strikes killed 4 and cut power in Kyiv; a second holiday truce is due in days (SFGate/AP, Dec 28). The Cameroon concert crush toll rose from 9 to 21, and organisers were detained (BBC, Guardian).",
+  "New: Two women were killed by intercepted Houthi missile debris in Riyadh; a shooting at a Sikh temple in French Camp, CA hospitalized 6 (BBC, SFGate/AP).",
+  "Dropped for lack of new reporting: High Surf Advisory (ended), Israeli protest violence, Finland airspace report, Hokkaido fire, Ebola clinic attack (Ebola case count updated instead)."
+ ],
+ "coming_up": [
+  {
+   "when": "Mon Dec 28, from about 7 AM",
+   "date": "2026-12-28",
+   "level": "pacifica",
+   "title": "Rain, a half to three-quarters of an inch",
+   "detail": "South wind 14 to 22 mph, gusts to 33 mph.",
+   "sources": [
+    {
+     "name": "NWS San Francisco forecast",
+     "url": "https://www.weather.gov/mtr"
+    }
+   ]
+  },
+  {
+   "when": "Mon Dec 28 – Wed Dec 30",
+   "date": "2026-12-28",
+   "level": "california",
+   "title": "I-280 emergency full closures at San Bruno",
+   "detail": "Caltrans lists a full closure on each of three consecutive date ranges, Dec 28–31; exact hours are not given. Allow extra time to SFO and Daly City.",
+   "sources": [
+    {
+     "name": "Caltrans QuickMap",
+     "url": "https://quickmap.dot.ca.gov/"
+    }
+   ]
+  },
+  {
+   "when": "Tue Dec 29, 1 PM – Wed Dec 30, 4 PM",
+   "date": "2026-12-29",
+   "level": "pacifica",
+   "title": "High Wind Watch on the Peninsula coast",
+   "detail": "Forecast gusts up to 44 mph Tuesday and 46 mph Tuesday night, with thunderstorms.",
+   "sources": [
+    {
+     "name": "NWS San Francisco alerts",
+     "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+    }
+   ]
+  },
+  {
+   "when": "Tue Dec 29, 1 PM – Fri Jan 1",
+   "date": "2026-12-29",
+   "level": "pacifica",
+   "title": "Flood Watch and 1 to 2 inches of rain Tuesday",
+   "detail": "NWS says watch for possible Flood Warnings; another quarter to half inch Wednesday.",
+   "sources": [
+    {
+     "name": "NWS San Francisco alerts",
+     "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+    }
+   ]
+  },
+  {
+   "when": "From Tue Dec 29",
+   "date": "2026-12-29",
+   "level": "california",
+   "title": "Winter Storm Watches for the Sierra and Southern California mountains",
+   "detail": "Watches run into Jan 1–2 for Yosemite, Sequoia and the San Diego, San Bernardino and Riverside mountains; mountain travel will be affected.",
+   "sources": [
+    {
+     "name": "NWS San Francisco alerts",
+     "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+    }
+   ]
+  },
+  {
+   "when": "Through Wed Dec 30 midnight",
+   "date": "2026-12-30",
+   "level": "pacifica",
+   "title": "Beach Hazards Statement ends Dec 31",
+   "detail": "Waves near 5 feet at 12 to 13 seconds peak Tuesday.",
+   "sources": [
+    {
+     "name": "NWS San Francisco alerts",
+     "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+    }
+   ]
+  }
+ ],
+ "home_front": [
+  {
+   "id": "alerts",
+   "status": "action",
+   "summary": "High Wind Watch and Flood Watch start Tue 1 PM; no FEMA alerts.",
+   "items": [
+    {
+     "id": "alerts-wind-watch",
+     "tag": "ACTION",
+     "severity": "hazard",
+     "title": "High Wind Watch for the Peninsula coast, Tuesday 1 PM to Wednesday 4 PM",
+     "detail": "NWS issued the watch this morning, moving the wind peak later than yesterday's briefing said. The forecast shows gusts up to 44 mph Tuesday and 46 mph Tuesday night with thunderstorms, after rain today. Falling branches and power outages are possible.",
+     "trend": "rising",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "NWS San Francisco alerts",
+       "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+      },
+      {
+       "name": "NWS San Francisco forecast",
+       "url": "https://www.weather.gov/mtr"
+      },
+      {
+       "name": "FEMA IPAWS (no active alerts for Pacifica)",
+       "url": "https://www.fema.gov/openfema-data-page/ipaws-archived-alerts-v1"
+      }
+     ],
+     "action": "Today or Tuesday morning: charge phones and battery packs, find flashlights, bring in or tie down patio items and bins, and park away from large trees.",
+     "when": "Tue Dec 29, 1 PM – Wed Dec 30, 4 PM",
+     "where": "Pacifica and Peninsula coast",
+     "lat": 37.61,
+     "lon": -122.5,
+     "area": 2
+    },
+    {
+     "id": "alerts-flood-watch",
+     "tag": "WATCH",
+     "severity": "hazard",
+     "title": "Flood Watch from Tuesday afternoon through Jan 2",
+     "detail": "NWS says to be ready for possible Flood Warnings; 1 to 2 inches of rain is forecast Tuesday on already wet ground. Saturated hillsides and bluffs along the coast are more likely to slump.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "NWS San Francisco alerts",
+       "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+      }
+     ],
+     "action": "If a Flood Warning is issued, avoid low underpasses, creek-side roads and bluff edges, and check Hwy 1 conditions before driving.",
+     "when": "Tue Dec 29, 1 PM – Sat Jan 2, 4 AM",
+     "where": "Pacifica and Peninsula coast",
+     "lat": 37.62,
+     "lon": -122.49,
+     "area": 2
+    },
+    {
+     "id": "alerts-beach",
+     "tag": "INFO",
+     "severity": "hazard",
+     "title": "Beach Hazards Statement through Dec 30",
+     "detail": "Waves of about 4 to 5 feet at 12-second intervals are forecast, peaking Tuesday. NWS says to stay off jetties, rocks and the pier and not to turn your back on the ocean.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "NWS San Francisco alerts",
+       "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+      }
+     ],
+     "when": "Through Wed Dec 30",
+     "where": "Pacifica beaches and pier",
+     "lat": 37.63,
+     "lon": -122.5,
+     "area": 1
+    }
+   ]
+  },
+  {
+   "id": "utilities",
+   "status": "clear",
+   "summary": "No Pacifica outage or PSPS found; DreamHost's last incident was resolved Dec 22.",
+   "items": []
+  },
+  {
+   "id": "roads",
+   "status": "watch",
+   "summary": "I-280 San Bruno closures and SR-84 slide repair; Hwy 1 had no listed work.",
+   "items": [
+    {
+     "id": "roads-280-sanbruno",
+     "tag": "WATCH",
+     "severity": "low",
+     "title": "I-280 emergency full closures at San Bruno, Dec 28–31",
+     "detail": "Caltrans lists three consecutive full closures and a two-lane closure Dec 29–30 for emergency work. Rain on Monday and Tuesday may add delays; Hwy 1 north to Daly City and Skyline are the alternates.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "infrastructure",
+     "sources": [
+      {
+       "name": "Caltrans QuickMap",
+       "url": "https://quickmap.dot.ca.gov/"
+      }
+     ],
+     "action": "If you must reach SFO or the north Peninsula, check QuickMap before leaving and allow extra time.",
+     "when": "Mon Dec 28 – Thu Dec 31",
+     "where": "I-280, San Bruno",
+     "lat": 37.63,
+     "lon": -122.43,
+     "area": 2
+    },
+    {
+     "id": "roads-sr84-slide",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "SR-84 one-way traffic at San Gregorio for slide repair, Dec 28–30",
+     "detail": "Caltrans lists one-way traffic control each day for wash-out and slide repair. This affects trips between Hwy 1 on the San Mateo coast and the Peninsula over Hwy 84.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "infrastructure",
+     "sources": [
+      {
+       "name": "Caltrans QuickMap",
+       "url": "https://quickmap.dot.ca.gov/"
+      }
+     ],
+     "when": "Mon Dec 28 – Wed Dec 30",
+     "where": "SR-84, San Gregorio",
+     "lat": 37.32,
+     "lon": -122.38,
+     "area": 1
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "status": "clear",
+   "summary": "Air quality moderate (AQI 52); no California-specific advisories found.",
+   "items": []
+  },
+  {
+   "id": "supplies",
+   "status": "clear",
+   "summary": "No verified local supply disruptions.",
+   "items": []
+  }
+ ],
+ "readiness": {
+  "default": {
+   "task": "Charge phones and battery packs and set out flashlights before Tuesday's wind.",
+   "why": "A High Wind Watch starts Tuesday at 1 PM and outages are possible."
+  },
+  "3d": {
+   "task": "Fill drinking water containers and top off the car's fuel tank today.",
+   "why": "Wind, thunderstorms and 1 to 2 inches of rain Tuesday could cause outages or slow roads."
+  },
+  "3w": {
+   "task": "Check the go-bag for medications, ID copies and a charger.",
+   "why": "Back-to-back storms make a quick leave-the-house plan worth rehearsing."
+  }
+ },
+ "ladder": [
+  {
+   "level": "pacifica",
+   "summary": "Wet and windy through Wednesday; no city notices found this morning.",
+   "items": []
+  },
+  {
+   "level": "california",
+   "summary": "Storm series brings wind and flood watches; one shooting in French Camp.",
+   "items": [
+    {
+     "id": "ca-storm-watches",
+     "tag": "WATCH",
+     "severity": "hazard",
+     "title": "Wind, flood and winter storm watches spread across Northern and Central California",
+     "detail": "NWS lists High Wind Watches for the Bay Area and Central Valley, Flood Watches from Mendocino to Fresno, and Winter Storm Watches for the Sierra and Southern California mountains starting Dec 29–Jan 1. Expect outages, flooding and difficult mountain travel.",
+     "trend": "rising",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "NWS San Francisco alerts",
+       "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+      }
+     ],
+     "action": "If you plan to drive to the Sierra or Central Valley this week, check Caltrans chain controls and delay if you can.",
+     "when": "Tue Dec 29 – Sat Jan 2",
+     "where": "Northern and Central California",
+     "lat": 37.8,
+     "lon": -121.0,
+     "area": 4
+    },
+    {
+     "id": "ca-sikh-temple",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Shooting at a Sikh temple in French Camp leaves 6 hospitalized",
+     "detail": "The San Joaquin County Sheriff's Office says the shooting was reported shortly after 5 PM Sunday, south of Stockton. The summary I read gave no suspect or motive.",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "public-safety",
+     "sources": [
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/article/6-people-hospitalized-after-shooting-at-northern-22599300.php"
+      }
+     ],
+     "where": "French Camp, San Joaquin County",
+     "lat": 37.88,
+     "lon": -121.27,
+     "area": 1
+    }
+   ]
+  },
+  {
+   "level": "usa",
+   "summary": "US strike on Cuba is the major escalation of the day.",
+   "items": [
+    {
+     "id": "us-cuba-strike",
+     "tag": "WATCH",
+     "severity": "critical",
+     "title": "US strikes Havana port; Trump says Cuba's drone and missile program was destroyed",
+     "detail": "Trump says the US hit a military facility and naval shipyard in Havana. Whether Cuba had such a program is unclear, the Pentagon has not publicly cited a threat, and casualties were not in the reports I read. Russia called it unprecedented, and Havana signalled it will defy the US. Trump says the US is 'locked and loaded'; US futures slipped and oil rose in Asian trading.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
+      },
+      {
+       "name": "Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba"
+      },
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/article/asian-shares-and-us-futures-slip-while-oil-22599324.php"
+      }
+     ],
+     "action": "No action; if you have travel to Cuba or the Caribbean, check airline and State Dept notices.",
+     "where": "Havana, Cuba",
+     "lat": 23.13,
+     "lon": -82.35,
+     "area": 4
+    },
+    {
+     "id": "us-chip-bill",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Trump will not sign AI chip export curbs but will let them become law",
+     "detail": "The bill would tightly limit AI chip exports; Trump said it would damage relations with China. AI-related shares fell in Asian trading and Beijing has protested.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "economy",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo"
+      },
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/article/what-to-know-about-how-new-us-chip-export-curbs-22599416.php"
+      }
+     ],
+     "where": "Washington",
+     "lat": 38.9,
+     "lon": -77.04,
+     "area": 2
+    }
+   ]
+  },
+  {
+   "level": "west",
+   "summary": "Russian strikes and Kyiv blackouts continue; Serbia elects a student-backed president.",
+   "items": [
+    {
+     "id": "west-ukraine",
+     "tag": "WATCH",
+     "severity": "critical",
+     "title": "Russian strikes kill 4 and cut power in Kyiv days before a second holiday truce",
+     "detail": "A strike on a house in Zaporizhzhia killed three. Ukraine says it hit Russia using only its own ballistic and cruise missiles.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/article/russian-strikes-on-ukraine-kill-4-and-bring-new-22599409.php"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news"
+      }
+     ],
+     "action": "No action; follow NATO statements if airspace incursions widen.",
+     "where": "Ukraine",
+     "lat": 49.0,
+     "lon": 32.0,
+     "area": 4
+    },
+    {
+     "id": "west-serbia",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Student-backed Radomir Saicic wins Serbia's presidency",
+     "detail": "Early official results confirm a first-round victory; pollster CRTA put him at 83.7%. It follows the student movement toppling Aleksandar Vucic two months ago.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "political",
+     "sources": [
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/article/early-official-tally-confirms-student-candidate-22599404.php"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news"
+      }
+     ],
+     "where": "Serbia",
+     "lat": 44.8,
+     "lon": 20.46,
+     "area": 3
+    },
+    {
+     "id": "west-fico",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Slovakia's Fico visits Putin in Moscow",
+     "detail": "A rare visit to the Kremlin by an EU leader as the Ukraine war nears its fifth year.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "political",
+     "sources": [
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/article/putin-hosts-slovakian-prime-minister-fico-a-rare-22599412.php"
+      }
+     ],
+     "where": "Moscow",
+     "lat": 55.75,
+     "lon": 37.62,
+     "area": 3
+    }
+   ]
+  },
+  {
+   "level": "asia",
+   "summary": "Deadly violence in Bangladesh; Taiwan rejects Trump remark; heavy snow in Kashmir.",
+   "items": [
+    {
+     "id": "asia-bangladesh",
+     "tag": "WATCH",
+     "severity": "elevated",
+     "title": "Hasina blocked at Bangladesh border; at least 7 dead in violence",
+     "detail": "Her attempted return on Monday set off clashes, with about 50 people hospitalized, mostly with gunshot wounds. She faces a death sentence and says she will try again.",
+     "trend": "rising",
+     "confidence": "confirmed",
+     "topic": "political",
+     "sources": [
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/article/bangladesh-s-ousted-pm-hasina-vows-return-despite-22599315.php"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo"
+      }
+     ],
+     "action": "If you have family or travel there, check embassy advisories.",
+     "where": "Bangladesh border",
+     "lat": 23.7,
+     "lon": 90.4,
+     "area": 3
+    },
+    {
+     "id": "asia-taiwan",
+     "tag": "INFO",
+     "severity": "watch",
+     "title": "Taiwan rejects Trump's remark that it is part of China",
+     "detail": "Taiwan's foreign ministry said 'made in Taiwan means made in Taiwan' (Al Jazeera). No military change was reported.",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "political",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/"
+      }
+     ],
+     "where": "Taiwan",
+     "lat": 23.7,
+     "lon": 121.0,
+     "area": 3
+    },
+    {
+     "id": "asia-kashmir-snow",
+     "tag": "INFO",
+     "severity": "hazard",
+     "title": "Heaviest Kashmir snowfall in a decade kills at least 9",
+     "detail": "Up to 2 metres of snow triggered avalanches and rockfall; heavy snow also disrupted northern Japan.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "Guardian",
+       "url": "https://www.theguardian.com/world"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news"
+      }
+     ],
+     "where": "Indian-administered Kashmir",
+     "lat": 34.0,
+     "lon": 75.0,
+     "area": 3
+    }
+   ]
+  },
+  {
+   "level": "world",
+   "summary": "Lebanon after Hezbollah chief's killing; Houthi missile deaths in Riyadh; Ebola above 14,000 cases.",
+   "items": [
+    {
+     "id": "w-houthi-riyadh",
+     "tag": "WATCH",
+     "severity": "elevated",
+     "title": "Missile debris kills two women in Riyadh",
+     "detail": "Officials say the debris came from an intercepted Houthi missile, the first deaths in the Saudi capital from the Houthi fighting since October.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news"
+      }
+     ],
+     "action": "No action; check flights if connecting through the Gulf.",
+     "where": "Riyadh, Saudi Arabia",
+     "lat": 24.71,
+     "lon": 46.68,
+     "area": 4
+    },
+    {
+     "id": "w-lebanon",
+     "tag": "INFO",
+     "severity": "elevated",
+     "title": "Lebanon tense after Israel's killing of a Hezbollah commander",
+     "detail": "Hezbollah held the commander's funeral Sunday; BBC calls the strike the most significant on Hezbollah since Prime Minister Eisenkot took office. No new Israeli strikes appear in today's feeds.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/27/"
+      }
+     ],
+     "where": "Lebanon",
+     "lat": 33.85,
+     "lon": 35.9,
+     "area": 4
+    },
+    {
+     "id": "w-ebola",
+     "tag": "WATCH",
+     "severity": "hazard",
+     "title": "Ebola in DR Congo passes 14,000 confirmed cases",
+     "detail": "Congo's health ministry reports 14,001 cases and 7,066 deaths since May.",
+     "trend": "rising",
+     "confidence": "confirmed",
+     "topic": "health",
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/27/"
+      }
+     ],
+     "action": "No action; follow CDC travel notices if you plan travel to Central Africa.",
+     "where": "DR Congo",
+     "lat": -1.7,
+     "lon": 29.2,
+     "area": 4
+    },
+    {
+     "id": "w-sudan-ethiopia",
+     "tag": "WATCH",
+     "severity": "watch",
+     "title": "Sudan recalls ambassador to Ethiopia and plans to close a border crossing",
+     "detail": "Sudan's foreign minister cited security concerns at the Gallabat-Metema crossing as border tensions escalate.",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/"
+      }
+     ],
+     "where": "Sudan–Ethiopia border",
+     "lat": 12.9,
+     "lon": 36.15,
+     "area": 3
+    },
+    {
+     "id": "w-cameroon-crush",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Cameroon concert crush toll rises to 21; organisers detained",
+     "detail": "A minister said far more fans arrived at the stadium than it could hold.",
+     "trend": "rising",
+     "confidence": "confirmed",
+     "topic": "public-safety",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news"
+      },
+      {
+       "name": "Guardian",
+       "url": "https://www.theguardian.com/world"
+      }
+     ],
+     "where": "Yaoundé, Cameroon",
+     "lat": 3.85,
+     "lon": 11.5,
+     "area": 1
+    }
+   ]
+  }
+ ],
+ "sources_used": [
+  {
+   "name": "NWS San Francisco",
+   "url": "https://www.weather.gov/mtr"
+  },
+  {
+   "name": "FEMA IPAWS",
+   "url": "https://www.fema.gov/openfema-data-page/ipaws-archived-alerts-v1"
+  },
+  {
+   "name": "Caltrans QuickMap",
+   "url": "https://quickmap.dot.ca.gov/"
+  },
+  {
+   "name": "DreamHost status",
+   "url": "https://www.dreamhoststatus.com/"
+  },
+  {
+   "name": "BBC",
+   "url": "https://www.bbc.co.uk/news"
+  },
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/"
+  },
+  {
+   "name": "NPR",
+   "url": "https://www.npr.org/sections/world/"
+  },
+  {
+   "name": "SFGate/AP",
+   "url": "https://www.sfgate.com/news/world/"
+  },
+  {
+   "name": "Guardian",
+   "url": "https://www.theguardian.com/world"
+  }
+ ]
+}
