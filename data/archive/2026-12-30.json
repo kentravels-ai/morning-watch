@@ -1,0 +1,694 @@
+{
+ "schema": 1,
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T04:50:00-08:00",
+ "overall": {
+  "level": "serious",
+  "headline": "Storm eases to a wind advisory, but high surf and coastal flooding build toward New Year's Eve; Cuba crisis continues.",
+  "bluf": "The High Wind Warning has ended and a Wind Advisory runs until 1 PM today, but a Flood Watch stands through Jan 2 and a High Surf Warning starts Dec 31 at 10 AM. Stay away from Beach Boulevard, the pier and the shoreline while crews repair the damaged seawall. No FEMA alerts or Pacifica outages were found; Highway 92 was closed by flooding overnight and Hwy 1 through Pacifica was the alternate. Abroad, the US-Cuba crisis continues at the UN, and Russia and Ukraine traded deadly strikes ahead of a New Year ceasefire."
+ },
+ "status": {
+  "local": {
+   "level": "strained",
+   "note": "Wind Advisory to 1 PM; Flood Watch; high surf Dec 31."
+  },
+  "regional": {
+   "level": "strained",
+   "note": "Flooding, ~29,000 PG&E outages Tue night; Sierra blizzard."
+  },
+  "world": {
+   "level": "serious",
+   "note": "Cuba crisis; Ukraine strikes; ship hit off UAE."
+  }
+ },
+ "changes": [
+  "Downgraded: The High Wind Warning is over; NWS now has a Wind Advisory until 1 PM today, with gusts to about 45 mph in today's forecast (NWS, Dec 30).",
+  "New: A High Surf Warning runs Dec 31 10 AM to Jan 1 10 AM, and a Coastal Flood Advisory runs to Jan 1 10 AM for the Peninsula coast (NWS, issued Dec 30 1:32 AM).",
+  "New: Highway 92 from I-280 to Half Moon Bay was closed overnight by flooding and San Carlos was told to shelter in place; the sheriff pointed drivers to Hwy 1 through Pacifica (Redwood City Pulse, Dec 29-30).",
+  "New: Pacifica asked people to stay clear of Beach Boulevard while crews stabilize the seawall (city release, Dec 28, via Redwood City Pulse).",
+  "Update: Trump says the US is talking to Cuba 'on a daily basis'; the UN Security Council condemned the strike and the US was isolated (BBC, Guardian, Dec 29-30).",
+  "New: Russian and Ukrainian strikes cut power and water in Kyiv and nine regions hours before a New Year ceasefire and prisoner swap (Al Jazeera, AP, BBC, Dec 30).",
+  "New: Google says Gemini 4 AI code was stolen in a Christmas intrusion (AP, BBC, Dec 30).",
+  "New: Bangladesh launched a nationwide security operation after at least 17 died in clashes over Hasina's failed return (Al Jazeera, Dec 30).",
+  "Dropped for lack of new reporting: Finland missile incursion, Manipur ambush, Yemen strike, Taiwan remarks, Democrats' war-powers push, Polymarket story, I-280 San Francisco closure, SR-84 slide repair."
+ ],
+ "coming_up": [
+  {
+   "when": "Now – Sat Jan 2, 4 AM",
+   "date": "2026-12-30",
+   "level": "pacifica",
+   "title": "Flood Watch continues; more rain Thursday night and New Year's Day",
+   "detail": "A quarter to half inch today, then a half to three quarters of an inch Thursday night and Friday.",
+   "sources": [
+    {
+     "name": "NWS San Francisco alerts",
+     "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+    },
+    {
+     "name": "NWS San Francisco forecast",
+     "url": "https://www.weather.gov/mtr"
+    }
+   ]
+  },
+  {
+   "when": "Wed Dec 30",
+   "date": "2026-12-30",
+   "level": "west",
+   "title": "Russia–Ukraine prisoner exchange due; New Year ceasefire to follow",
+   "detail": "BBC says the swap and ceasefire are expected after overnight strikes; earlier holiday truces were poorly observed.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/"
+    }
+   ]
+  },
+  {
+   "when": "Thu Dec 31 10 AM – Fri Jan 1 10 AM",
+   "date": "2026-12-31",
+   "level": "pacifica",
+   "title": "High Surf Warning on the Peninsula coast",
+   "detail": "Life-threatening surf; stay off jetties, piers and rocks. New Year's Eve beach gatherings are risky.",
+   "sources": [
+    {
+     "name": "NWS San Francisco alerts",
+     "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+    }
+   ]
+  },
+  {
+   "when": "Through Thu Dec 31",
+   "date": "2026-12-31",
+   "level": "california",
+   "title": "I-280 full closures at San Bruno for emergency work",
+   "detail": "Caltrans lists full closures on Dec 29-30 and Dec 30-31; hours are not given.",
+   "sources": [
+    {
+     "name": "Caltrans QuickMap",
+     "url": "https://quickmap.dot.ca.gov/"
+    }
+   ]
+  }
+ ],
+ "home_front": [
+  {
+   "id": "alerts",
+   "status": "action",
+   "summary": "Coastal flood and surf alerts; Wind Advisory to 1 PM; no FEMA alerts.",
+   "items": [
+    {
+     "id": "alerts-coast-surf",
+     "tag": "ACTION",
+     "severity": "hazard",
+     "title": "High Surf Warning Dec 31–Jan 1 and Coastal Flood Advisory; Beach Boulevard seawall under repair",
+     "detail": "NWS issued a Coastal Flood Advisory through Jan 1 and a High Surf Warning from Dec 31 10 AM. Pacifica asked people to stay clear of Beach Boulevard while crews stabilize the damaged seawall, and the pier remains closed.",
+     "trend": "rising",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "NWS San Francisco alerts",
+       "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+      },
+      {
+       "name": "Redwood City Pulse",
+       "url": "https://www.rwcpulse.com/weather/2026/12/29/flooding-closes-roads-in-redwood-city-san-carlos/"
+      },
+      {
+       "name": "FEMA IPAWS (no active alerts for Pacifica)",
+       "url": "https://www.fema.gov/openfema-data-page/ipaws-archived-alerts-v1"
+      }
+     ],
+     "where": "Pacifica shoreline, Beach Blvd and pier",
+     "lat": 37.63,
+     "lon": -122.5,
+     "area": 2,
+     "action": "Keep family and pets away from Beach Boulevard, the pier, jetties and rocks; move any cars parked near the shore; plan New Year's Eve outings away from the beach.",
+     "when": "Now – Fri Jan 1, 10 AM"
+    },
+    {
+     "id": "alerts-wind",
+     "tag": "WATCH",
+     "severity": "hazard",
+     "title": "Wind Advisory until 1 PM today",
+     "detail": "NWS lists a Wind Advisory for the Peninsula coast until 1 PM; today's forecast has southwest gusts up to 45 mph and rain. Branches may be down on local streets.",
+     "trend": "easing",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "NWS San Francisco alerts",
+       "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+      },
+      {
+       "name": "NWS San Francisco forecast",
+       "url": "https://www.weather.gov/mtr"
+      }
+     ],
+     "where": "Pacifica and Peninsula coast",
+     "lat": 37.61,
+     "lon": -122.5,
+     "area": 2,
+     "action": "If power flickers or trees fall, stay indoors away from windows and report downed lines to PG&E; use extra caution driving.",
+     "when": "Until Wed 1 PM"
+    },
+    {
+     "id": "alerts-flood",
+     "tag": "WATCH",
+     "severity": "hazard",
+     "title": "Flood Watch through Jan 2; rain continues all week",
+     "detail": "Rain falls today and again Thursday night into Friday on saturated ground; bluffs and hillsides are more likely to slump. Flash flood warnings overnight were in Santa Cruz, Monterey and Sonoma, not Pacifica.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "NWS San Francisco alerts",
+       "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+      },
+      {
+       "name": "NWS San Francisco forecast",
+       "url": "https://www.weather.gov/mtr"
+      }
+     ],
+     "where": "Pacifica and Peninsula coast",
+     "lat": 37.62,
+     "lon": -122.49,
+     "area": 2,
+     "action": "If a Flood Warning is issued, avoid low underpasses, creek-side roads and bluff edges, and check Hwy 1 before driving.",
+     "when": "Now – Sat Jan 2, 4 AM"
+    }
+   ]
+  },
+  {
+   "id": "utilities",
+   "status": "watch",
+   "summary": "No Pacifica outage found; 6,835 San Mateo County customers were out Tuesday night.",
+   "items": [
+    {
+     "id": "util-pge",
+     "tag": "WATCH",
+     "severity": "hazard",
+     "title": "PG&E: storm outages in San Mateo County; none found in Pacifica",
+     "detail": "Redwood City Pulse cited 6,835 San Mateo County customers without power on Tuesday night, and about 29,000 across PG&E's area at 9 PM. We found no Pacifica outage or PSPS notice this morning, and the count may have changed since.",
+     "trend": "steady",
+     "confidence": "likely",
+     "topic": "infrastructure",
+     "sources": [
+      {
+       "name": "Redwood City Pulse",
+       "url": "https://www.rwcpulse.com/weather/2026/12/29/flooding-closes-roads-in-redwood-city-san-carlos/"
+      },
+      {
+       "name": "PG&E outage map",
+       "url": "https://pge.com/outages"
+      }
+     ],
+     "where": "San Mateo County",
+     "lat": 37.5,
+     "lon": -122.35,
+     "area": 2,
+     "action": "Check the PG&E outage map; if power is out, keep the fridge closed, use flashlights not candles, and report downed lines to PG&E."
+    }
+   ]
+  },
+  {
+   "id": "roads",
+   "status": "watch",
+   "summary": "Hwy 92 closed by flooding overnight; Hwy 1 through Pacifica was open; I-280 closures.",
+   "items": [
+    {
+     "id": "roads-92",
+     "tag": "WATCH",
+     "severity": "hazard",
+     "title": "Highway 92 closed by flooding between I-280 and Half Moon Bay overnight",
+     "detail": "The sheriff said there was no reopening time as of late Tuesday and pointed drivers to Hwy 1 through Pacifica, which Cal Fire said was open. San Carlos and Redwood City streets also flooded. Current status is unconfirmed this morning.",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "infrastructure",
+     "sources": [
+      {
+       "name": "Redwood City Pulse",
+       "url": "https://www.rwcpulse.com/weather/2026/12/29/flooding-closes-roads-in-redwood-city-san-carlos/"
+      },
+      {
+       "name": "Caltrans QuickMap",
+       "url": "https://quickmap.dot.ca.gov/"
+      }
+     ],
+     "where": "Hwy 92, San Mateo County",
+     "lat": 37.5,
+     "lon": -122.4,
+     "area": 2,
+     "action": "Check QuickMap before leaving; expect extra traffic on Hwy 1 and Skyline, and don't drive through standing water.",
+     "when": "Overnight Dec 29-30"
+    },
+    {
+     "id": "roads-280",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "I-280 full closures at San Bruno through Dec 31",
+     "detail": "Caltrans lists full closures for emergency work on Dec 29-30 and Dec 30-31, with no hours given. Hwy 1 north to Daly City and Skyline are the alternates.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "infrastructure",
+     "sources": [
+      {
+       "name": "Caltrans QuickMap",
+       "url": "https://quickmap.dot.ca.gov/"
+      }
+     ],
+     "where": "I-280, San Bruno",
+     "lat": 37.63,
+     "lon": -122.43,
+     "area": 2,
+     "when": "Through Thu Dec 31"
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "status": "clear",
+   "summary": "Air quality good (AQI 39); no local health advisories found.",
+   "items": []
+  },
+  {
+   "id": "supplies",
+   "status": "clear",
+   "summary": "No verified local supply disruptions.",
+   "items": []
+  }
+ ],
+ "readiness": {
+  "default": {
+   "task": "Move cars and outdoor items away from the shoreline and charge phones before the Dec 31 surf warning.",
+   "why": "High surf and coastal flooding build through New Year's Eve."
+  },
+  "3d": {
+   "task": "Top off the car's fuel tank and fill a few water jugs today.",
+   "why": "More rain Thursday night and Friday could close roads or cause outages."
+  },
+  "3w": {
+   "task": "Check the go-bag for medications, ID copies and a charger.",
+   "why": "Storms continue through Jan 2 and Hwy 92 flooded overnight."
+  }
+ },
+ "ladder": [
+  {
+   "level": "pacifica",
+   "summary": "Seawall repairs and the pier closure continue ahead of high surf.",
+   "items": [
+    {
+     "id": "pac-seawall",
+     "tag": "WATCH",
+     "severity": "hazard",
+     "title": "Beach Boulevard seawall being stabilized; pier closed",
+     "detail": "The city's Dec 28 release asks everyone to stay clear while crews work. A temporary berm was built last week, and officials say it cannot stop all flooding; waves of 5 feet and the Dec 31 surf warning raise the risk.",
+     "trend": "steady",
+     "confidence": "likely",
+     "topic": "infrastructure",
+     "sources": [
+      {
+       "name": "Redwood City Pulse",
+       "url": "https://www.rwcpulse.com/weather/2026/12/29/flooding-closes-roads-in-redwood-city-san-carlos/"
+      },
+      {
+       "name": "SFist",
+       "url": "https://sfist.com/2026/12/21/pacifica-prepares-for-weekend-storm-king-tides-with-temporary-berm.md"
+      }
+     ],
+     "where": "Beach Blvd, Pacifica",
+     "lat": 37.6,
+     "lon": -122.5,
+     "area": 1,
+     "action": "Avoid the area; if you live on Beach Boulevard, ask the city about sandbags and watch for evacuation notices."
+    }
+   ]
+  },
+  {
+   "level": "california",
+   "summary": "Flooding and evacuations across the coast; Sierra blizzard continues.",
+   "items": [
+    {
+     "id": "ca-storm",
+     "tag": "WATCH",
+     "severity": "hazard",
+     "title": "Flash flooding, evacuations and power outages across the Bay Area and Central Coast",
+     "detail": "NWS issued flash flood warnings for Santa Cruz, Monterey and Sonoma overnight, and reports cite evacuation orders in Marin and Santa Cruz counties. A Blizzard Warning covers the eastern Sierra slopes and Flood Watches run through Jan 2 from the Central Valley to San Diego.",
+     "trend": "steady",
+     "confidence": "likely",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "NWS San Francisco alerts",
+       "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+      },
+      {
+       "name": "Redwood City Pulse",
+       "url": "https://www.rwcpulse.com/weather/2026/12/29/flooding-closes-roads-in-redwood-city-san-carlos/"
+      }
+     ],
+     "where": "Coastal and Central California",
+     "lat": 37.0,
+     "lon": -122.0,
+     "area": 4,
+     "action": "Avoid mountain travel and flooded roads this week; check Caltrans chain controls before any Sierra trip.",
+     "when": "Through Sat Jan 2"
+    }
+   ]
+  },
+  {
+   "level": "usa",
+   "summary": "Cuba crisis at the UN; a major AI code theft.",
+   "items": [
+    {
+     "id": "us-cuba",
+     "tag": "WATCH",
+     "severity": "critical",
+     "title": "Trump says US talks with Cuba are daily; UN council condemns the Havana strike",
+     "detail": "Trump said Rubio had 'good talks' with Cuba and suggested its weapons may have come from Iran. At an emergency UN Security Council meeting the US stood isolated, and Guterres called the strike a violation of international law.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo"
+      },
+      {
+       "name": "Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+      }
+     ],
+     "where": "Havana, Cuba",
+     "lat": 23.13,
+     "lon": -82.35,
+     "area": 4,
+     "action": "No action; if you have Cuba or Caribbean travel, check airline and State Dept notices (Cuba is Level 3)."
+    },
+    {
+     "id": "us-google",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Google says Gemini 4 AI code was stolen in a Christmas intrusion",
+     "detail": "Google disclosed that a hacker took code for its Gemini 4 models on Dec 24-25. Neither BBC nor AP's summaries mention user data or any step for customers.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "cyber",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo"
+      },
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/business/article/hacker-stole-gemini-4-ai-code-in-christmas-22602513.php"
+      }
+     ],
+     "where": "United States",
+     "lat": 37.42,
+     "lon": -122.08,
+     "area": 2
+    },
+    {
+     "id": "us-eaststorm",
+     "tag": "INFO",
+     "severity": "hazard",
+     "title": "Six dead in East Coast storm as West Coast braces",
+     "detail": "BBC reports power cuts, falling trees and road problems in the eastern US.",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o"
+      }
+     ],
+     "where": "US East Coast",
+     "lat": 40.0,
+     "lon": -75.0,
+     "area": 4
+    }
+   ]
+  },
+  {
+   "level": "west",
+   "summary": "Deadly strikes in Ukraine before a New Year truce; German blast probe.",
+   "items": [
+    {
+     "id": "west-ukraine",
+     "tag": "WATCH",
+     "severity": "critical",
+     "title": "Russia and Ukraine trade deadly strikes ahead of New Year ceasefire and prisoner swap",
+     "detail": "Overnight barrages cut power and water in Kyiv and nine other regions and trapped miners underground, per Al Jazeera, with at least one killed. A swap is due today and a truce follows, though earlier holiday truces were poorly observed.",
+     "trend": "rising",
+     "confidence": "confirmed",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo"
+      },
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/article/russia-hits-ukrainian-military-and-energy-sites-22602518.php"
+      }
+     ],
+     "where": "Ukraine",
+     "lat": 49.0,
+     "lon": 32.0,
+     "area": 4,
+     "action": "No action; watch whether the truce takes hold Dec 31."
+    },
+    {
+     "id": "west-germany",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Eight killed in German building collapse; police investigate explosion",
+     "detail": "Police want to question a hospitalized resident and are examining footage that appears to show a glow before the collapse. A seven-year-old girl was among the dead.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "public-safety",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o"
+      },
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/article/german-police-seek-to-question-hospitalized-man-22602574.php"
+      }
+     ],
+     "where": "Western Germany",
+     "lat": 51.0,
+     "lon": 7.5,
+     "area": 2
+    }
+   ]
+  },
+  {
+   "level": "asia",
+   "summary": "Bangladesh crackdown; Pentagon and China at sea.",
+   "items": [
+    {
+     "id": "asia-bangladesh",
+     "tag": "WATCH",
+     "severity": "elevated",
+     "title": "Bangladesh launches a nationwide security operation after deadly clashes",
+     "detail": "At least 17 died and about 200 were hurt Monday when Hasina's attempt to return from India drew clashes; troops are in five districts and nearly 30 have died this month. The Awami League remains banned.",
+     "trend": "rising",
+     "confidence": "confirmed",
+     "topic": "political",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return"
+      }
+     ],
+     "where": "Bangladesh",
+     "lat": 23.7,
+     "lon": 90.4,
+     "area": 3,
+     "action": "No action; if you have family or travel there, follow State Dept notices."
+    },
+    {
+     "id": "asia-china",
+     "tag": "INFO",
+     "severity": "watch",
+     "title": "Pentagon says China stepped up operations around Taiwan; new runway near completion on Antelope Reef",
+     "detail": "An annual Pentagon assessment says China increased its pace of operations around Taiwan in 2025. The Guardian reports a runway in the Paracels nearing completion, with experts saying it would help China pressure Vietnam.",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/article/pentagon-says-china-has-advanced-its-military-22602548.php"
+      },
+      {
+       "name": "Guardian",
+       "url": "https://www.theguardian.com/world"
+      }
+     ],
+     "where": "Taiwan Strait and South China Sea",
+     "lat": 16.5,
+     "lon": 112.0,
+     "area": 4
+    }
+   ]
+  },
+  {
+   "level": "world",
+   "summary": "Ship hit off UAE; Sudan–Ethiopia tension; Gaza flooding.",
+   "items": [
+    {
+     "id": "w-uae-ship",
+     "tag": "WATCH",
+     "severity": "elevated",
+     "title": "Vessel ablaze after projectile strike off UAE coast",
+     "detail": "A UK maritime agency says an unidentified projectile hit the vessel; no attribution or casualty figures were in the early AP report. Similar strikes have hit ships off the UAE through 2026 and the State Dept lists the UAE at Level 3.",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/business/article/a-vessel-is-ablaze-after-a-projectile-strike-off-22602547.php"
+      },
+      {
+       "name": "State Dept",
+       "url": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories.html"
+      }
+     ],
+     "where": "Off UAE coast",
+     "lat": 25.5,
+     "lon": 56.0,
+     "area": 4,
+     "action": "No action; watch for fuel-price or shipping effects if Gulf strikes continue."
+    },
+    {
+     "id": "w-sudan",
+     "tag": "WATCH",
+     "severity": "elevated",
+     "title": "Ethiopia accuses Sudan's army of trying to drag it into the civil war as thousands flee",
+     "detail": "Ethiopia's foreign minister rejected Sudan's claim that it backs the RSF, and AP reports thousands fleeing border fighting.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/article/ethiopia-accuses-sudan-s-army-of-trying-to-drag-22602551.php"
+      }
+     ],
+     "where": "Sudan–Ethiopia border",
+     "lat": 12.9,
+     "lon": 36.15,
+     "area": 3,
+     "action": "No action; follow UN and State Dept notices if you have family there."
+    },
+    {
+     "id": "w-gaza",
+     "tag": "INFO",
+     "severity": "elevated",
+     "title": "UN warns heavy rain is worsening Gaza crisis as tents flood for a second day",
+     "detail": "Flooding hit 16 displacement sites and more than 3,100 people, and crews lack pumps and fuel, per Al Jazeera citing UN reports.",
+     "trend": "steady",
+     "confidence": "likely",
+     "topic": "public-safety",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/"
+      }
+     ],
+     "where": "Gaza",
+     "lat": 31.5,
+     "lon": 34.45,
+     "area": 2
+    },
+    {
+     "id": "w-oil",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Oil falls about 5% in a day; Wall Street slips on tech pullback",
+     "detail": "Brent fell 4.9% to $85 and WTI 2.9% to $76.68; the VIX is a calm 15.7. The S&P 500 reading failed to load today, and AP reports tech stocks pulled back.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "economy",
+     "sources": [
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/business/"
+      }
+     ],
+     "where": "Global markets",
+     "area": 5
+    }
+   ]
+  }
+ ],
+ "sources_used": [
+  {
+   "name": "NWS San Francisco alerts",
+   "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+  },
+  {
+   "name": "NWS San Francisco forecast",
+   "url": "https://www.weather.gov/mtr"
+  },
+  {
+   "name": "FEMA IPAWS (no active alerts for Pacifica)",
+   "url": "https://www.fema.gov/openfema-data-page/ipaws-archived-alerts-v1"
+  },
+  {
+   "name": "Caltrans QuickMap",
+   "url": "https://quickmap.dot.ca.gov/"
+  },
+  {
+   "name": "Redwood City Pulse",
+   "url": "https://www.rwcpulse.com/weather/2026/12/29/flooding-closes-roads-in-redwood-city-san-carlos/"
+  },
+  {
+   "name": "PG&E outages",
+   "url": "https://pge.com/outages"
+  },
+  {
+   "name": "BBC",
+   "url": "https://www.bbc.co.uk/news"
+  },
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/"
+  },
+  {
+   "name": "NPR",
+   "url": "https://www.npr.org/sections/world/"
+  },
+  {
+   "name": "SFGate/AP",
+   "url": "https://www.sfgate.com/news/world/"
+  },
+  {
+   "name": "Guardian",
+   "url": "https://www.theguardian.com/world"
+  },
+  {
+   "name": "KQED",
+   "url": "https://www.kqed.org/news"
+  },
+  {
+   "name": "DreamHost status",
+   "url": "https://www.dreamhoststatus.com/"
+  }
+ ]
+}
