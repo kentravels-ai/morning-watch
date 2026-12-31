@@ -1,0 +1,655 @@
+{
+ "schema": 1,
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T04:30:00-08:00",
+ "overall": {
+  "level": "serious",
+  "headline": "High surf warning starts this morning on the Pacifica coast; Iran strike reports and the Cuba crisis keep the world tense.",
+  "bluf": "NWS has a High Surf Warning from 10 AM today to 10 AM Jan 1, a Coastal Flood Advisory to the same time, and a Flood Watch through Jan 2 4 AM, with more rain tonight. Stay off the shoreline, pier and Beach Boulevard, and plan New Year's Eve away from the beach. No FEMA alerts or Pacifica outages were found. Abroad, reports that Trump is weighing a large attack on Iran pushed oil up about 4%, while a Russia-Ukraine New Year truce appears to be holding."
+ },
+ "status": {
+  "local": {
+   "level": "strained",
+   "note": "High Surf Warning from 10 AM; Flood Watch to Jan 2."
+  },
+  "regional": {
+   "level": "strained",
+   "note": "Flood warnings from Sacramento to Ventura; Sierra blizzard."
+  },
+  "world": {
+   "level": "serious",
+   "note": "Iran strike reports; Cuba crisis; Kashmir avalanche."
+  }
+ },
+ "changes": [
+  "New: The High Surf Warning begins at 10 AM today (Advisory until then) and runs to 10 AM Jan 1; the Coastal Flood Advisory also runs to Jan 1 10 AM (NWS, issued Dec 30 11:52 PM).",
+  "Update: NWS reissued the Flood Watch at 3:52 AM today, now through Jan 2 4 AM. Last night's Wind Advisory has ended and a Flood Advisory for San Mateo County expired at 4:45 AM.",
+  "New: The City of San Mateo declared a local emergency after Tuesday's downpour (KQED, Dec 30).",
+  "New: Reports say Trump is weighing a large attack on Iran; Iran says it is 'locked and loaded' and Brent rose more than 4% (Guardian, Al Jazeera, Dec 31).",
+  "New: Russia and Ukraine began a 48-hour New Year truce and swapped 700 prisoners of war, part of the largest exchange of the war (AP, BBC, NPR, Dec 31).",
+  "Update: The US embassy in Havana urged Americans to consider leaving Cuba, and Trump notified Congress of the strike (Guardian, AP, Dec 30-31).",
+  "New: An avalanche in Kashmir's Gurez Valley killed at least 65 (NPR, AP, Dec 31).",
+  "Dropped for lack of new reporting: Highway 92 flooding closure, PG&E outage counts, Bangladesh crackdown, UAE ship strike, Gaza flooding, Google code theft, German building collapse."
+ ],
+ "coming_up": [
+  {
+   "when": "Today 10 AM – Fri Jan 1 10 AM",
+   "date": "2026-12-31",
+   "level": "pacifica",
+   "title": "High Surf Warning and Coastal Flood Advisory, Peninsula coast",
+   "detail": "Stay off jetties, piers and rocks. Surf forecast peaks around Jan 1-2.",
+   "sources": [
+    {
+     "name": "NWS San Francisco alerts",
+     "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+    }
+   ]
+  },
+  {
+   "when": "Thu night – Fri",
+   "date": "2026-12-31",
+   "level": "pacifica",
+   "title": "More rain: a quarter to half inch Thursday night and again New Year's Day",
+   "detail": "Flood Watch stands to Jan 2 4 AM; northwest gusts to 37 mph Friday night.",
+   "sources": [
+    {
+     "name": "NWS San Francisco alerts",
+     "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+    },
+    {
+     "name": "NWS San Francisco forecast",
+     "url": "https://www.weather.gov/mtr"
+    }
+   ]
+  },
+  {
+   "when": "Through Fri evening, Jan 1",
+   "date": "2027-01-01",
+   "level": "west",
+   "title": "Russia–Ukraine 48-hour New Year truce",
+   "detail": "A third truce is set for Jan 6-8, per NPR.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+    }
+   ]
+  },
+  {
+   "when": "Mon Jan 4 – Wed Jan 6",
+   "date": "2027-01-04",
+   "level": "california",
+   "title": "Caltrans emergency closures: I-280 San Bruno; one-way traffic on Hwy 1 Pescadero and Hwy 84 San Gregorio",
+   "detail": "Full I-280 closures are listed Jan 4-6; hours are not given.",
+   "sources": [
+    {
+     "name": "Caltrans QuickMap",
+     "url": "https://quickmap.dot.ca.gov/"
+    }
+   ]
+  }
+ ],
+ "home_front": [
+  {
+   "id": "alerts",
+   "status": "action",
+   "summary": "High Surf Warning from 10 AM; Flood Watch to Jan 2; no FEMA alerts.",
+   "items": [
+    {
+     "id": "alerts-surf",
+     "tag": "ACTION",
+     "severity": "hazard",
+     "title": "High Surf Warning from 10 AM today; Coastal Flood Advisory to Jan 1",
+     "detail": "NWS has a High Surf Warning from 10 AM today to 10 AM Jan 1 for the Peninsula coast, with life-threatening surf, and a Coastal Flood Advisory to the same time. The damaged Beach Boulevard seawall and the closed pier are most exposed; no FEMA IPAWS alert is in effect for Pacifica.",
+     "trend": "rising",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "NWS San Francisco alerts",
+       "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+      },
+      {
+       "name": "FEMA IPAWS (no active alerts for Pacifica)",
+       "url": "https://www.fema.gov/openfema-data-page/ipaws-archived-alerts-v1"
+      }
+     ],
+     "where": "Pacifica shoreline, Beach Blvd and pier",
+     "lat": 37.63,
+     "lon": -122.5,
+     "area": 2,
+     "action": "Stay off the beach, pier, jetties and rocks; keep kids and pets away from Beach Boulevard; move cars parked near the shore; hold New Year's Eve outings away from the water.",
+     "when": "Today 10 AM – Fri Jan 1 10 AM"
+    },
+    {
+     "id": "alerts-flood",
+     "tag": "WATCH",
+     "severity": "hazard",
+     "title": "Flood Watch reissued through Jan 2; heavy rain tonight",
+     "detail": "NWS reissued the Flood Watch at 3:52 AM for the Peninsula coast and Santa Cruz Mountains. Rain continues today, then a quarter to half inch Thursday night and again on New Year's Day on saturated ground.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "NWS San Francisco alerts",
+       "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+      },
+      {
+       "name": "NWS San Francisco forecast",
+       "url": "https://www.weather.gov/mtr"
+      }
+     ],
+     "where": "Pacifica and Peninsula coast",
+     "lat": 37.62,
+     "lon": -122.49,
+     "area": 2,
+     "action": "If a Flood Warning is issued, avoid creek-side roads, low underpasses and bluff edges, and check Hwy 1 before driving.",
+     "when": "Now – Sat Jan 2, 4 AM"
+    }
+   ]
+  },
+  {
+   "id": "utilities",
+   "status": "clear",
+   "summary": "No Pacifica outage or PSPS notice found.",
+   "items": [
+    {
+     "id": "util-pge",
+     "tag": "INFO",
+     "severity": "hazard",
+     "title": "No Pacifica power outage or PSPS notice found; more rain tonight",
+     "detail": "We found no PG&E outage or shutoff notice for Pacifica this morning, but could not confirm live outage counts. Another round of rain arrives tonight.",
+     "trend": "steady",
+     "confidence": "likely",
+     "topic": "infrastructure",
+     "sources": [
+      {
+       "name": "PG&E outage map",
+       "url": "https://pge.com/outages"
+      }
+     ],
+     "where": "Pacifica",
+     "lat": 37.61,
+     "lon": -122.49,
+     "area": 1
+    }
+   ]
+  },
+  {
+   "id": "roads",
+   "status": "watch",
+   "summary": "No verified Hwy 1 closure in Pacifica; I-280 San Bruno work.",
+   "items": [
+    {
+     "id": "roads-280",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "I-280 San Bruno: full closure window ends this morning; more closures Jan 4-6",
+     "detail": "Caltrans lists a full emergency closure Dec 30-31 and more full closures Jan 4-6, with no hours given. Hwy 1 north to Daly City and Skyline are the alternates. Caltrans lists no Hwy 1 closure in Pacifica.",
+     "trend": "easing",
+     "confidence": "confirmed",
+     "topic": "infrastructure",
+     "sources": [
+      {
+       "name": "Caltrans QuickMap",
+       "url": "https://quickmap.dot.ca.gov/"
+      }
+     ],
+     "where": "I-280, San Bruno",
+     "lat": 37.63,
+     "lon": -122.43,
+     "area": 2,
+     "when": "Through Thu Dec 31"
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "status": "clear",
+   "summary": "Air quality moderate (AQI 51); one California cheese recall.",
+   "items": [
+    {
+     "id": "health-cheese",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Point Reyes Farmstead Cheese recalls soft-ripened cheeses for Listeria",
+     "detail": "The Petaluma company is recalling all soft-ripened cheeses still within shelf life over possible Listeria contamination (FDA, Dec 30). Pregnant people, older adults and anyone immunocompromised are most at risk.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "health",
+     "sources": [
+      {
+       "name": "FDA recall notice",
+       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened"
+      }
+     ],
+     "where": "Petaluma, CA (sold in California)",
+     "lat": 38.23,
+     "lon": -122.64,
+     "area": 2,
+     "action": "If you have this brand's soft-ripened cheese, throw it out or return it."
+    }
+   ]
+  },
+  {
+   "id": "supplies",
+   "status": "clear",
+   "summary": "No verified local supply disruptions.",
+   "items": []
+  }
+ ],
+ "readiness": {
+  "default": {
+   "task": "Move cars and outdoor items away from the shoreline and charge phones before the 10 AM surf warning.",
+   "why": "High surf and more rain build through New Year's Day."
+  },
+  "3d": {
+   "task": "Fill the gas tank and a few water jugs today.",
+   "why": "More rain tonight and Friday could close roads or cause outages."
+  },
+  "3w": {
+   "task": "Check the go-bag for medications, ID copies and a charger.",
+   "why": "The Flood Watch runs through Jan 2."
+  }
+ },
+ "ladder": [
+  {
+   "level": "pacifica",
+   "summary": "Seawall repairs and pier closure continue ahead of high surf.",
+   "items": [
+    {
+     "id": "pac-seawall",
+     "tag": "INFO",
+     "severity": "hazard",
+     "title": "Beach Boulevard seawall and pier: no new reports since Dec 30",
+     "detail": "The city has asked people to stay clear while crews stabilize the seawall; a temporary berm cannot stop all flooding. No update was found today, and the Jan 1 surf peak raises the risk.",
+     "trend": "steady",
+     "confidence": "likely",
+     "topic": "infrastructure",
+     "sources": [
+      {
+       "name": "Redwood City Pulse",
+       "url": "https://www.rwcpulse.com/weather/2026/12/29/flooding-closes-roads-in-redwood-city-san-carlos/"
+      }
+     ],
+     "where": "Beach Blvd, Pacifica",
+     "lat": 37.6,
+     "lon": -122.5,
+     "area": 1
+    }
+   ]
+  },
+  {
+   "level": "california",
+   "summary": "Storm moves south with flood warnings; blizzard in the Sierra.",
+   "items": [
+    {
+     "id": "ca-storm",
+     "tag": "WATCH",
+     "severity": "hazard",
+     "title": "Storm hits Southern California after flooding the Bay Area and Central Coast",
+     "detail": "NWS has flash flood warnings for Ventura and San Luis Obispo counties, flood warnings for Kern and Sacramento, a Blizzard Warning for the eastern Sierra slopes and high wind warnings around Los Angeles. AP says the storm will disrupt New Year's plans.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/article/massive-winter-storm-slams-southern-california-22604053.php"
+      },
+      {
+       "name": "NWS San Francisco alerts",
+       "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+      }
+     ],
+     "where": "California",
+     "lat": 35.5,
+     "lon": -119.5,
+     "area": 4,
+     "action": "Avoid mountain and flooded-road travel through Jan 2; check Caltrans chain controls before any Sierra trip.",
+     "when": "Through Sat Jan 2"
+    },
+    {
+     "id": "ca-sanmateo",
+     "tag": "INFO",
+     "severity": "hazard",
+     "title": "City of San Mateo declares local emergency after Tuesday's downpour",
+     "detail": "KQED reports the declaration came after a day of very heavy rain; Sonoma County got 2.5 inches in three hours.",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "KQED",
+       "url": "https://www.kqed.org/news"
+      }
+     ],
+     "where": "San Mateo",
+     "lat": 37.56,
+     "lon": -122.32,
+     "area": 2
+    },
+    {
+     "id": "ca-rose",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Rose Parade postponed for the first time in its history",
+     "detail": "BBC reports the Jan 1 parade in Pasadena was postponed because of the storm. We could not confirm the new date.",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "public-safety",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo"
+      }
+     ],
+     "where": "Pasadena",
+     "lat": 34.15,
+     "lon": -118.14,
+     "area": 1
+    }
+   ]
+  },
+  {
+   "level": "usa",
+   "summary": "Cuba crisis continues; Chinese car ban signed.",
+   "items": [
+    {
+     "id": "us-cuba",
+     "tag": "WATCH",
+     "severity": "critical",
+     "title": "US urges Americans to consider leaving Cuba; Trump tells Congress strike was 'limited, measured'",
+     "detail": "The US embassy in Havana urged Americans to consider leaving, per the Guardian, as Díaz-Canel vowed never to surrender. Trump formally notified Congress of the shipyard strike, and lawmakers and experts question whether Cuba's drone program was an imminent threat.",
+     "trend": "rising",
+     "confidence": "confirmed",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "Guardian",
+       "url": "https://www.theguardian.com/world"
+      },
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/sections/world/"
+      }
+     ],
+     "where": "Havana, Cuba",
+     "lat": 23.13,
+     "lon": -82.35,
+     "area": 4,
+     "action": "If you have Cuba travel or family there, check State Dept notices (Cuba is Level 3) and airline updates."
+    },
+    {
+     "id": "us-cars",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Trump signs ban on Chinese car sales in the US",
+     "detail": "BBC and the Guardian report the law bars Chinese-made cars until at least 2042, citing national security and jobs.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "economy",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news"
+      },
+      {
+       "name": "Guardian",
+       "url": "https://www.theguardian.com/world"
+      }
+     ],
+     "where": "United States",
+     "lat": 38.9,
+     "lon": -77.0,
+     "area": 3
+    }
+   ]
+  },
+  {
+   "level": "west",
+   "summary": "New Year truce in Ukraine holds so far.",
+   "items": [
+    {
+     "id": "west-ukraine",
+     "tag": "WATCH",
+     "severity": "elevated",
+     "title": "Russia–Ukraine 48-hour truce appears to hold as 700 prisoners are swapped",
+     "detail": "The truce began at midnight Moscow time and runs to the evening of Jan 1, after deadly strikes on Dec 30. NPR says a third truce is set for Jan 6-8; earlier holiday truces were poorly observed.",
+     "trend": "easing",
+     "confidence": "confirmed",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+      },
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/article/russia-and-ukraine-enter-2-day-new-year-22604125.php"
+      }
+     ],
+     "where": "Ukraine",
+     "lat": 49.0,
+     "lon": 32.0,
+     "area": 4,
+     "action": "No action; watch whether strikes resume after Jan 1."
+    },
+    {
+     "id": "west-woolworths",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Woolworths says December cyber-attack cost it A$647 million",
+     "detail": "BBC reports the retailer shut its website earlier this month after hackers got into its systems.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "cyber",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news"
+      }
+     ],
+     "where": "Australia",
+     "lat": -33.87,
+     "lon": 151.2,
+     "area": 3
+    },
+    {
+     "id": "west-israel",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Netanyahu, out of office after losing the Oct 27 election, challenges the new government",
+     "detail": "AP says critics accuse him of inciting chaos by questioning the legitimacy of the Eisenkot-led government.",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "political",
+     "sources": [
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/article/a-defiant-netanyahu-draws-accusations-of-22604051.php"
+      }
+     ],
+     "where": "Israel",
+     "lat": 31.77,
+     "lon": 35.21,
+     "area": 2
+    }
+   ]
+  },
+  {
+   "level": "asia",
+   "summary": "Deadly Kashmir avalanche.",
+   "items": [
+    {
+     "id": "asia-kashmir",
+     "tag": "WATCH",
+     "severity": "elevated",
+     "title": "Avalanche buries village in Indian-administered Kashmir; at least 65 dead",
+     "detail": "An Indian minister said at least 65 were killed in Gurez Valley after days of heavy snow; bad weather is hampering recovery. Early BBC reports said 28 dead and more than 60 missing, so the toll may still change.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/31/g-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news"
+      }
+     ],
+     "where": "Gurez Valley, Kashmir",
+     "lat": 34.63,
+     "lon": 74.83,
+     "area": 3,
+     "action": "No action; follow State Dept notices if you have family or travel there."
+    }
+   ]
+  },
+  {
+   "level": "world",
+   "summary": "Iran strike reports lift oil; Sudan and Niger crises.",
+   "items": [
+    {
+     "id": "w-iran",
+     "tag": "WATCH",
+     "severity": "elevated",
+     "title": "Reports Trump weighs large attack on Iran; Iran says it is 'locked and loaded'",
+     "detail": "The Guardian says reports describe a major attack to force Iran back to talks; Iran's foreign minister says forces are more ready than at any time since the war began in February. Brent rose more than 4% (Al Jazeera), though no decision is confirmed.",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/"
+      },
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/"
+      }
+     ],
+     "where": "Iran and the Gulf",
+     "lat": 32.0,
+     "lon": 53.0,
+     "area": 5,
+     "action": "If strikes begin, expect higher fuel prices; keep the car's tank above half and check State Dept Gulf notices if you travel.",
+     "when": "Unclear"
+    },
+    {
+     "id": "w-sudan",
+     "tag": "INFO",
+     "severity": "elevated",
+     "title": "Drone strike on Gedaref hotel kills Al Jazeera cameraman",
+     "detail": "BBC reports multiple explosions across Gedaref city in eastern Sudan.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/"
+      }
+     ],
+     "where": "Gedaref, Sudan",
+     "lat": 14.03,
+     "lon": 35.38,
+     "area": 2
+    },
+    {
+     "id": "w-niger",
+     "tag": "INFO",
+     "severity": "watch",
+     "title": "Tens of thousands of Mahamid Arabs flee Niger ahead of a junta expulsion order",
+     "detail": "Rights groups call the order unlawful and say it could leave the nomads stateless.",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "political",
+     "sources": [
+      {
+       "name": "Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order"
+      }
+     ],
+     "where": "Niger",
+     "lat": 16.0,
+     "lon": 8.0,
+     "area": 3
+    }
+   ]
+  }
+ ],
+ "sources_used": [
+  {
+   "name": "NWS San Francisco alerts",
+   "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+  },
+  {
+   "name": "NWS San Francisco forecast",
+   "url": "https://www.weather.gov/mtr"
+  },
+  {
+   "name": "FEMA IPAWS",
+   "url": "https://www.fema.gov/openfema-data-page/ipaws-archived-alerts-v1"
+  },
+  {
+   "name": "Caltrans QuickMap",
+   "url": "https://quickmap.dot.ca.gov/"
+  },
+  {
+   "name": "PG&E outages",
+   "url": "https://pge.com/outages"
+  },
+  {
+   "name": "FDA recalls",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+  },
+  {
+   "name": "BBC",
+   "url": "https://www.bbc.co.uk/news"
+  },
+  {
+   "name": "Guardian",
+   "url": "https://www.theguardian.com/world"
+  },
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/"
+  },
+  {
+   "name": "NPR",
+   "url": "https://www.npr.org/sections/world/"
+  },
+  {
+   "name": "SFGate/AP",
+   "url": "https://www.sfgate.com/news/world/"
+  },
+  {
+   "name": "KQED",
+   "url": "https://www.kqed.org/news"
+  },
+  {
+   "name": "DreamHost status (nothing new in 36h)",
+   "url": "https://www.dreamhoststatus.com/"
+  }
+ ]
+}
