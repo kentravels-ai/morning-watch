@@ -1,0 +1,675 @@
+{
+ "schema": 1,
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T04:05:00-08:00",
+ "overall": {
+  "level": "strained",
+  "headline": "High surf warning ends at 10 AM; another wet, gusty storm arrives Saturday night. Iran and Cuba stay tense.",
+  "bluf": "NWS's High Surf Warning and Coastal Flood Advisory for the Pacifica coast run until 10 AM today, so stay off the shore and pier until they end. Forecasters expect a quieter New Year's Day, then another storm Saturday night into Sunday with half to three-quarters of an inch of rain in Pacifica and gusts near 37 mph. No FEMA alerts or Pacifica outages were found. Abroad, Trump says nothing against Iran is imminent while oil and yields rose on Thursday, and Russia-Ukraine's New Year truce is fraying at the edges."
+ },
+ "status": {
+  "local": {
+   "level": "strained",
+   "note": "Surf warning to 10 AM; next storm Sat night."
+  },
+  "regional": {
+   "level": "strained",
+   "note": "Flooding and a tornado in SoCal; Sierra blizzard."
+  },
+  "world": {
+   "level": "serious",
+   "note": "US-Iran and US-Cuba tension; Kashmir avalanche."
+  }
+ },
+ "changes": [
+  "Update: The High Surf Warning and Coastal Flood Advisory still end at 10 AM today (NWS). Forecasters describe a quieter Friday, with under a quarter inch of rain around the Bay.",
+  "New: The next storm arrives Saturday night into Sunday, with 1 to 1.5 inches of rain region-wide and gusts of 45 to 50 mph possible; the North Bay could get 5 to 7 inches Monday to Wednesday (NWS discussion, KQED).",
+  "New: A tornado hit Los Angeles and the Rose Parade was postponed; 35,000+ customers lost power statewide Thursday (BBC).",
+  "Update: Trump said nothing is imminent against Iran after reports he was weighing strikes; Iran will host five regional foreign ministers (BBC, Al Jazeera).",
+  "New: Trump raised tariffs on Canadian cars and parts to 35% and invoked the Communist Control Act over Cuba (Guardian, BBC).",
+  "Update: The Kashmir avalanche toll is put at 40+ dead by BBC and at least 65 feared dead by AP, with dozens missing.",
+  "New: DR Congo and rebel groups agreed a one-month humanitarian ceasefire in the Ebola-affected east (Guardian).",
+  "Dropped for lack of new reporting: the San Mateo emergency declaration, the Chinese car ban, Woolworths, Niger, Sudan and the I-280 closure that has ended."
+ ],
+ "coming_up": [
+  {
+   "when": "Until 10 AM today",
+   "date": "2027-01-01",
+   "level": "pacifica",
+   "title": "High Surf Warning and Coastal Flood Advisory end",
+   "detail": "Sneaker waves and rip currents remain a risk into the weekend.",
+   "sources": [
+    {
+     "name": "NWS San Francisco alerts",
+     "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+    }
+   ]
+  },
+  {
+   "when": "Sat 10 PM – Sun",
+   "date": "2027-01-02",
+   "level": "pacifica",
+   "title": "Next storm: rain and gusty wind",
+   "detail": "Pacifica forecast: half to three-quarter inch of rain Sunday, gusts to 37 mph. NWS says gusts of 45 to 50 mph are possible around the Bay and a Wind Advisory may follow.",
+   "sources": [
+    {
+     "name": "NWS San Francisco forecast",
+     "url": "https://www.weather.gov/mtr"
+    },
+    {
+     "name": "NWS Bay Area forecast discussion",
+     "url": "https://forecast.weather.gov/product.php?site=MTR&issuedby=MTR&product=AFD"
+    }
+   ]
+  },
+  {
+   "when": "Mon Jan 4 – Wed Jan 6",
+   "date": "2027-01-04",
+   "level": "california",
+   "title": "More heavy rain in the North Bay",
+   "detail": "NWS discussion says 5 to 7 inches possible Monday to Wednesday, with river flooding more likely.",
+   "sources": [
+    {
+     "name": "NWS Bay Area forecast discussion",
+     "url": "https://forecast.weather.gov/product.php?site=MTR&issuedby=MTR&product=AFD"
+    }
+   ]
+  },
+  {
+   "when": "Mon Jan 4 – Thu Jan 7",
+   "date": "2027-01-04",
+   "level": "california",
+   "title": "Caltrans full closures of I-280 at San Bruno; one-way traffic on Hwy 1 near Pescadero",
+   "detail": "Emergency work; hours not listed. Full closures are listed for Jan 4-7 on I-280.",
+   "sources": [
+    {
+     "name": "Caltrans QuickMap",
+     "url": "https://quickmap.dot.ca.gov/"
+    }
+   ]
+  },
+  {
+   "when": "Jan 6 – 8",
+   "date": "2027-01-06",
+   "level": "west",
+   "title": "Third holiday Russia-Ukraine truce planned",
+   "detail": "NPR reported the plan on Dec 31.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/world/"
+    }
+   ]
+  }
+ ],
+ "home_front": [
+  {
+   "id": "alerts",
+   "status": "action",
+   "summary": "High Surf Warning until 10 AM; no FEMA alerts.",
+   "items": [
+    {
+     "id": "alerts-surf",
+     "tag": "ACTION",
+     "severity": "hazard",
+     "title": "High Surf Warning and Coastal Flood Advisory until 10 AM today",
+     "detail": "NWS warns of life-threatening surf and coastal flooding on the San Francisco Peninsula coast until 10 AM. Waves of 25 to 30 feet are possible, and sneaker waves and rip currents remain a risk through the weekend.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "NWS San Francisco alerts",
+       "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+      },
+      {
+       "name": "NWS Bay Area forecast discussion",
+       "url": "https://forecast.weather.gov/product.php?site=MTR&issuedby=MTR&product=AFD"
+      }
+     ],
+     "action": "Stay off the beach, jetties, the pier and Beach Boulevard until the warning ends and hazardous conditions ease; keep children and pets back from the shore.",
+     "when": "Until Fri 10 AM",
+     "where": "Pacifica coast",
+     "lat": 37.6138,
+     "lon": -122.4869,
+     "area": 2
+    },
+    {
+     "id": "alerts-flood",
+     "tag": "WATCH",
+     "severity": "hazard",
+     "title": "Saturated ground; next storm Saturday night",
+     "detail": "The NWS Flood Watch covers the Bay Area into late Friday night, with soils very saturated. Another storm follows Saturday night with gusts that could down trees and power lines, and shallow landslides are possible.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "NWS Bay Area forecast discussion",
+       "url": "https://forecast.weather.gov/product.php?site=MTR&issuedby=MTR&product=AFD"
+      },
+      {
+       "name": "KQED",
+       "url": "https://www.kqed.org/news/12116011/the-bay-areas-been-battered-by-storms-heres-whats-ahead"
+      }
+     ],
+     "action": "If rain or wind worsens, stay off steep slopes and avoid driving through water; charge phones and batteries before Saturday night.",
+     "when": "Through Sun Jan 3",
+     "where": "Pacifica and Peninsula",
+     "lat": 37.6138,
+     "lon": -122.4869,
+     "area": 2
+    }
+   ]
+  },
+  {
+   "id": "utilities",
+   "status": "clear",
+   "summary": "No Pacifica outage or PSPS notice found.",
+   "items": [
+    {
+     "id": "util-pge",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "No Pacifica power outage found; Sunday winds are the risk",
+     "detail": "We found no PG&E outage or shutoff report for Pacifica this morning, but live counts could not be checked. BBC reported more than 35,000 customers statewide without power Thursday. Gusty wind Saturday night could bring new outages.",
+     "trend": "steady",
+     "confidence": "likely",
+     "topic": "infrastructure",
+     "sources": [
+      {
+       "name": "PG&E outages",
+       "url": "https://pge.com/outages"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/world"
+      }
+     ],
+     "where": "Pacifica",
+     "lat": 37.6138,
+     "lon": -122.4869,
+     "area": 2
+    }
+   ]
+  },
+  {
+   "id": "roads",
+   "status": "clear",
+   "summary": "No Hwy 1 closure in Pacifica found; I-280 closures Jan 4-7.",
+   "items": [
+    {
+     "id": "roads-280",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "I-280 at San Bruno: full emergency closures listed Jan 4-7",
+     "detail": "Caltrans lists full closures for emergency work on each day from Jan 4 to 7, with hours not given. Hwy 1 north and Skyline are the alternates. Caltrans lists no Hwy 1 closure in Pacifica, and Hwy 1 near Pescadero has one-way traffic Jan 4-7.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "infrastructure",
+     "sources": [
+      {
+       "name": "Caltrans QuickMap",
+       "url": "https://quickmap.dot.ca.gov/"
+      }
+     ],
+     "where": "I-280, San Bruno",
+     "when": "Mon Jan 4 – Thu Jan 7",
+     "lat": 37.63,
+     "lon": -122.43,
+     "area": 2,
+     "action": "Check QuickMap before driving to SFO, San Bruno or the city on those days."
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "status": "clear",
+   "summary": "Air quality good (AQI 44); one California cheese recall.",
+   "items": [
+    {
+     "id": "health-cheese",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Point Reyes Farmstead Cheese recalls soft-ripened cheeses for Listeria",
+     "detail": "The Petaluma company is recalling all soft-ripened cheeses within shelf life over possible Listeria (FDA, Dec 30). Pregnant people, older adults and those with weak immune systems are most at risk.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "health",
+     "sources": [
+      {
+       "name": "FDA recalls",
+       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+      }
+     ],
+     "action": "Check the fridge for these cheeses and throw them out or return them.",
+     "where": "California"
+    }
+   ]
+  },
+  {
+   "id": "supplies",
+   "status": "clear",
+   "summary": "No verified local supply disruptions.",
+   "items": []
+  }
+ ],
+ "readiness": {
+  "default": {
+   "task": "Clear leaves from storm drains near your home and check flashlight batteries before Saturday night's storm.",
+   "why": "Saturated ground and gusty wind make flooding and outages more likely Sunday."
+  },
+  "3d": {
+   "task": "Charge phones and battery packs and top off the gas tank by Saturday.",
+   "why": "Wind could cause outages Saturday night and Sunday."
+  },
+  "3w": {
+   "task": "Check the go-bag for medications, ID copies and a charger.",
+   "why": "Storms are forecast through at least Wednesday."
+  }
+ },
+ "ladder": [
+  {
+   "level": "pacifica",
+   "summary": "Quiet New Year's Day, then another storm.",
+   "items": [
+    {
+     "id": "pac-storm",
+     "tag": "INFO",
+     "severity": "hazard",
+     "title": "Quieter Friday, then rain and wind Saturday night",
+     "detail": "The Pacifica forecast has a chance of rain before 4 PM today, gusts to 22 mph, and rain returning after 10 PM Saturday, with half to three-quarter inch Sunday.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "NWS San Francisco forecast",
+       "url": "https://www.weather.gov/mtr"
+      }
+     ],
+     "where": "Pacifica",
+     "lat": 37.6138,
+     "lon": -122.4869,
+     "area": 2
+    }
+   ]
+  },
+  {
+   "level": "california",
+   "summary": "Tornado and floods in Southern California; more rain coming.",
+   "items": [
+    {
+     "id": "ca-socal",
+     "tag": "WATCH",
+     "severity": "hazard",
+     "title": "Tornado in Los Angeles; flash flood and thunderstorm warnings across Southern California",
+     "detail": "BBC reports a tornado hit LA as another storm brought floods and mudslides; NWS issued flash flood and severe thunderstorm warnings for San Luis Obispo and Santa Barbara counties this morning. Flood Watches run through Jan 2 in the Mojave and Owens Valley, and the Sierra has blizzard conditions.",
+     "trend": "rising",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "NWS San Francisco alerts",
+       "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/world"
+      }
+     ],
+     "action": "If traveling, check Caltrans for closures and avoid burn scars and low crossings.",
+     "where": "Southern California",
+     "lat": 34.05,
+     "lon": -118.24,
+     "area": 3
+    },
+    {
+     "id": "ca-rose",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Rose Parade postponed for the first time",
+     "detail": "BBC reports the Pasadena parade was postponed because of the storm; no new date was found.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "public-safety",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/world"
+      }
+     ],
+     "where": "Pasadena",
+     "lat": 34.15,
+     "lon": -118.14,
+     "area": 1
+    }
+   ]
+  },
+  {
+   "level": "usa",
+   "summary": "Cuba standoff continues; new Canada car tariffs.",
+   "items": [
+    {
+     "id": "us-cuba",
+     "tag": "WATCH",
+     "severity": "elevated",
+     "title": "Trump says Castros could leave Cuba, 'all options' open; Cuba open to 'serious' talks",
+     "detail": "BBC and Al Jazeera report Cuba says it is ready for serious talks that respect its sovereignty. The Guardian says Trump wants to use the Communist Control Act against pro-Cuba groups, which critics call unconstitutional; the US is working to evacuate stranded Americans.",
+     "trend": "steady",
+     "confidence": "confirmed",
+     "topic": "political",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/world"
+      },
+      {
+       "name": "Guardian",
+       "url": "https://www.theguardian.com/world"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/"
+      }
+     ],
+     "action": "If you have family in Cuba, check the State Department's Level 3 advisory and contact the embassy.",
+     "where": "Havana, Cuba",
+     "lat": 23.13,
+     "lon": -82.38,
+     "area": 3
+    },
+    {
+     "id": "us-canada",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "Trump raises tariffs on Canadian cars and parts to 35%",
+     "detail": "The Guardian says the White House stopped short of the doubling Trump had threatened. Experts told the BBC the levies could disrupt North American auto supply chains.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "economy",
+     "sources": [
+      {
+       "name": "Guardian",
+       "url": "https://www.theguardian.com/world"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/world"
+      }
+     ],
+     "where": "US-Canada"
+    }
+   ]
+  },
+  {
+   "level": "west",
+   "summary": "Ukraine truce holds for cities but not the front.",
+   "items": [
+    {
+     "id": "west-ukraine",
+     "tag": "WATCH",
+     "severity": "critical",
+     "title": "Ukraine says six killed despite New Year truce",
+     "detail": "Ukraine's General Staff says Russian attacks killed six and wounded 15, and both sides accuse each other of violations. Al Jazeera says the truce largely held for cities; a third truce is planned for Jan 6-8.",
+     "trend": "rising",
+     "confidence": "confirmed",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/"
+      },
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/sections/world/"
+      }
+     ],
+     "action": "Nothing to do; watch whether the truce collapses.",
+     "where": "Ukraine",
+     "lat": 48.5,
+     "lon": 32.0,
+     "area": 4
+    },
+    {
+     "id": "west-israel",
+     "tag": "INFO",
+     "severity": "critical",
+     "title": "Israeli strikes kill 13-14 in Gaza",
+     "detail": "BBC and AP report near-daily strikes since Prime Minister Gadi Eisenkot took office vowing to end Hamas rule; health officials and rescuers gave the toll.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/world"
+      },
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/"
+      }
+     ],
+     "where": "Gaza",
+     "lat": 31.5,
+     "lon": 34.45,
+     "area": 3
+    },
+    {
+     "id": "west-france",
+     "tag": "INFO",
+     "severity": "hazard",
+     "title": "Storm Éric disrupts New Year's travel in France",
+     "detail": "AP says gusts could reach 87 mph in the northwest, and alerts cover about two-thirds of the country.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/"
+      }
+     ],
+     "where": "France",
+     "lat": 48.0,
+     "lon": -1.5,
+     "area": 3
+    }
+   ]
+  },
+  {
+   "level": "asia",
+   "summary": "Kashmir avalanche toll rises; Sulawesi floods.",
+   "items": [
+    {
+     "id": "asia-kashmir",
+     "tag": "WATCH",
+     "severity": "hazard",
+     "title": "Kashmir avalanche: 40+ confirmed dead, at least 65 feared",
+     "detail": "BBC says more than 40 are dead and dozens missing; AP reports about 30 bodies recovered and at least 65 feared dead. Residents accuse officials of a slow response.",
+     "trend": "rising",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/world"
+      },
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/"
+      }
+     ],
+     "where": "Gurez Valley, Kashmir",
+     "lat": 34.63,
+     "lon": 74.83,
+     "area": 2,
+     "action": "Nothing to do locally; donate through established relief groups if you wish."
+    },
+    {
+     "id": "asia-sulawesi",
+     "tag": "INFO",
+     "severity": "hazard",
+     "title": "Flash floods in Sulawesi kill at least 4, 13 missing",
+     "detail": "Al Jazeera and AP report rescuers are searching after heavy rain.",
+     "trend": "new",
+     "confidence": "confirmed",
+     "topic": "environment",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/"
+      },
+      {
+       "name": "SFGate/AP",
+       "url": "https://www.sfgate.com/news/world/"
+      }
+     ],
+     "where": "Sulawesi, Indonesia",
+     "lat": -1.5,
+     "lon": 121.0,
+     "area": 2
+    }
+   ]
+  },
+  {
+   "level": "world",
+   "summary": "US-Iran tension eases slightly; Congo ceasefire.",
+   "items": [
+    {
+     "id": "w-iran",
+     "tag": "WATCH",
+     "severity": "elevated",
+     "title": "Trump says 'nothing imminent' on Iran after strike reports; Iran to host five ministers",
+     "detail": "BBC says Trump accused Iran of 'misbehaving' but said nothing is imminent. Iran says it is 'locked and loaded' and will host foreign ministers from Turkey, Pakistan, Egypt, Saudi Arabia and Qatar.",
+     "trend": "easing",
+     "confidence": "confirmed",
+     "topic": "conflict",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/world"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/"
+      }
+     ],
+     "action": "If strikes resume, expect higher oil and gasoline prices within days; fill the tank if it is low.",
+     "where": "Iran",
+     "lat": 32.4,
+     "lon": 53.7,
+     "area": 4
+    },
+    {
+     "id": "w-markets",
+     "tag": "WATCH",
+     "severity": "watch",
+     "title": "Oil up 6%, 10-year yield 5.2% before holiday close",
+     "detail": "WTI rose 5.9% to about $81 and the US 10-year yield rose to 5.2%, while the S&P 500 fell 0.9% (feed data). Global markets are closed today for New Year's Day.",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "economy",
+     "sources": [
+      {
+       "name": "Yahoo Finance markets",
+       "url": "https://finance.yahoo.com/markets/"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/world"
+      }
+     ],
+     "action": "If gasoline prices jump next week, fill up early.",
+     "where": "Global markets"
+    },
+    {
+     "id": "w-congo",
+     "tag": "INFO",
+     "severity": "low",
+     "title": "DR Congo and rebels agree one-month humanitarian ceasefire",
+     "detail": "The Guardian says the truce covers the east, where fighting has hampered efforts to contain an Ebola outbreak.",
+     "trend": "new",
+     "confidence": "likely",
+     "topic": "health",
+     "sources": [
+      {
+       "name": "Guardian",
+       "url": "https://www.theguardian.com/world"
+      }
+     ],
+     "where": "Eastern DR Congo",
+     "lat": -1.7,
+     "lon": 29.2,
+     "area": 3
+    }
+   ]
+  }
+ ],
+ "sources_used": [
+  {
+   "name": "NWS San Francisco alerts",
+   "url": "https://alerts.weather.gov/search?point=37.6138,-122.4869"
+  },
+  {
+   "name": "NWS San Francisco forecast",
+   "url": "https://www.weather.gov/mtr"
+  },
+  {
+   "name": "NWS Bay Area forecast discussion",
+   "url": "https://forecast.weather.gov/product.php?site=MTR&issuedby=MTR&product=AFD"
+  },
+  {
+   "name": "KQED",
+   "url": "https://www.kqed.org/news/12116011/the-bay-areas-been-battered-by-storms-heres-whats-ahead"
+  },
+  {
+   "name": "Caltrans QuickMap",
+   "url": "https://quickmap.dot.ca.gov/"
+  },
+  {
+   "name": "FEMA IPAWS",
+   "url": "https://www.fema.gov/openfema-data-page/ipaws-archived-alerts-v1"
+  },
+  {
+   "name": "PG&E outages",
+   "url": "https://pge.com/outages"
+  },
+  {
+   "name": "FDA recalls",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+  },
+  {
+   "name": "BBC",
+   "url": "https://www.bbc.co.uk/news/world"
+  },
+  {
+   "name": "Guardian",
+   "url": "https://www.theguardian.com/world"
+  },
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/"
+  },
+  {
+   "name": "NPR",
+   "url": "https://www.npr.org/sections/world/"
+  },
+  {
+   "name": "SFGate/AP",
+   "url": "https://www.sfgate.com/news/world/"
+  },
+  {
+   "name": "DreamHost status (nothing new in 36h)",
+   "url": "https://www.dreamhoststatus.com/"
+  }
+ ]
+}
